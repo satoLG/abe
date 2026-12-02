@@ -209,3 +209,37 @@ main { padding-block: clamp(2.5rem, 1.5rem + 4vw, 4.5rem); }
 .selo-consenso .selo-nome, .selo-consenso.selo-nome { color: var(--selo-consenso); }
 .selo-insuficiente .selo-nome, .selo-insuficiente.selo-nome { color: var(--selo-insuficiente); }
 .selo-contra .selo-nome, .selo-contra.selo-nome { color: var(--selo-contra); }
+
+/* Tela de aprovação */
+.formulario { display: flex; flex-direction: column; align-items: stretch; gap: 0.4rem; max-width: 30rem; margin-block: 1.5rem; }
+.formulario[hidden] { display: none; }
+.formulario h2 { margin-block-end: 0.4rem; }
+.formulario label { font-size: 0.96rem; margin-block-start: 0.6rem; }
+.formulario :is(input, textarea) { font: inherit; font-size: max(1rem, 1em); inline-size: 100%; min-block-size: 3rem; padding: 0.6rem 0.75rem;
+  border: 1px solid var(--suave); border-radius: 3px; background: var(--papel); color: var(--tinta); }
+.formulario textarea { resize: vertical; }
+.formulario :is(input, textarea):user-invalid { border: 2px solid var(--selo-contra); }
+.erro-campo { display: none; margin: 0; color: var(--selo-contra); font-size: 0.92rem; }
+.formulario :is(input, textarea):user-invalid + .erro-campo { display: block; }
+.botoes { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-block: 1rem; }
+.botao { font: inherit; font-size: 1rem; min-block-size: 3rem; padding: 0.5rem 1.2rem; border: 1px solid var(--suave); border-radius: 3px;
+  background: var(--papel); color: var(--tinta); cursor: pointer; touch-action: manipulation; }
+.botao:hover { background: var(--papel-2); }
+.botao.principal { background: var(--marca); border-color: var(--marca); color: var(--papel); font-weight: 700; }
+.botao:disabled { opacity: 0.6; cursor: progress; }
+.botao[hidden] { display: none; }
+#abertas, #decididas { max-width: 50rem; }
+.proposta { padding-block: 1rem 2rem; border-block-start: 1px solid var(--fio); }
+.proposta h3 { margin-block-start: 0.5rem; }
+.proposta h4 { margin: 0 0 0.3rem; font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 1.05rem; line-height: 1.35; }
+.proposta summary { cursor: pointer; color: var(--marca); min-block-size: 2rem; padding-block: 0.25rem; }
+.mudanca { padding-block: 1rem; border-block-start: 1px solid var(--fio); }
+.mudanca p { margin: 0.4rem 0 0; }
+.mudanca .rotulo { font-weight: 700; margin-block-start: 0.9rem; }
+.mudanca span.selo-nome { font-weight: 700; }
+.preservar { white-space: pre-line; }
+.trecho { margin: 0.3rem 0 0.9rem; padding-inline-start: 1rem; border-inline-start: 2px solid var(--fio); font-style: italic; color: var(--suave); }
+.decididas-titulo { margin-block-start: 3rem; }
+dialog:modal { max-inline-size: min(30rem, calc(100% - 2rem)); padding: 1.5rem; border: 1px solid var(--fio); border-radius: 4px; background: var(--papel); color: var(--tinta); overscroll-behavior: contain; }
+dialog::backdrop { background: rgb(0 0 0 / 0.55); overflow: hidden; overscroll-behavior: contain; }
+dialog h1 { font-size: 1.4rem; }

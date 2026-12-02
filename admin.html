@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Aprovar propostas | ABE</title>
+<meta name="color-scheme" content="light dark">
+<script>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}</script>
+<script src="tema.js" type="module"></script>
+<script src="admin.js" type="module"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular escondido" href="#titulo">Pular para o conteúdo</a>
+<header class="topo"><div>
+  <a class="marca" href="./"><img src="icone.svg" alt="" width="40" height="40"><span><b>ABE</b> <small>Autismo Baseado em Evidências</small></span></a>
+  <nav aria-label="Principal"><ul>
+    <li><a href="evidencias.html">O que tem evidência</a></li>
+    <li><a href="./">Catálogo de fontes</a></li>
+  </ul></nav>
+  <button type="button" class="tema">
+    <span class="escondido para-escuro">Mudar para tema escuro</span>
+    <span class="escondido para-claro">Mudar para tema claro</span>
+    <svg aria-hidden="true" viewBox="0 0 24 24">
+      <mask class="lua" id="mascara-lua">
+        <rect x="0" y="0" width="100%" height="100%" fill="white"/>
+        <circle cx="24" cy="10" r="6" fill="black"/>
+      </mask>
+      <circle class="sol" cx="12" cy="12" r="6" mask="url(#mascara-lua)"/>
+      <g class="raios">
+        <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+        <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+      </g>
+    </svg>
+  </button>
+</div></header>
+<main>
+  <div class="abertura">
+    <h1 id="titulo" tabindex="-1">Aprovar propostas</h1>
+    <p class="linha-fina">O pesquisador propõe. Nada muda no site sem o seu ok.</p>
+  </div>
+  <p id="estado" class="mut" role="status">Carregando…</p>
+  <noscript><p>Esta tela precisa de JavaScript.</p></noscript>
+
+  <form id="entrar" class="formulario" method="post" action="api/admin" aria-labelledby="entrar-titulo" hidden>
+    <h2 id="entrar-titulo">Entrar</h2>
+    <label for="usuario">Usuário</label>
+    <input type="text" id="usuario" name="usuario" value="admin" autocomplete="username" autocapitalize="none" spellcheck="false" readonly>
+    <label for="senha">Senha</label>
+    <input type="password" id="senha" name="senha" autocomplete="current-password" enterkeyhint="done" required data-error="senha-erro">
+    <p id="senha-erro" class="erro-campo"><span aria-hidden="true">✕</span> Erro: digite a senha.</p>
+    <div class="botoes">
+      <button type="submit" class="botao principal">Entrar</button>
+      <button type="button" class="botao" id="ver-senha" aria-pressed="false">Mostrar senha</button>
+    </div>
+  </form>
+
+  <div id="painel" hidden>
+    <div class="botoes">
+      <button type="button" class="botao" id="atualizar">Atualizar</button>
+      <button type="button" class="botao" id="sair">Sair</button>
+    </div>
+    <h2>Esperando decisão</h2>
+    <div id="abertas"></div>
+    <h2 class="decididas-titulo">Já decididas</h2>
+    <ul id="decididas" class="cartoes"></ul>
+  </div>
+
+  <dialog id="confirmar" aria-labelledby="confirmar-titulo">
+    <h1 id="confirmar-titulo">Publicar esta proposta?</h1>
+    <p id="confirmar-texto"></p>
+    <form method="dialog" class="botoes">
+      <button value="nao" class="botao" autofocus>Voltar</button>
+      <button value="sim" class="botao principal">Publicar no site</button>
+    </form>
+  </dialog>
+</main>
+<footer class="rodape"><div>Área restrita de revisão. Não escreva dados pessoais ou de saúde de ninguém nos comentários: eles ficam guardados no histórico.</div></footer>
+</body>
+</html>
