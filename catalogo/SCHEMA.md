@@ -1,0 +1,31 @@
+# Esquema do catálogo
+
+Cada fonte em `fontes.json` é um objeto com:
+
+| Campo | Descrição |
+|---|---|
+| `id` | slug único, ex.: `sandbank-2023-bmj-project-aim` |
+| `titulo`, `autores`, `ano`, `veiculo` | metadados |
+| `tipo` | `diretriz`, `revisao_sistematica`, `meta_analise`, `ensaio_clinico`, `coorte`, `vigilancia`, `politica_publica`, `comentario` |
+| `nivel_evidencia` | ver abaixo |
+| `temas` | lista: `intervencao_precoce`, `diagnostico`, `prognostico`, `epidemiologia`, `politica_br`, `abordagem_naturalista`, `aba`, `comunicacao`, `controversia`... |
+| `faixa_etaria` | `0-3`, `3-5`, `6-12`, `13-18`, `adulto`, `todas` |
+| `idioma` | `en`, `pt` |
+| `url`, `doi`, `pmid` | localizadores (quando existirem) |
+| `acesso` | `aberto`, `pago`, `desconhecido` |
+| `status_verificacao` | `identificado_via_busca` ou `texto_lido` |
+| `achados_via_busca` | o que os resultados de busca disseram (NÃO substitui leitura) |
+| `limitacoes_conhecidas` | ressalvas apontadas pela própria fonte ou por revisões |
+| `verificar` | o que falta conferir |
+
+## Níveis de evidência (uso no agente)
+- **A** — meta-análise/revisão sistemática de ECRs, ou diretriz formal baseada nelas.
+- **B** — ECR individual bem conduzido, ou coorte longitudinal robusta.
+- **C** — estudos observacionais, vigilância epidemiológica, consenso de especialistas.
+- **D** — comentário, opinião, política sem avaliação de eficácia.
+- **N/A** — contexto (política pública, legislação).
+
+O nível descreve o **desenho**, não a verdade do achado. Revisões com baixa certeza (ex.: GRADE baixo) devem dizer isso na resposta.
+
+## Regra de ouro do agente
+Se `status_verificacao` ≠ `texto_lido`, o agente só pode afirmar o que está em `achados_via_busca` e deve sinalizar "resumo ainda não verificado no texto completo".
