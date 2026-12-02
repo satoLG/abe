@@ -1,0 +1,13 @@
+{
+  "descricao": "Consultas da rodada semanal no PubMed. Cada uma aponta as perguntas que um estudo novo pode afetar.",
+  "buscas": [
+    {"id": "naturalistas", "consulta": "\"naturalistic developmental behavioral intervention\"[tiab] OR \"Early Start Denver Model\"[tiab] OR JASPER[tiab]", "afirmacoes": ["naturalistas-comunicacao", "naturalistas-caracteristicas"], "temas": ["intervencao_precoce", "abordagem_naturalista"]},
+    {"id": "falam-pouco", "consulta": "\"minimally verbal\"[tiab] OR \"augmentative and alternative communication\"[tiab] OR \"picture exchange communication\"[tiab] OR \"speech-generating device\"[tiab]", "afirmacoes": ["aparelho-de-fala", "figuras-fala", "comunicacao-minimamente-verbais"], "temas": ["intervencao_precoce", "comunicacao"]},
+    {"id": "pais", "consulta": "\"parent-mediated\"[tiab] OR \"parent-implemented\"[tiab]", "afirmacoes": ["pais-interacao", "pais-linguagem", "pais-estresse"], "temas": ["intervencao_precoce", "familias"]},
+    {"id": "comportamental", "consulta": "\"early intensive behavioral intervention\"[tiab] OR \"applied behavior analysis\"[tiab]", "afirmacoes": ["eibi-desenvolvimento", "eibi-sintomas"], "temas": ["intervencao_precoce", "aba"]},
+    {"id": "horas", "consulta": "(\"intervention intensity\"[tiab] OR \"treatment intensity\"[tiab] OR \"hours of intervention\"[tiab])", "afirmacoes": ["mais-horas"], "temas": ["intervencao_precoce", "intensidade"]},
+    {"id": "seguranca", "consulta": "(\"adverse events\"[tiab] OR harms[tiab]) AND (\"early intervention\"[tiab] OR \"behavioral intervention\"[tiab])", "afirmacoes": ["seguranca"], "temas": ["intervencao_precoce", "seguranca"]},
+    {"id": "tecnologia", "consulta": "(robot*[tiab] OR \"computer-based\"[tiab] OR tablet[tiab]) AND intervention[tiab]", "afirmacoes": ["tecnologia"], "temas": ["intervencao_precoce", "tecnologia"]},
+    {"id": "outras", "consulta": "\"sensory integration\"[tiab] OR \"music therapy\"[tiab] OR \"animal-assisted\"[tiab] OR TEACCH[tiab]", "afirmacoes": ["outras-abordagens"], "temas": ["intervencao_precoce"]}
+  ]
+}

@@ -27,6 +27,7 @@ print("assinatura Claude:", d["subscriptionType"])'
 sudo -n mkdir -p "$JOB/.claude/skills"
 sudo -n cp -r "$BASE/skills/avaliar-evidencia" "$JOB/.claude/skills/"
 sudo -n cp -r "$ENTRADA/textos" "$ENTRADA/afirmacoes.json" "$JOB/"
+[ -f "$ENTRADA/correcoes.md" ] && sudo -n cp "$ENTRADA/correcoes.md" "$JOB/"
 sudo -n chown -R agent:agent "$JOB"
 
 PROMPT='Use a skill avaliar-evidencia (.claude/skills/avaliar-evidencia/SKILL.md; leia também references/ferramentas.md).

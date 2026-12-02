@@ -1,0 +1,63 @@
+"""Testes sem rede da aplicação de uma avaliação ao catálogo: python robo/testes/rodada_test.py"""
+import copy
+import json
+import sys
+import unittest
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROBO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROBO))
+from aplicar import aplicar, id_fonte  # noqa: E402
+from pubmed import ler_artigos  # noqa: E402
+
+CATALOGO = ROBO.parent / 'catalogo'
+XML = '''<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>111</PMID><Article><Journal><JournalIssue><PubDate><Year>2026</Year></PubDate></JournalIssue>
+<ISOAbbreviation>J Test</ISOAbbreviation></Journal><ArticleTitle>A trial.</ArticleTitle><AuthorList><Author><LastName>Müller</LastName><Initials>A</Initials></Author></AuthorList>
+<PublicationTypeList><PublicationType>Randomized Controlled Trial</PublicationType></PublicationTypeList></Article>
+<CommentsCorrectionsList><CommentsCorrections RefType="RetractionIn"><RefSource>J Test. 2026</RefSource><PMID>222</PMID></CommentsCorrections></CommentsCorrectionsList></MedlineCitation>
+<PubmedData><ArticleIdList><ArticleId IdType="pmc">PMC999</ArticleId></ArticleIdList></PubmedData></PubmedArticle></PubmedArticleSet>'''
+
+
+class Aplicar(unittest.TestCase):
+    def setUp(self):
+        self.af = json.loads((CATALOGO / 'afirmacoes.json').read_text(encoding='utf-8'))
+        self.fo = json.loads((CATALOGO / 'fontes.json').read_text(encoding='utf-8'))
+        self.art = ler_artigos(ET.fromstring(XML))[0]
+        self.fid = id_fonte(self.art, set())
+        self.novas = {self.fid: {'artigo': self.art, 'temas': ['x'], 'afirmacoes': ['mais-horas']}}
+
+    def avaliacao(self, responde=True, valido=True):
+        resultado = {'avaliacoes': [{'id': 'mais-horas', 'motivo_da_mudanca': 'Motivo.', 'texto_para_o_site': {'porque': 'p', 'numeros': 'n', 'ressalva': 'r'},
+                                     'fontes': [{'fonte': self.fid, 'responde': responde, 'evidencias': [{'trecho': 't'}], 'resumo_da_fonte': 'resumo'}]}]}
+        veredito = [{'id': 'mais-horas', 'selo': 'promissor', 'valido': valido, 'certeza': 'baixa', 'direcao': 'favoravel', 'trechos': 1}]
+        return aplicar(self.af, self.fo, resultado, veredito, self.novas, 'Claude Sonnet 5.5', '2026-12-09')
+
+    def test_pubmed(self):
+        self.assertEqual(self.art['nivel'], 'B')
+        self.assertEqual(self.fid, 'muller-2026-111')
+        self.assertEqual(self.art['alertas'][0]['tipo'], 'retratação')
+
+    def test_muda_selo_com_historico_e_fonte(self):
+        antes = self.af['versao']
+        mudancas, recusadas = self.avaliacao()
+        a = next(x for x in self.af['afirmacoes'] if x['id'] == 'mais-horas')
+        self.assertEqual((len(mudancas), recusadas), (1, []))
+        self.assertEqual(a['selo'], 'promissor')
+        self.assertEqual(a['historico'][-1]['para'], 'promissor')
+        self.assertIn(self.fid, a['fontes'])
+        self.assertEqual(self.fo['fontes'][-1]['status_verificacao'], 'texto_lido')
+        self.assertNotEqual(self.af['versao'], antes)
+
+    def test_nada_muda_se_nao_responde_ou_trecho_falso(self):
+        for kw in ({'responde': False}, {'valido': False}):
+            self.setUp()
+            copia = copy.deepcopy((self.af, self.fo))
+            mudancas, recusadas = self.avaliacao(**kw)
+            self.assertEqual(mudancas, [])
+            self.assertEqual(len(recusadas), 1)
+            self.assertEqual((self.af, self.fo), copia)
+
+
+if __name__ == '__main__':
+    unittest.main()
