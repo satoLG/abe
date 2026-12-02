@@ -1,5 +1,5 @@
 {
-  "versao": "0.4",
+  "versao": "0.5",
   "criado_em": "2026-12-01",
   "aviso": "Ver status_verificacao de cada entrada: identificado_via_busca, pagina_lida, resumo_lido ou texto_lido.",
   "fontes": [
@@ -96,7 +96,8 @@
       "temas": [
         "intervencao_precoce",
         "intensidade",
-        "controversia"
+        "controversia",
+        "aba"
       ],
       "faixa_etaria": "0-8",
       "idioma": "en",
@@ -104,12 +105,14 @@
       "doi": "10.1001/jamapediatrics.2024.1832",
       "pmid": "38913359",
       "acesso": "aberto",
-      "status_verificacao": "identificado_via_busca",
-      "achados_via_busca": "Autores concluíram que os achados não sustentam que efeitos aumentem com mais horas semanais.",
-      "limitacoes_conhecidas": "Ainda não lido no texto completo.",
+      "status_verificacao": "texto_lido",
+      "achados_via_busca": "Meta-regressão com 144 estudos e 9.038 crianças (idade média 49 meses): horas por dia, duração e total de horas não mostraram associação positiva significativa com os efeitos em intervenções comportamentais, naturalistas, desenvolvimentais ou com tecnologia. Única associação significativa: duração maior com efeito menor em tecnologia, que os autores pedem para ler com cautela. Os autores concluem que não há evidência robusta de que intensificar aumente o benefício, e que isso não significa deixar a criança sem apoio.",
+      "limitacoes_conhecidas": "Não prova que a associação seja nula. Compara estudos diferentes entre si, não a mesma criança com mais ou menos horas; menos de dois terços dos estudos permitiram calcular horas diárias ou totais; horas de pais e de terapeutas somadas como iguais; mesma equipe e mesma base de estudos do Project AIM, portanto não é confirmação independente. Outras meta-análises, apoiadas em estudos quase experimentais, sugerem ganho com mais horas em intervenção comportamental (citadas pelo artigo, não lidas aqui).",
       "verificar": [
-        "definição de 'intensidade' e limites do achado"
-      ]
+        "material suplementar e figuras (não lidos)",
+        "meta-análises que chegam a conclusão diferente"
+      ],
+      "lido_em": "2026-12-02"
     },
     {
       "id": "ncaep-2020-ebp",
@@ -163,7 +166,8 @@
       "limitacoes_conhecidas": "Quase tudo não randomizado, em 4 estudos a preferência dos pais entrou na formação dos grupos e em 3 os grupos já diferiam no início; amostras pequenas; alto risco de viés de detecção em todos; sem dados de qualidade de vida. A seção de discussão cita \"evidência fraca\" para gravidade dos sintomas, mas os resultados não mostram diferença. Busca até agosto de 2017.",
       "verificar": [
         "apêndices e características detalhadas dos estudos (não lidos)",
-        "existe atualização posterior?"
+        "existe atualização posterior?",
+        "confirmar se as erratas de 2000 e 2001 do único ensaio randomizado (Smith 2000) afetam os dados de linguagem usados na revisão"
       ],
       "lido_em": "2026-12-02"
     },
@@ -917,6 +921,33 @@
       "status_verificacao": "resumo_lido",
       "achados_via_busca": "54 estudos; razão 4,2 geral e 3,32 nos de alta qualidade.",
       "limitacoes_conhecidas": "Alta heterogeneidade (I2 90,9%).",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "rogers-2021-intensidade-ecr",
+      "titulo": "A Multisite Randomized Controlled Trial Comparing the Effects of Intervention Intensity and Intervention Style on Outcomes for Young Children With Autism",
+      "autores": "Rogers et al.",
+      "ano": 2021,
+      "veiculo": "JAACAP 60(6):710-722",
+      "tipo": "ensaio_clinico",
+      "nivel_evidencia": "B",
+      "temas": [
+        "intensidade",
+        "aba",
+        "esdm",
+        "intervencao_precoce"
+      ],
+      "faixa_etaria": "1-3",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057785/",
+      "doi": "10.1016/j.jaac.2020.06.013",
+      "pmid": "32853704",
+      "acesso": "aberto",
+      "status_verificacao": "identificado_via_busca",
+      "achados_via_busca": "Conforme citado na meta-análise de 2024: ensaio randomizado que comparou 15 e 25 horas semanais, em intervenção comportamental intensiva ou modelo Denver, por 2 anos, sem diferença média significativa nos desfechos; cerca de 20 participantes por grupo.",
+      "limitacoes_conhecidas": "Ainda não lido; informação de segunda mão.",
       "verificar": [
         "ler texto completo"
       ]

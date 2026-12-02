@@ -1,5 +1,5 @@
 {
-  "versao": "0.1",
+  "versao": "0.2",
   "atualizado_em": "2026-12-02",
   "afirmacoes": [
     {
@@ -106,9 +106,10 @@
       "idade": "menores de 6 anos",
       "porque": "Resultados favoráveis, mas a certeza é baixa: só 1 dos 5 estudos é randomizado, amostras pequenas e alto risco de viés.",
       "numeros": "Adaptativo: +9,6 pontos. QI: +15,4. Linguagem expressiva: 0,51; receptiva: 0,55. 219 crianças.",
-      "ressalva": "Não compara com outras intervenções ativas, como as naturalistas. Não diz que 24 h é melhor que menos horas.",
+      "ressalva": "Não compara com outras intervenções ativas, como as naturalistas. Não diz que 24 h é melhor que menos horas. O único ensaio randomizado do conjunto (Smith 2000) teve erratas, e um artigo de 2024 diz que o ganho inicialmente relatado em linguagem estava incorreto; falta conferir o efeito disso nesta revisão.",
       "fontes": [
-        "cochrane-reichow-2018-eibi"
+        "cochrane-reichow-2018-eibi",
+        "sandbank-intensidade-horas"
       ],
       "avaliado_em": "2026-12-02"
     },
@@ -139,6 +140,21 @@
       "ressalva": "Não responde sobre ABA intensiva e abrangente: quase não houve ensaio novo desse tipo.",
       "fontes": [
         "sandbank-2023-bmj-project-aim"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "mais-horas",
+      "tema": "Horas de terapia",
+      "curta": "Mais horas, mais resultado?",
+      "texto": "Quanto mais horas de intervenção, melhores os resultados.",
+      "selo": "insuficiente",
+      "idade": "até 8 anos (média de 4 anos)",
+      "porque": "A maior análise lida não encontrou relação consistente entre quantidade e efeito. Isso não prova que as horas não importam, e há análises com estudos mais fracos que apontam o contrário.",
+      "numeros": "144 estudos, 9.038 crianças. Em intervenções comportamentais, ao dobrar as horas por dia a variação estimada do efeito foi -0,03 (IC 95% -0,17 a 0,10); no total de horas, -0,06 (-0,15 a 0,03). Um ensaio randomizado citado (15 contra 25 horas semanais, cerca de 20 crianças por grupo) não achou diferença; ainda não lido aqui.",
+      "ressalva": "Não indica reduzir nem aumentar horas de uma criança específica. Provavelmente há um mínimo necessário e um ótimo que varia, mas os dados não dizem quais. Quem precisa de muito suporte, especialmente com risco de se machucar, não deve ficar sem apoio.",
+      "fontes": [
+        "sandbank-intensidade-horas"
       ],
       "avaliado_em": "2026-12-02"
     },

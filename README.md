@@ -14,8 +14,8 @@ Projeto para reunir, classificar e explicar o que a ciência atual sabe sobre cu
 ## Fases
 | Fase | Entrega | Estado |
 |---|---|---|
-| 1 | Catálogo de fontes + esquema | **iniciado** (`catalogo/fontes.json`, 35 entradas) |
-| 2 | Verificação: ler texto completo de cada fonte, preencher resumo e limitações | em andamento (4 lidas) |
+| 1 | Catálogo de fontes + esquema | **iniciado** (`catalogo/fontes.json`, 36 entradas) |
+| 2 | Verificação: ler texto completo de cada fonte, preencher resumo e limitações | em andamento (5 lidas) |
 | 3 | Manual em camadas (pais / professores / profissionais) sobre o catálogo | pendente |
 | 4 | Ingestão (Europe PMC / PubMed OA) + RAG + agente com citações | pendente |
 | 5 | Evals: perguntas com gabarito, medir alucinação, citação correta, recusa | pendente |
