@@ -1,5 +1,5 @@
 {
-  "versao": "0.5",
+  "versao": "0.6",
   "atualizado_em": "2026-12-02",
   "afirmacoes": [
     {
@@ -15,7 +15,15 @@
       "fontes": [
         "sandbank-2023-bmj-project-aim"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "favoravel",
+        "trechos_conferidos": 5
+      }
     },
     {
       "id": "naturalistas-caracteristicas",
@@ -30,7 +38,15 @@
       "fontes": [
         "sandbank-2023-bmj-project-aim"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "favoravel",
+        "trechos_conferidos": 4
+      }
     },
     {
       "id": "pais-interacao",
@@ -47,7 +63,15 @@
         "pickles-2016-pact",
         "sandbank-2023-bmj-project-aim"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "favoravel",
+        "trechos_conferidos": 9
+      }
     },
     {
       "id": "pais-linguagem",
@@ -63,7 +87,15 @@
         "cochrane-oono-2013-parent-mediated",
         "pickles-2016-pact"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "inconclusiva",
+        "trechos_conferidos": 7
+      }
     },
     {
       "id": "pact-longo-prazo",
@@ -79,7 +111,15 @@
         "pickles-2016-pact",
         "cochrane-oono-2013-parent-mediated"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "favoravel",
+        "trechos_conferidos": 9
+      }
     },
     {
       "id": "pais-estresse",
@@ -95,7 +135,15 @@
         "cochrane-oono-2013-parent-mediated",
         "cochrane-reichow-2018-eibi"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "inconclusiva",
+        "trechos_conferidos": 6
+      }
     },
     {
       "id": "eibi-desenvolvimento",
@@ -111,7 +159,15 @@
         "cochrane-reichow-2018-eibi",
         "sandbank-intensidade-horas"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "favoravel",
+        "trechos_conferidos": 11
+      }
     },
     {
       "id": "eibi-sintomas",
@@ -126,22 +182,46 @@
       "fontes": [
         "cochrane-reichow-2018-eibi"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "muito_baixa",
+        "direcao": "inconclusiva",
+        "trechos_conferidos": 4
+      }
     },
     {
       "id": "comportamentais-socioemocional",
       "tema": "Intervenção comportamental (inclui ABA)",
       "curta": "Intervenções comportamentais e comportamento",
       "texto": "Intervenções comportamentais, principalmente as focadas em um objetivo, melhoram o comportamento socioemocional ou desafiador.",
-      "selo": "promissor",
+      "selo": "insuficiente",
       "idade": "menores de 8 anos",
-      "porque": "Há efeito em ensaios randomizados, puxado sobretudo por relatos de pais e professores que sabiam do tratamento.",
+      "porque": "O efeito vem de relatos de pais e professores que sabiam do tratamento, varia muito entre estudos e não pôde ser estimado sem esses relatos. A certeza é muito baixa.",
       "numeros": "Todos os ensaios: 0,58 (IC 95% 0,11 a 1,06). Não foi possível estimar sem esses relatos.",
       "ressalva": "Não responde sobre ABA intensiva e abrangente: quase não houve ensaio novo desse tipo.",
       "fontes": [
         "sandbank-2023-bmj-project-aim"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "muito_baixa",
+        "direcao": "inconclusiva",
+        "trechos_conferidos": 4
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "de": "promissor",
+          "para": "insuficiente",
+          "motivo": "Reavaliação com método formal: certeza muito baixa passa a ser \"Sem evidência suficiente\"."
+        }
+      ]
     },
     {
       "id": "aparelho-de-fala",
@@ -157,22 +237,46 @@
         "kasari-jasper-ecrs",
         "pope-2025-ndbi-comunicacao-alternativa"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "favoravel",
+        "trechos_conferidos": 19
+      }
     },
     {
       "id": "figuras-comunicacao",
       "tema": "Crianças que falam pouco",
       "curta": "Figuras (PECS) e iniciativas",
       "texto": "Ensinar comunicação por troca de figuras (PECS) aumenta o uso das figuras e as iniciativas de comunicação.",
-      "selo": "promissor",
+      "selo": "insuficiente",
       "idade": "4 a 11 anos no ensaio principal",
-      "porque": "Há ganho logo após o ensino em um ensaio com controle, mas a certeza foi classificada como muito baixa e o ganho não se manteve meses depois.",
+      "porque": "Há ganho logo após o ensino em um único ensaio, com avaliadores que sabiam o grupo. A certeza é muito baixa e o ganho não se manteve cerca de 10 meses depois.",
       "numeros": "84 crianças: chance de estar em faixa mais alta de uso de figuras 3,90 vezes maior (razão de chances); de iniciativas, 2,73. Cerca de 10 meses depois, sem diferença.",
       "ressalva": "Estudo em escolas especializadas do Reino Unido, com avaliadores que sabiam o grupo.",
       "fontes": [
         "brignell-2018-cochrane-minimamente-verbais"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "muito_baixa",
+        "direcao": "favoravel",
+        "trechos_conferidos": 12
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "de": "promissor",
+          "para": "insuficiente",
+          "motivo": "Reavaliação com método formal: certeza muito baixa passa a ser \"Sem evidência suficiente\"."
+        }
+      ]
     },
     {
       "id": "figuras-fala",
@@ -188,7 +292,15 @@
         "brignell-2018-cochrane-minimamente-verbais",
         "pope-2025-ndbi-comunicacao-alternativa"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "muito_baixa",
+        "direcao": "inconclusiva",
+        "trechos_conferidos": 12
+      }
     },
     {
       "id": "comunicacao-minimamente-verbais",
@@ -203,7 +315,15 @@
       "fontes": [
         "brignell-2018-cochrane-minimamente-verbais"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "muito_baixa",
+        "direcao": "inconclusiva",
+        "trechos_conferidos": 7
+      }
     },
     {
       "id": "mais-horas",
@@ -219,7 +339,15 @@
         "sandbank-intensidade-horas",
         "rogers-2021-intensidade-ecr"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "inconclusiva",
+        "trechos_conferidos": 13
+      }
     },
     {
       "id": "estilo-denver-tentativas",
@@ -234,7 +362,15 @@
       "fontes": [
         "rogers-2021-intensidade-ecr"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "inconclusiva",
+        "trechos_conferidos": 5
+      }
     },
     {
       "id": "outras-abordagens",
@@ -249,22 +385,46 @@
       "fontes": [
         "sandbank-2023-bmj-project-aim"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "muito_baixa",
+        "direcao": "inconclusiva",
+        "trechos_conferidos": 3
+      }
     },
     {
       "id": "tecnologia",
       "tema": "Outras abordagens e segurança",
       "curta": "Intervenções com tecnologia",
       "texto": "Intervenções com tecnologia (computador, tablet, robô) melhoram habilidades sociais e comportamento.",
-      "selo": "promissor",
+      "selo": "insuficiente",
       "idade": "menores de 8 anos",
-      "porque": "Efeitos aparecem em ensaios randomizados, mas deixam de ser conclusivos sem os relatos de pais e professores.",
+      "porque": "Os efeitos deixam de ser conclusivos sem os relatos de pais e professores, as tecnologias são muito diferentes entre si e a certeza é muito baixa.",
       "numeros": "Comunicação social: 0,33. Socioemocional: 0,57.",
       "ressalva": "Ganhos em habilidades bem específicas.",
       "fontes": [
         "sandbank-2023-bmj-project-aim"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "muito_baixa",
+        "direcao": "inconclusiva",
+        "trechos_conferidos": 3
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "de": "promissor",
+          "para": "insuficiente",
+          "motivo": "Reavaliação com método formal: certeza muito baixa passa a ser \"Sem evidência suficiente\"."
+        }
+      ]
     },
     {
       "id": "seguranca",
@@ -281,7 +441,15 @@
         "cochrane-reichow-2018-eibi",
         "cochrane-oono-2013-parent-mediated"
       ],
-      "avaliado_em": "2026-12-02"
+      "avaliado_em": "2026-12-02",
+      "avaliacao": {
+        "data": "2026-12-02",
+        "metodo": "GRADE e regra fixa",
+        "modelo": "Claude Sonnet 5.5",
+        "certeza": "baixa",
+        "direcao": "contra",
+        "trechos_conferidos": 8
+      }
     }
   ]
 }

@@ -1,0 +1,243 @@
+{
+  "avaliacoes": [
+    {
+      "id": "eibi-desenvolvimento",
+      "pergunta": {
+        "populacao": "Crianças autistas com menos de 6 anos no início do tratamento",
+        "intervencao": "Intervenção comportamental intensiva precoce (EIBI, baseada em ABA, mais de 24 h por semana, por 2 a 3 anos)",
+        "comparador": "Atendimento habitual (escola pública, programas ecléticos) ou, em um estudo, treinamento de pais",
+        "desfecho": "Comportamento adaptativo, QI, linguagem expressiva e receptiva",
+        "momento": "Pós-tratamento (24 a 36 meses de intervenção)"
+      },
+      "fontes": [
+        {
+          "fonte": "cochrane-reichow-2018-eibi",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão Cochrane atualizada, com protocolo publicado, busca ampla (15+ bases e registros), seleção e extração em duplicata e avaliação de risco de viés. Falhas: viés de publicação não avaliável (só 5 estudos) e síntese que mistura 1 ECR com 4 ensaios não randomizados. Confiança na revisão: baixa (um item crítico não atendido, ainda que justificado). Os estudos primários têm risco de viés alto: 4 de 5 sem randomização (grupos por preferência dos pais), desequilíbrio de linha de base em 3, desfechos primários relatados pelos pais, que sabiam o grupo.",
+          "dominios": [
+            {"dominio": "Protocolo registrado/publicado antes", "nivel": "atendido", "motivo": "Protocolo publicado em 2011 (Reichow 2011), citado no texto; mudanças em relação ao protocolo listadas."},
+            {"dominio": "Busca abrangente", "nivel": "atendido", "motivo": "CENTRAL, MEDLINE, Embase e outras bases e registros, sem limite de data ou idioma, mais listas de referências e contato com autores."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "parcial", "motivo": "Razões de exclusão registradas e 5 estudos-chave detalhados; lista completa dos 22 excluídos não aparece no texto."},
+            {"dominio": "Risco de viés dos estudos incluídos", "nivel": "atendido", "motivo": "Avaliação independente por dois autores em 9 itens; resultado por estudo."},
+            {"dominio": "Método estatístico", "nivel": "parcial", "motivo": "Efeitos aleatórios, heterogeneidade avaliada (I2 = 0% para a maioria), mas ECR e ensaios não randomizados combinados, o que os autores reconhecem não ter consenso."},
+            {"dominio": "Risco de viés considerado na interpretação", "nivel": "atendido", "motivo": "GRADE rebaixou por estudos não randomizados; conclusões descritas como evidência fraca."},
+            {"dominio": "Viés de publicação", "nivel": "não atendido (justificado)", "motivo": "Poucos estudos para gráfico de funil; risco declarado como incerto."}
+          ],
+          "evidencias": [
+            {"o_que": "Comportamento adaptativo: diferença de 9,58 pontos no Vineland, IC 5,57 a 13,60, 5 estudos, 202 crianças", "trecho": "The MD effect size was 9.58 (95% confidence interval (CI) 5.57 to 13.60"},
+            {"o_que": "QI: diferença de 15,44 pontos, IC 9,29 a 21,59", "trecho": "The mean effect size for difference in IQ between the treatment and comparison groups was 15.44 (95% CI 9.29 to 21.59"},
+            {"o_que": "Linguagem expressiva: SMD 0,51, IC 0,12 a 0,90, 165 crianças", "trecho": "The SMD effect size for difference in expressive language between the treatment and comparison group was 0.51 (95% CI 0.12 to 0.90"},
+            {"o_que": "Linguagem receptiva: SMD 0,55, IC 0,23 a 0,87, 164 crianças", "trecho": "The SMD effect size for difference in receptive language between the treatment and comparison group was 0.55 (95% CI 0.23 to 0.87"},
+            {"o_que": "Intensidade nos 5 estudos acima de 24 h por semana", "trecho": "The intensity of treatment was greater than 24 hours per week across all five studies."},
+            {"o_que": "Apenas um estudo randomizado; os outros quatro dependem da preferência dos pais", "trecho": "Only one study randomly assigned children to a treatment or comparison group"},
+            {"o_que": "Risco de viés de detecção alto em todos os estudos, com desfecho primário relatado pelos pais", "trecho": "We considered there to be a high risk of detection bias in all five studies"},
+            {"o_que": "Desequilíbrio de linha de base em 3 dos 5 estudos", "trecho": "The risk of important differences between groups before treatment was low in two studies (Remington 2007; Smith 2000), and high in the remaining three studies"},
+            {"o_que": "GRADE publicado: qualidade baixa para a maioria dos desfechos", "trecho": "We assessed the quality of the evidence, using the GRADE approach, as low for most outcomes"},
+            {"o_que": "Conclusão dos autores: evidência fraca", "trecho": "Based on the findings of this review, there is weak evidence that early intensive behavioral intervention (EIBI) is an effective treatment"}
+          ]
+        },
+        {
+          "fonte": "sandbank-intensidade-horas",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Fonte indireta para esta afirmação. É uma metarregressão sobre dose (horas) e efeito, e não compara EIBI com atendimento habitual. Não contradiz o efeito da intervenção, e os autores dizem que há estudos de qualidade que mostram efeito de algumas abordagens. Serve para a parte 'mais de 24 h'. Confiança como revisão: baixa (protocolo e viés de publicação não relatados no texto; sem correção para múltiplos testes; comparação entre estudos não randomizada quanto à dose).",
+          "dominios": [
+            {"dominio": "Pergunta e desenho", "nivel": "indireto", "motivo": "Pergunta sobre quantidade de intervenção, não sobre eficácia contra atendimento habitual."},
+            {"dominio": "Viés de publicação", "nivel": "não relatado", "motivo": "Não aparece no texto lido."}
+          ],
+          "evidencias": [
+            {"o_que": "Os autores não consideram a ausência de associação com a dose como falta de efeito das intervenções", "trecho": "this should not be interpreted as evidence that autistic children should be left without support"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "baixa",
+        "dominios": {
+          "risco_de_vies": "grave, mas já refletido no ponto de partida baixo (4 de 5 estudos não randomizados, preferência dos pais, desequilíbrio de linha de base, desfecho primário relatado por pais que sabiam o grupo); não rebaixado de novo para evitar dupla contagem",
+          "inconsistencia": "não grave: I2 = 0% para adaptativo e QI, 33% para linguagem expressiva",
+          "evidencia_indireta": "algumas ressalvas: 'ABA' é mais amplo que EIBI; comparadores variaram (escola pública, treinamento de pais); só crianças com menos de 6 anos (idade média 30 a 43 meses); mas as horas (mais de 24 h) coincidem com a afirmação",
+          "imprecisao": "amostra pequena (202 crianças em 5 estudos), mas os intervalos de confiança excluem zero; não rebaixado adicionalmente",
+          "vies_de_publicacao": "não avaliável com 5 estudos"
+        },
+        "certeza": "baixa",
+        "grade_publicado": "Cochrane: baixa para comportamento adaptativo, QI, linguagem expressiva e receptiva (rebaixada por estudos não randomizados e vieses associados). Coincide com a avaliação feita aqui."
+      },
+      "direcao": "favoravel",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em cinco estudos pequenos, crianças que receberam a intervenção comportamental intensiva por 2 a 3 anos tiveram, em média, ganhos maiores em comportamento do dia a dia, QI e linguagem do que as que tiveram o atendimento habitual. A confiança nesses resultados é baixa, porque quase todos os estudos não sortearam as crianças e os pais, que sabiam o grupo, responderam parte das medidas.",
+      "nao_responde": "Não mostra que o efeito vem das horas intensivas (e não da abordagem em si), nem que se mantém depois do fim do tratamento (seguimento só em 2 estudos, sem diferença clara). Não cobre crianças com mais de 6 anos, nem crianças com deficiência intelectual mais grave (efeito de piso nos testes de QI). Não informa sobre qualidade de vida nem sobre danos, que quase não foram medidos. Também não compara EIBI com outras abordagens ativas.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "A intervenção comportamental intensiva precoce (EIBI, mais de 24 h por semana, por 2 a 3 anos) pode melhorar comportamento adaptativo, QI e linguagem em crianças com menos de 6 anos, comparada ao atendimento habitual, mas a evidência é de certeza baixa."
+    },
+    {
+      "id": "eibi-sintomas",
+      "pergunta": {
+        "populacao": "Crianças autistas com menos de 6 anos no início do tratamento",
+        "intervencao": "Intervenção comportamental intensiva precoce (EIBI)",
+        "comparador": "Atendimento habitual",
+        "desfecho": "Gravidade das características do autismo e comportamentos problema",
+        "momento": "Pós-tratamento (cerca de 2 anos)"
+      },
+      "fontes": [
+        {
+          "fonte": "cochrane-reichow-2018-eibi",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Mesma avaliação da revisão (confiança baixa, ver afirmação eibi-desenvolvimento). Para estes dois desfechos a base é ainda menor: só 2 ensaios não randomizados em cada (Magiati 2007 e Remington 2007 para sintomas; Remington 2007 e Smith 2000 para comportamento problema), 81 e 67 crianças, ambos com intervalo que inclui ausência de efeito. Há inconsistência interna: o texto da discussão fala em evidência fraca de melhora, mas os resultados não são significativos.",
+          "dominios": [
+            {"dominio": "Protocolo registrado/publicado antes", "nivel": "atendido", "motivo": "Protocolo publicado em 2011."},
+            {"dominio": "Viés de publicação", "nivel": "não atendido (justificado)", "motivo": "Só 5 estudos; nenhum teste possível."},
+            {"dominio": "Método estatístico", "nivel": "parcial", "motivo": "Meta-análise de apenas 2 estudos por desfecho; medidas diferentes combinadas por SMD; heterogeneidade de 41% em comportamento problema."},
+            {"dominio": "Risco de viés considerado na interpretação", "nivel": "atendido", "motivo": "GRADE muito baixo para os dois desfechos."}
+          ],
+          "evidencias": [
+            {"o_que": "Sintomas do autismo: direção favorável, mas sem significância (SMD −0,34, IC −0,79 a 0,11, 81 crianças)", "trecho": "although this difference was not statistically significant"},
+            {"o_que": "Comportamento problema: sem diferença estatística (SMD −0,58, IC −1,24 a 0,07, 67 crianças)", "trecho": "indicating no statistical differences between EIBI and TAU"},
+            {"o_que": "GRADE muito baixo para os dois desfechos, por haver só 2 estudos", "trecho": "we judged the quality of evidence for autism symptom severity and problem behavior as very low"},
+            {"o_que": "A discussão afirma melhora que os resultados não sustentam estatisticamente", "trecho": "The results provide weak evidence that EIBI improves adaptive behavior and autism symptom severity."}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "baixa",
+        "dominios": {
+          "risco_de_vies": "grave: ensaios não randomizados, medidas relatadas pelos pais que sabiam o grupo (ADI-R, ASQ, DBC, CBCL), baixa cegueira",
+          "inconsistencia": "não avaliável com 2 estudos; I2 = 0% para sintomas e 41% para comportamento problema",
+          "evidencia_indireta": "medidas de sintomas variaram (ADI-R, ASQ) e as de comportamento problema também (DBC, CBCL); comparador em Smith 2000 foi treinamento de pais",
+          "imprecisao": "muito grave: 81 e 67 crianças; os intervalos de confiança incluem ausência de efeito e efeito moderado",
+          "vies_de_publicacao": "não avaliável"
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": "Cochrane: muito baixa para gravidade do autismo e para comportamento problema (rebaixada em 3 níveis por estudos não randomizados, risco de viés e poucos estudos)."
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Nos poucos estudos que mediram, as crianças com a intervenção intensiva tiveram um pouco menos sintomas de autismo e de comportamentos difíceis, mas a diferença pode ter sido por acaso. Os dados são tão escassos e frágeis que não dá para dizer se a intervenção reduz esses sintomas.",
+      "nao_responde": "Não permite concluir que a intervenção reduz ou que não reduz os sintomas centrais do autismo ou os comportamentos problema. Dois estudos por desfecho não bastam, e as medidas foram relatadas por pais que sabiam o grupo. Não informa sobre efeito a longo prazo.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Ainda não se sabe se a intervenção comportamental intensiva reduz a gravidade das características do autismo e os comportamentos problema: os estudos disponíveis são poucos e não mostraram diferença estatística clara."
+    },
+    {
+      "id": "mais-horas",
+      "pergunta": {
+        "populacao": "Crianças autistas de até 8 anos (média de cerca de 4 anos na metarregressão; 12 a 30 meses no ECR)",
+        "intervencao": "Maior quantidade de horas de intervenção (intensidade diária, duração e intensidade cumulativa)",
+        "comparador": "Menor quantidade de horas da mesma intervenção",
+        "desfecho": "Ganhos em qualquer domínio do desenvolvimento (linguagem, cognição, sintomas)",
+        "momento": "Fim da intervenção (12 meses no ECR; 24 meses de seguimento)"
+      },
+      "fontes": [
+        {
+          "fonte": "sandbank-intensidade-horas",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Metarregressão de 144 estudos (9038 crianças) tirados de uma metanálise prévia, com modelos que controlam desenho, viés de detecção, idade e domínio. Pontos fortes: grande amostra, três medidas de dose, métodos robustos para dependência entre efeitos. Limitações: a dose não foi randomizada dentro dos estudos (comparação entre estudos), intensidade diária e cumulativa disponíveis em menos de dois terços dos estudos, horas de cuidadores equiparadas às de terapeutas, nenhuma correção para múltiplos testes, protocolo e viés de publicação não relatados no texto. Confiança: baixa.",
+          "dominios": [
+            {"dominio": "Busca abrangente", "nivel": "atendido (pela metanálise-mãe)", "motivo": "Usa a base de uma metanálise com busca até novembro de 2021; a busca em si está na publicação original."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "parcial", "motivo": "Viés de detecção entra como covariável, mas não há avaliação completa por estudo no texto."},
+            {"dominio": "Método estatístico", "nivel": "atendido, com ressalvas", "motivo": "Modelo de efeitos correlacionados e hierárquicos; associação entre estudos pode refletir confusão (por exemplo, abordagens diferentes)."},
+            {"dominio": "Viés de publicação", "nivel": "não relatado", "motivo": "Não aparece no texto lido."},
+            {"dominio": "Dados de dose", "nivel": "limitação", "motivo": "Intensidade diária e cumulativa só em menos de dois terços dos estudos; mais informações ausentes em estudos de NDBI e desenvolvimentais."}
+          ],
+          "evidencias": [
+            {"o_que": "Nenhuma associação significativa entre horas e efeito, em qualquer abordagem ou desfecho", "trecho": "We failed to find robust evidence that intervention amount was associated with intervention effects, regardless of intervention approach or outcome type."},
+            {"o_que": "Intensidade diária não associada ao efeito em nenhum tipo (comportamental: −0,03, IC −0,17 a 0,10 por dobro de horas)", "trecho": "daily intensity was not significantly associated with effect sizes for any of the intervention types"},
+            {"o_que": "Intensidade cumulativa também sem associação", "trecho": "cumulative intensity was not significantly associated with effectiveness for any intervention type"},
+            {"o_que": "Os autores avisam que ausência de achado não prova ausência de associação", "trecho": "In failing to find evidence supporting an association between intervention amount and intervention effects, we have not proven that such associations are null."},
+            {"o_que": "Dados de intensidade ausentes em parte dos estudos", "trecho": "we were often unable to extract daily and cumulative intensity from studies that failed to report this information"},
+            {"o_que": "Amostra: 144 estudos, 9038 crianças, idade média de 49,3 meses", "trecho": "A total of 144 studies including 9038 children (mean [SD] age, 49.3 [17.2] months"}
+          ]
+        },
+        {
+          "fonte": "rogers-2021-intensidade-ecr",
+          "ferramenta": "RoB 2",
+          "julgamento": "ECR multicêntrico, simples-cego, por intenção de tratar, com 87 crianças de 12 a 30 meses, comparando 15 e 25 h por semana por 12 meses (horas realmente recebidas: média de 12,4 e 20,8 h). Risco de viés geral: algumas preocupações. Resultado: sem efeito principal da intensidade nos 4 desfechos; um efeito sobre a gravidade do autismo condicionado à gravidade inicial e visto em apenas 1 de 3 locais. Estudo pequeno, sem grupo sem tratamento.",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "algumas preocupações", "motivo": "Sorteio por programa de computador em centro independente, estratificado, grupos equilibrados na linha de base; porém houve atribuição compensatória para equilibrar amostras."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "baixo", "motivo": "Análise por intenção de tratar, fidelidade monitorada, pouco tratamento externo (1 a 2 h por semana); cuidadores sabiam o grupo (inevitável)."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "algumas preocupações", "motivo": "Modelo misto usa dados parciais, mas o fluxo de participantes está só na figura CONSORT, e a perda ao longo de 24 meses não está descrita no texto."},
+            {"dominio": "Mensuração do desfecho", "nivel": "algumas preocupações", "motivo": "Avaliadores e codificadores não sabiam o grupo, mas parte dos compostos usa relato de cuidadores que sabiam."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "baixo", "motivo": "Estudo registrado (NCT02272192), hipóteses e 4 desfechos compostos definidos de antemão."}
+          ],
+          "evidencias": [
+            {"o_que": "Sem efeito principal de intensidade nem de estilo", "trecho": "Neither style nor intensity had main effects on the 4 outcome variables."},
+            {"o_que": "Sem efeito principal da intensidade em nenhuma trajetória", "trecho": "Overall, there was no main effect of treatment intensity on trajectories of any dependent variable"},
+            {"o_que": "Amostra: 87 crianças com idade média de 23,4 meses, 15 ou 25 h por 12 meses", "trecho": "A total of 87 children with ASD, mean age 23.4 months"},
+            {"o_que": "Horas realmente recebidas ficaram em cerca de 83% do previsto", "trecho": "Both groups received an average of 83% of the hours scheduled"},
+            {"o_que": "Avaliadores cegos, cuidadores não", "trecho": "Caregivers were not naive to assignment, and caregiver reports were used in some measures."},
+            {"o_que": "Os autores não descartam efeito: 25 h foi melhor para sintomas em 1 local", "trecho": "25 hours of intervention was found to be more efficacious than 15 hours for improving core autism symptoms in 1 site"},
+            {"o_que": "Poder insuficiente para testes por local", "trecho": "We were underpowered to conduct within-site tests to determine the initial severity of disability values at which intensity levels mattered."}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "não grave para o ECR (algumas preocupações); a metarregressão é observacional quanto à dose, o que a limita (confusão entre estudos)",
+          "inconsistencia": "não grave: metarregressão e ECR apontam na mesma direção (sem ganho com mais horas); um efeito em 1 local do ECR sem replicação",
+          "evidencia_indireta": "grave: a metarregressão compara estudos diferentes (abordagens, populações, desfechos), e o único ECR de dose usou 15 vs 25 h, 12 meses, em crianças de 12 a 30 meses e com terapeutas da pesquisa, longe de 40 h por semana",
+          "imprecisao": "grave: ECR com 87 crianças e cerca de 20 por grupo, sem intervalos de confiança no texto; na metarregressão os intervalos excluem efeitos grandes por dobro de horas, mas os autores dizem que não provam ausência",
+          "vies_de_publicacao": "não avaliado em nenhuma fonte"
+        },
+        "certeza": "baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Duas fontes, uma análise de 144 estudos e um estudo sorteado, não encontraram que mais horas de terapia levem a resultados melhores. Isso não prova que as horas não importam, porque o estudo sorteado foi pequeno e a análise compara estudos diferentes entre si.",
+      "nao_responde": "Não responde se existe um mínimo de horas necessário, nem qual é a quantidade ideal para cada criança. Não compara 40 h por semana com valores baixos. Não informa sobre danos de intensidade alta (nenhum estudo os monitorou) nem sobre crianças com maior necessidade de apoio. Estudos quase experimentais antigos que sugeriam benefício confundem horas com tipo de intervenção.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Não há evidência robusta de que mais horas de intervenção levem a melhores resultados; o que existe não mostrou ganho adicional, mas ainda é pouco para descartar benefício em algumas crianças."
+    },
+    {
+      "id": "estilo-denver-tentativas",
+      "pergunta": {
+        "populacao": "Crianças autistas de 12 a 30 meses na entrada",
+        "intervencao": "Modelo Denver (naturalista, ESDM) 1:1, 15 ou 25 h por semana por 12 meses",
+        "comparador": "Ensino por tentativas discretas (EIBI) 1:1, nas mesmas horas",
+        "desfecho": "Gravidade do autismo, linguagem expressiva, linguagem receptiva e habilidade não verbal",
+        "momento": "12 meses (fim do tratamento) e 24 meses (seguimento)"
+      },
+      "fontes": [
+        {
+          "fonte": "rogers-2021-intensidade-ecr",
+          "ferramenta": "RoB 2",
+          "julgamento": "Mesmo ECR e mesma avaliação de risco de viés da afirmação anterior (algumas preocupações). Para o estilo, não houve efeito principal nem moderação por gravidade inicial em nenhum dos 4 desfechos. Ressalvas: estudo único, 87 crianças, sem grupo sem tratamento (não se sabe se cada abordagem foi responsável pelos ganhos), e os dois estilos convergiram na prática: as equipes adaptavam cada método com elementos do outro conforme a gravidade, o que pode reduzir diferenças.",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "algumas preocupações", "motivo": "Sorteio por centro independente e estratificado, mas com atribuição compensatória para equilibrar os braços."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "algumas preocupações", "motivo": "Fidelidade de implementação alta e semelhante (EIBI 4,15; ESDM 4,3 em 5), mas houve modificações cruzadas entre estilos conforme a criança."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "algumas preocupações", "motivo": "Perdas não detalhadas no texto; análise por intenção de tratar com modelo misto."},
+            {"dominio": "Mensuração do desfecho", "nivel": "algumas preocupações", "motivo": "Avaliadores cegos; parte dos compostos usa relato de cuidadores."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "baixo", "motivo": "Registro NCT02272192, desfechos compostos definidos de antemão."}
+          ],
+          "evidencias": [
+            {"o_que": "Sem efeito do estilo sobre nenhuma trajetória", "trecho": "Overall, there was no evidence that treatment style had effects on the trajectories for any of the dependent variables over time"},
+            {"o_que": "Conclusão geral: nem estilo nem intensidade tiveram efeito global", "trecho": "Neither style nor intensity had main effects on the 4 outcome variables."},
+            {"o_que": "Os estilos foram aplicados com fidelidade semelhante", "trecho": "There were no significant differences between them (Cohen’s between-group d = −0.16; 95% CI — 0.59 to 0.27)."},
+            {"o_que": "Autores pedem replicação antes de mudar a prática", "trecho": "replication is necessary before practice alterations might be addressed"},
+            {"o_que": "Estudo restrito à idade de 12 a 30 meses", "trecho": "age 12 to 30 months at the time of assessment"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "algumas preocupações (não rebaixado, ou no máximo um nível); estudo único e cego para avaliadores",
+          "inconsistencia": "não avaliável com um único estudo",
+          "evidencia_indireta": "grave: crianças de 12 a 30 meses, terapeutas contratados pela pesquisa em formato 1:1 com coaching de cuidadores, 12 meses; estilos adaptados um ao outro; pouco comparável a programas da comunidade",
+          "imprecisao": "grave: 87 crianças em 4 grupos, sem intervalos de confiança no texto; a diferença planejada era detectável com 90% de poder, mas a amostra ficou abaixo da planejada (108)",
+          "vies_de_publicacao": "não avaliável"
+        },
+        "certeza": "baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em um estudo sorteado com 87 crianças pequenas, o modelo Denver e o ensino por tentativas discretas deram resultados parecidos depois de um ano, sem vantagem clara de nenhum dos dois. É só um estudo, e ainda não se sabe se o resultado vale para outras idades e outros contextos.",
+      "nao_responde": "Não mostra que os dois estilos são equivalentes (só que não houve diferença detectável). Não compara com ausência de tratamento, não cobre crianças acima de 30 meses e não testa programas feitos por equipes da comunidade. Não permite dizer qual estilo serve melhor para uma criança específica.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Em um estudo sorteado com crianças de 12 a 30 meses, o modelo Denver (naturalista) e o ensino por tentativas discretas (ABA estruturada) não mostraram diferença nos resultados; ainda é preciso replicar."
+    }
+  ]
+}

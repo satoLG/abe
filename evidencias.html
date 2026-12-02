@@ -72,6 +72,9 @@ try {
 } catch {
   $('conta').textContent = 'Não foi possível carregar a síntese.';
 }
+function data(iso) {
+  return iso.split('-').reverse().join('/');
+}
 function agrupar(lista) {
   const m = new Map();
   for (const x of lista) m.set(x.tema, [...(m.get(x.tema) ?? []), x]);
@@ -91,7 +94,13 @@ function item(x, fontes) {
     ul.append(li);
   }
   det.append(el('summary', 'Números, ressalvas e fontes'), el('p', x.numeros), el('p', 'O que isto não diz: ' + x.ressalva), ul);
-  art.append(medalha(x.selo), selo, el('h3', x.texto), el('p', x.porque), el('p', 'Idade estudada: ' + x.idade, 'mut'), det);
+  if (x.avaliacao) {
+    const v = x.avaliacao;
+    det.append(el('p', `Certeza (GRADE): ${v.certeza.replace('_', ' ')} · avaliado por ${v.modelo} em ${data(v.data)} · ${v.trechos_conferidos} trechos conferidos no texto`, 'mut'));
+  }
+  art.append(medalha(x.selo), selo, el('h3', x.texto), el('p', x.porque), el('p', 'Idade estudada: ' + x.idade, 'mut'));
+  for (const m of x.historico ?? []) art.append(el('p', `Selo mudou em ${data(m.data)}: era "${NOMES[m.de]}". ${m.motivo}`, 'mut'));
+  art.append(det);
   return art;
 }
 </script>

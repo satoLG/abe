@@ -1,0 +1,633 @@
+{
+  "avaliacoes": [
+    {
+      "id": "naturalistas-comunicacao",
+      "pergunta": {
+        "populacao": "Crianças autistas menores de 8 anos (média 56 meses)",
+        "intervencao": "Intervenções naturalistas desenvolvimentais-comportamentais (NDBI), como Early Start Denver Model, JASPER e ensino de resposta pivotal",
+        "comparador": "Grupo controle (sem tratamento, tratamento usual ou lista de espera)",
+        "desfecho": "Comunicação social",
+        "momento": "Pós-intervenção (variável entre estudos)"
+      },
+      "fontes": [
+        {
+          "fonte": "sandbank-2023-bmj-project-aim",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão sistemática com meta-análise ampla (252 estudos, 173 ensaios randomizados), análise estratificada por risco de viés. Confiança geral baixa: atualização não registrada (item crítico). Os próprios autores limitam a confiança nas estimativas de NDBI pelo alto risco de viés de detecção.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "não (falha crítica)", "motivo": "A atualização não foi registrada, embora tenha replicado os procedimentos da revisão anterior."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Dez bases, registros de ensaios, dissertações e contato com pesquisadores."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "não relatado no texto", "motivo": "Há fluxograma PRISMA (Fig 1), mas sem lista justificada nos trechos disponíveis."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Avaliado segundo orientação Cochrane, com viés de detecção e relato por cuidadores."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Variância robusta para efeitos correlacionados dentro dos estudos."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Resultados apresentados por níveis crescentes de restrição de viés."},
+            {"dominio": "Viés de publicação", "nivel": "sim", "motivo": "Teste de Egger; assimetria de funil detectada nos modelos gerais."}
+          ],
+          "evidencias": [
+            {"o_que": "Efeito de NDBI em comunicação social nos ensaios randomizados (g=0,35; IC95% 0,23 a 0,47)", "trecho": "social communication (0.35, 0.23 to 0.47; P<0.001), and measures of diagnostic characteristics of autism (0.38, 0.17 to 0.59; P=0.002)"},
+            {"o_que": "Com avaliação mascarada, só o desfecho de características diagnósticas permaneceu significativo; comunicação social não foi significativa (g=0,11)", "trecho": "Only the effect on measures of diagnostic characteristics of autism was statistically significant."},
+            {"o_que": "Autores limitam a confiança por viés de detecção", "trecho": "our confidence in these estimates is limited by reliance on measures that are subject to high detection bias"},
+            {"o_que": "Assimetria de funil, sugerindo viés de publicação", "trecho": "there was evidence for funnel plot asymmetry (B=2.98, P<0.001)"},
+            {"o_que": "Atualização não registrada", "trecho": "This update was not registered but replicated procedures used in the previous meta-analysis."}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "grave (-1): a maior parte dos desfechos de comunicação social vem de interações com cuidadores sem mascaramento; a estimativa fica em g=0,11 (IC inclui zero) quando se exclui alto risco de detecção.",
+          "inconsistencia": "não grave: heterogeneidade moderada (tau2 0,047).",
+          "evidencia_indireta": "leve, sem rebaixar: o grupo NDBI mistura várias intervenções (Denver, JASPER, ensino de resposta pivotal) e o desfecho é frequentemente próximo e ligado ao contexto da intervenção.",
+          "imprecisao": "não grave na estimativa geral (IC 0,23 a 0,47).",
+          "vies_de_publicacao": "suspeito (-1): assimetria de funil em todos os modelos; sem significância dentro de cada tipo de intervenção após correção."
+        },
+        "certeza": "baixa",
+        "grade_publicado": null
+      },
+      "direcao": "favoravel",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Estudos com sorteio mostram que essas terapias, feitas em brincadeiras do dia a dia, tendem a melhorar a comunicação social. Mas a maior parte dos resultados depende de quem avalia saber qual criança fez a terapia, então a confiança é baixa.",
+      "nao_responde": "Não permite separar Denver de JASPER ou de outras abordagens do grupo; não mostra se a melhora aparece em outros ambientes ou dura no tempo; não confirma o efeito quando as avaliações são totalmente mascaradas.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Intervenções naturalistas (como o modelo Denver e o JASPER) podem melhorar a comunicação social de crianças pequenas, mas a certeza é baixa: o efeito é menor quando quem avalia não sabe qual criança recebeu a terapia."
+    },
+    {
+      "id": "naturalistas-caracteristicas",
+      "pergunta": {
+        "populacao": "Crianças autistas menores de 8 anos",
+        "intervencao": "Intervenções naturalistas desenvolvimentais-comportamentais (NDBI)",
+        "comparador": "Grupo controle",
+        "desfecho": "Pontuação em medidas de características diagnósticas do autismo (por exemplo ADOS, CARS)",
+        "momento": "Pós-intervenção"
+      },
+      "fontes": [
+        {
+          "fonte": "sandbank-2023-bmj-project-aim",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Mesma revisão: confiança geral baixa por falta de registro prévio. Este é o único efeito de NDBI que permaneceu significativo quando restrito a ensaios randomizados com baixo risco de viés de detecção (g=0,30; IC95% 0,03 a 0,57), efeito pequeno e com limite inferior próximo de zero.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "não (falha crítica)", "motivo": "Atualização não registrada."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Bases múltiplas, registros e contato com autores."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "não relatado no texto", "motivo": "Sem lista justificada nos trechos disponíveis."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Orientação Cochrane, com análise por mascaramento."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Variância robusta."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Análise estratificada por viés."},
+            {"dominio": "Viés de publicação", "nivel": "sim", "motivo": "Egger com assimetria também no modelo de baixo viés de detecção."}
+          ],
+          "evidencias": [
+            {"o_que": "Efeito significativo mesmo com baixo risco de viés de detecção", "trecho": "we found a statistically significant positive effect of NDBIs on measures of the diagnostic characteristics of autism"},
+            {"o_que": "Direção do efeito padronizada: valores positivos indicam melhora (menor pontuação)", "trecho": "Effect sizes were reflected for outcomes for which lower scores were considered adaptive, so that directionality of effect size was consistent across all effects."},
+            {"o_que": "Ressalva dos autores sobre o significado dessas medidas", "trecho": "it is not clear if such outcomes are desirable for autistic people given that measures of core features of autism are not restricted to impairments"},
+            {"o_que": "Assimetria de funil também no subconjunto de baixo viés de detecção", "trecho": "there was evidence for funnel plot asymmetry (B=2.98, P<0.001)"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "não grave para o subconjunto com avaliadores mascarados; os desfechos diagnósticos foram os únicos que sobreviveram à restrição de viés.",
+          "inconsistencia": "não grave: tau2 0,037 no subconjunto de baixo viés.",
+          "evidencia_indireta": "leve: o grupo NDBI inclui várias intervenções e a medida diagnóstica também capta aspectos neutros do autismo.",
+          "imprecisao": "grave (-1): IC95% 0,03 a 0,57; limite inferior próximo de nenhum efeito.",
+          "vies_de_publicacao": "suspeito (-1): assimetria de funil mesmo em ensaios com baixo viés de detecção."
+        },
+        "certeza": "baixa",
+        "grade_publicado": null
+      },
+      "direcao": "favoravel",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em estudos bem controlados, crianças que fizeram essas terapias tiveram uma redução pequena nos escores de testes de características do autismo. A margem de erro é grande e a mudança nos escores não diz, sozinha, se a criança ficou melhor no dia a dia.",
+      "nao_responde": "Não mostra quais características mudaram (provavelmente comunicação social, sem efeito em comportamentos repetitivos), nem se isso melhora a qualidade de vida ou a autonomia; não informa duração do efeito.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "pais-interacao",
+      "pergunta": {
+        "populacao": "Crianças autistas de 1 a 6 anos e seus pais",
+        "intervencao": "Treinamento/coaching de pais para interagir com a criança (intervenção mediada por pais)",
+        "comparador": "Nenhum tratamento ou tratamento usual",
+        "desfecho": "Interação pai-filho: sincronia dos pais (seguir o foco da criança) e atenção compartilhada",
+        "momento": "Fim da intervenção (12 semanas a 1 ano); no PACT também seguimento de cerca de 6 anos"
+      },
+      "fontes": [
+        {
+          "fonte": "cochrane-oono-2013-parent-mediated",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão Cochrane de 17 ensaios (919 crianças); meta-análises com 55 a 316 participantes. Protocolo prévio, busca ampla e lista de excluídos. Não há avaliação de viés de publicação nos trechos disponíveis. Confiança geral baixa. Autores rebaixaram a qualidade para baixa pelo pequeno número de estudos.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "sim", "motivo": "Novo protocolo escrito antes da atualização."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "CENTRAL, MEDLINE, Embase, PsycINFO, ERIC, literatura cinzenta e contato com especialistas."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "sim", "motivo": "23 artigos excluídos com motivos."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Ferramenta Cochrane, dois revisores; só um estudo com baixo risco em todos os domínios."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Efeitos aleatórios, combinando só estudos semelhantes."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "GRADE e análise de sensibilidade por risco de viés."},
+            {"dominio": "Viés de publicação", "nivel": "não relatado no texto", "motivo": "Não consta avaliação nos trechos disponíveis."}
+          ],
+          "evidencias": [
+            {"o_que": "Sincronia dos pais: efeito grande em 3 estudos (244 crianças)", "trecho": "the presence of a large and statistically significant effect in parent synchrony in favour of the parent"},
+            {"o_que": "Atenção compartilhada: efeito pequeno em 3 estudos (215 crianças)", "trecho": "(SMD 0.41; 95% CI 0.14 to 0.68, P value < 0.05)"},
+            {"o_que": "Iniciações da criança: sem diferença significativa", "trecho": "there was no statistically significant difference between the intervention and control groups"},
+            {"o_que": "GRADE publicado: baixa", "trecho": "Quality of evidence has been rated as low across domains due to the small numbers of studies combined"}
+          ]
+        },
+        {
+          "fonte": "pickles-2016-pact",
+          "ferramenta": "RoB 2",
+          "julgamento": "Ensaio randomizado (n=152) com seguimento. Desfecho: sincronia dos pais, codificada por avaliadores cegos em contexto distinto da terapia. Risco geral: algumas preocupações. No seguimento de ~6 anos o efeito na sincronia desapareceu.",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "algumas preocupações", "motivo": "Detalhes da alocação estão em publicação anterior, não neste texto; grupos equilibrados no início."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "algumas preocupações", "motivo": "Pais e terapeutas não podem ser cegados; análise por intenção de tratar."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "algumas preocupações", "motivo": "Seguimento de 77% e 83% nos grupos; grupo PACT com mais pais de maior escolaridade entre os acompanhados."},
+            {"dominio": "Mensuração do desfecho", "nivel": "baixo", "motivo": "Avaliadores cegos à alocação, com confiabilidade relatada."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "baixo", "motivo": "Hipóteses predefinidas e plano estatístico no apêndice; desvios declarados."}
+          ],
+          "evidencias": [
+            {"o_que": "Efeito alto sobre a sincronia dos pais durante o tratamento (mediação)", "trecho": "A strong effect on the targeted parental behaviour (parental synchronous response to child communication during interaction)"},
+            {"o_que": "No seguimento de cerca de 6 anos, sem diferença na sincronia", "trecho": "we found no trace of the group difference in parent synchrony that was previously reported"},
+            {"o_que": "Efeito ao longo de todo o período significativo", "trecho": "the effects of intervention were significant (ES 0·61, 95% CI 0·38 to 0·86, p<0·0001)"},
+            {"o_que": "Avaliadores cegos", "trecho": "Assessment of primary outcomes was done by assessors unaware of treatment allocation."}
+          ]
+        },
+        {
+          "fonte": "sandbank-2023-bmj-project-aim",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Fonte apenas indireta: trata de comunicação social em interações com cuidadores (intervenções desenvolvimentais), não de sincronia ou atenção compartilhada. Confiança geral baixa (atualização não registrada).",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "não (falha crítica)", "motivo": "Atualização não registrada."},
+            {"dominio": "Viés de publicação", "nivel": "sim", "motivo": "Egger realizado, com assimetria."}
+          ],
+          "evidencias": [
+            {"o_que": "Intervenções desenvolvimentais melhoram comunicação em interações com cuidadores (medida próxima, com viés de detecção)", "trecho": "Evidence also shows that developmental interventions improve social communication in interactions with caregivers"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "não grave para este desfecho: observações codificadas por avaliadores cegos; limitações de ocultação de alocação e dados ausentes em alguns estudos.",
+          "inconsistencia": "não grave: efeitos na mesma direção.",
+          "evidencia_indireta": "leve: desfecho próximo (mecanismo da intervenção), não um ganho geral da criança; a sincronia não se manteve no seguimento do PACT.",
+          "imprecisao": "grave (-1): poucos estudos (3) e participantes (215 a 244); o publicado já inclui isso.",
+          "vies_de_publicacao": "não avaliado pela revisão Cochrane."
+        },
+        "certeza": "baixa",
+        "grade_publicado": "Oono 2013: baixa para sincronia dos pais (3 estudos, 244 participantes); atenção compartilhada sem GRADE próprio no texto. Sem divergência."
+      },
+      "direcao": "favoravel",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Quando os pais são treinados, eles passam a responder mais ao que a criança está olhando e fazendo, e há mais atenção compartilhada nas brincadeiras. Esse efeito apareceu de forma clara no fim do tratamento, mas a certeza é baixa e, no maior estudo, a diferença na sincronia sumiu depois de alguns anos.",
+      "nao_responde": "Não mostra se a mudança na interação se traduz em ganhos duradouros para a criança, nem se há mais iniciativa da criança (resultado incerto); não separa o efeito de cada programa.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "pais-linguagem",
+      "pergunta": {
+        "populacao": "Crianças autistas de 1 a 6 anos",
+        "intervencao": "Intervenções mediadas por pais",
+        "comparador": "Nenhum tratamento ou tratamento usual",
+        "desfecho": "Linguagem da criança (expressiva, receptiva, composta)",
+        "momento": "Fim da intervenção; no PACT, cerca de 6 anos depois"
+      },
+      "fontes": [
+        {
+          "fonte": "cochrane-oono-2013-parent-mediated",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão Cochrane. Nas avaliações diretas de linguagem, nenhuma meta-análise foi significativa e todas têm IC amplos; a única diferença significativa veio do relato dos pais (compreensão), com limite inferior próximo de zero. Confiança geral baixa (viés de publicação não relatado). Autores avaliam o conjunto como inconclusivo e inconsistente.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "sim", "motivo": "Novo protocolo antes da atualização."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Várias bases, literatura cinzenta e contato com especialistas."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "sim", "motivo": "23 exclusões com motivos."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Ferramenta Cochrane."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Efeitos aleatórios, separando relato dos pais e avaliação direta."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "GRADE baixa e sensibilidade por risco de viés."},
+            {"dominio": "Viés de publicação", "nivel": "não relatado no texto", "motivo": "Sem avaliação nos trechos disponíveis."}
+          ],
+          "evidencias": [
+            {"o_que": "Resumo dos autores: sem evidência estatística de ganhos na maioria dos desfechos de linguagem", "trecho": "Overall, we did not find statistical evidence of gains from parent"},
+            {"o_que": "Avaliações diretas sugerem efeito sem significância", "trecho": "though not statistically significant they suggest an effect of intervention upon children"},
+            {"o_que": "Compreensão por relato dos pais foi significativa, com IC muito amplo", "trecho": "(MD 36.26; 95% CI 1.31 to 71.20, P value < 0.05)"},
+            {"o_que": "Efeito pequeno e incerto (expressão)", "trecho": "This is a small and uncertain effect"},
+            {"o_que": "Discussão dos autores é mais otimista do que os resultados", "trecho": "demonstrate that children with ASD may make gains in language skills following parent"}
+          ]
+        },
+        {
+          "fonte": "pickles-2016-pact",
+          "ferramenta": "RoB 2",
+          "julgamento": "Ensaio PACT; desfecho de linguagem (composto de seis medidas) avaliado de forma cega aos 10,5 anos de idade. Sem diferença entre grupos. Risco geral: algumas preocupações.",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "algumas preocupações", "motivo": "Detalhes em publicação anterior."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "algumas preocupações", "motivo": "Sem cegamento de pais; intenção de tratar."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "algumas preocupações", "motivo": "20% sem seguimento; assumido dado ausente aleatório, conferido com imputação múltipla."},
+            {"dominio": "Mensuração do desfecho", "nivel": "baixo", "motivo": "Avaliação cega por testes padronizados."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "baixo", "motivo": "Desfecho primário predefinido."}
+          ],
+          "evidencias": [
+            {"o_que": "Sem diferença na linguagem no seguimento (ES 0,15; IC inclui zero)", "trecho": "This child language outcome composite showed no evidence of group difference"},
+            {"o_que": "Avaliação cega", "trecho": "Assessment of primary outcomes was done by assessors unaware of treatment allocation."}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "grave (-1): quase todos os estudos com risco alto em ocultação de alocação, dados incompletos ou relato; só um com baixo risco geral.",
+          "inconsistencia": "variável: estudos discordam em compreensão direta e em comunicação por relato (uma inversão por tipo de informante).",
+          "evidencia_indireta": "leve: medidas muito variadas entre estudos (diretas e por relato).",
+          "imprecisao": "grave (-1 a -2): 64 a 264 participantes por análise, IC amplos que incluem tanto nenhum efeito quanto efeito moderado.",
+          "vies_de_publicacao": "não avaliado."
+        },
+        "certeza": "baixa",
+        "grade_publicado": "Oono 2013: baixa para todos os desfechos de linguagem (joint, expressão, compreensão) e comunicação por relato. Sem divergência."
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Os estudos não mostraram, com segurança, que treinar os pais melhore a fala da criança: as diferenças encontradas foram pequenas e podem ser por acaso. Um grande estudo não achou diferença na linguagem seis anos depois.",
+      "nao_responde": "Não descarta ganhos pequenos ou moderados (os IC são amplos); não permite saber para quais crianças ou programas há benefício; não avalia linguagem funcional no dia a dia além de testes.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Ainda não há evidência clara de que as intervenções aplicadas pelos pais melhorem a linguagem da criança: alguns estudos apontam pequenos ganhos, mas os resultados são incertos e inconsistentes."
+    },
+    {
+      "id": "pact-longo-prazo",
+      "pergunta": {
+        "populacao": "Crianças autistas com autismo central, 2 a 4 anos e 11 meses no início, no Reino Unido",
+        "intervencao": "PACT: terapia de comunicação social mediada por pais, 1 ano (12 sessões e apoio mensal)",
+        "comparador": "Tratamento usual",
+        "desfecho": "Gravidade de sintomas de autismo (ADOS CSS), avaliada de forma cega",
+        "momento": "Cerca de 5,75 anos após o fim do tratamento (idade média 10,5 anos)"
+      },
+      "fontes": [
+        {
+          "fonte": "pickles-2016-pact",
+          "ferramenta": "RoB 2",
+          "julgamento": "Seguimento de um único ensaio randomizado (n=152; 121 avaliados no seguimento). Desfecho cego, mas ADOS CSS com codificação atualizada depois do relatório original, 20% de perda e diferenças demográficas entre os acompanhados. A estimativa só do seguimento tem IC que inclui zero; o efeito significativo vem da média de todo o período. Risco geral: algumas preocupações.",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "algumas preocupações", "motivo": "Randomização descrita em artigo anterior, não neste texto."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "algumas preocupações", "motivo": "Sem cegamento dos pais; intenção de tratar."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "algumas preocupações", "motivo": "ADOS avaliado em 77% e 83%; grupo PACT com mais pais de maior escolaridade; ajustes feitos."},
+            {"dominio": "Mensuração do desfecho", "nivel": "baixo", "motivo": "ADOS por avaliadores cegos; as escalas de pais (SCQ, RBQ) não eram cegas, mas são secundárias."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "algumas preocupações", "motivo": "Hipóteses predefinidas, mas a medida principal (ADOS CSS) usa codificação atualizada, diferente do relatório original."}
+          ],
+          "evidencias": [
+            {"o_que": "No seguimento, a estimativa pontual favorece PACT, mas o IC inclui nulo", "trecho": "the point estimate of ADOS CSS showed a continuing group difference in symptoms, but with a CI that included the null"},
+            {"o_que": "Efeito médio de todo o período (inclui o fim do tratamento e o seguimento)", "trecho": "The combined mean treatment effects on symptom severity, as estimated from the AUC, showed significantly lower severity scores in the PACT intervention group"},
+            {"o_que": "Perdas no seguimento", "trecho": "59 (77%) of 77 participants assigned to the PACT intervention group and 62 (83%) of 75 participants"},
+            {"o_que": "Desequilíbrio entre os acompanhados", "trecho": "participants in the PACT intervention group were more likely to be boys"},
+            {"o_que": "Codificação do desfecho principal atualizada depois do estudo original", "trecho": "The updated ADOS CSS coding, which has been published since our original report"},
+            {"o_que": "Relato dos pais (sem cegamento) mostra efeito maior", "trecho": "showed clear and substantial treatment effects at follow"},
+            {"o_que": "Limite de generalização", "trecho": "we cannot be sure how our results would generalise to young children with less severe symptoms"}
+          ]
+        },
+        {
+          "fonte": "cochrane-oono-2013-parent-mediated",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão Cochrane de curto prazo: não avalia seguimento de anos. Mostra redução da gravidade logo após a intervenção (6 estudos, 316 crianças), com ressalva de que a conclusão pode mudar. Confiança geral baixa.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "sim", "motivo": "Novo protocolo antes da atualização."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Várias bases e literatura cinzenta."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "sim", "motivo": "Exclusões com motivos."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Ferramenta Cochrane."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Efeitos aleatórios."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "GRADE e sensibilidade."},
+            {"dominio": "Viés de publicação", "nivel": "não relatado no texto", "motivo": "Sem avaliação nos trechos disponíveis."}
+          ],
+          "evidencias": [
+            {"o_que": "Redução de gravidade logo após a intervenção", "trecho": "indicated there was a statistically significant effect in reduced severity of autism characteristics after intervention"},
+            {"o_que": "Incerteza declarada", "trecho": "the conclusions are likely to change with future publication of high"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "grave (-1): 20% sem seguimento com desequilíbrio demográfico, mudança na codificação do desfecho principal e média de períodos curto e longo.",
+          "inconsistencia": "não avaliável: um único ensaio (a meta-análise de curto prazo não mostra heterogeneidade).",
+          "evidencia_indireta": "leve: só crianças com autismo central, 2-4 anos, Reino Unido; um único programa.",
+          "imprecisao": "grave (-1): no seguimento o IC inclui nenhum efeito (ES 0,70; -0,05 a 1,47); 121 participantes avaliados.",
+          "vies_de_publicacao": "não avaliável com um único estudo."
+        },
+        "certeza": "baixa",
+        "grade_publicado": null
+      },
+      "direcao": "favoravel",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Num estudo com sorteio, as crianças cujos pais fizeram o PACT tinham, em média, sintomas de autismo menos intensos ao longo de cerca de 6 anos. Mas é um só estudo, e na avaliação final isolada a diferença poderia ser por acaso.",
+      "nao_responde": "Não mostra se outros programas mediados por pais têm efeito duradouro; não confirma efeito na linguagem, na adaptação ou na saúde mental depois dos 10 anos; não diz se vale para crianças com sintomas mais leves.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Em um estudo com sorteio (PACT), crianças cujos pais fizeram a terapia tiveram sintomas de autismo menos intensos ao longo de cerca de 6 anos, mas na avaliação final isolada o resultado ainda era incerto e vale só para esse programa."
+    },
+    {
+      "id": "pais-estresse",
+      "pergunta": {
+        "populacao": "Pais de crianças autistas de até 6 anos",
+        "intervencao": "Intervenções em que os pais participam (mediadas por pais; EIBI com componente familiar)",
+        "comparador": "Nenhum tratamento ou tratamento usual",
+        "desfecho": "Estresse dos pais",
+        "momento": "Pós-intervenção"
+      },
+      "fontes": [
+        {
+          "fonte": "cochrane-oono-2013-parent-mediated",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Meta-análise de apenas 2 estudos (55 participantes) sem redução significativa do estresse (SMD -0,17; IC95% -0,70 a 0,36), GRADE baixa. Estudos não incluídos na meta-análise tiveram conclusão semelhante. Confiança geral baixa.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "sim", "motivo": "Novo protocolo antes da atualização."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Bases e literatura cinzenta."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "sim", "motivo": "Exclusões com motivos."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Ferramenta Cochrane."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Efeitos aleatórios."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "GRADE para estresse: baixa."},
+            {"dominio": "Viés de publicação", "nivel": "não relatado no texto", "motivo": "Sem avaliação nos trechos disponíveis."}
+          ],
+          "evidencias": [
+            {"o_que": "Sem diferença significativa em estresse (2 estudos, 55 crianças)", "trecho": "which recruited 55 children, there was no statistically significant difference in parent stress between the parent"},
+            {"o_que": "Conclusão dos autores", "trecho": "No significant reduction in parent stress was demonstrated in this review"},
+            {"o_que": "Evidência considerada inconclusiva; recomendação de monitorar estresse", "trecho": "Evidence of whether such interventions may reduce parent stress is inconclusive."},
+            {"o_que": "Efeito pequeno e incerto", "trecho": "This is a small and uncertain effect"}
+          ]
+        },
+        {
+          "fonte": "cochrane-reichow-2018-eibi",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão de EIBI (5 estudos, 1 randomizado e 4 controlados não randomizados). O estresse dos pais foi relatado por apenas um estudo (Remington 2007, grupos por preferência dos pais), sem diferença significativa. Confiança geral baixa: junta estudos randomizados e não randomizados e não avalia viés de publicação (poucos estudos).",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "sim", "motivo": "Protocolo publicado em 2011."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Mais de 15 bases e registros, sem limite de data ou idioma."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "parcial", "motivo": "Apenas cinco exclusões-chave são detalhadas nos trechos disponíveis."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Ferramenta Cochrane; alto risco de detecção em todos os estudos."},
+            {"dominio": "Método estatístico", "nivel": "parcial", "motivo": "Combina um ensaio randomizado com quatro não randomizados; os autores reconhecem a falta de consenso."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Qualidade baixa a muito baixa e cautela declarada."},
+            {"dominio": "Viés de publicação", "nivel": "não avaliado", "motivo": "Poucos estudos para gráfico de funil."}
+          ],
+          "evidencias": [
+            {"o_que": "Só um estudo relatou estresse dos pais", "trecho": "One study (Remington 2007) reported data on parental stress"},
+            {"o_que": "Sem diferença significativa entre os pais", "trecho": "not a statistically significant difference in the levels of stress between parents of children in the treatment and comparison groups at post"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "não grave para os dois ensaios da meta-análise (um com baixo risco geral, outro com alto risco de detecção); o estudo da EIBI não é randomizado.",
+          "inconsistencia": "não avaliável: dois estudos pequenos.",
+          "evidencia_indireta": "leve: instrumentos diferentes e programas diferentes; EIBI não é essencialmente mediada por pais.",
+          "imprecisao": "grave (-2): 55 participantes; IC95% -0,70 a 0,36 compatível com redução moderada ou aumento do estresse.",
+          "vies_de_publicacao": "não avaliável."
+        },
+        "certeza": "baixa",
+        "grade_publicado": "Oono 2013: baixa para estresse dos pais (2 estudos, 55 participantes). Reichow 2018 não publica GRADE para estresse. Sem divergência."
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Os estudos não mostraram que participar da terapia reduza o estresse dos pais, mas eram poucos e pequenos, então também não dá para dizer que não reduz. Os autores recomendam acompanhar o estresse das famílias.",
+      "nao_responde": "Não diz se o estresse aumenta com a carga de treinar e aplicar a terapia (não foi possível explorar); não cobre bem qualidade de vida ou saúde mental dos pais.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Ainda não se sabe se as intervenções em que os pais participam reduzem o estresse deles: os poucos estudos não mostraram redução clara, e é importante acompanhar o estresse das famílias."
+    },
+    {
+      "id": "comportamentais-socioemocional",
+      "pergunta": {
+        "populacao": "Crianças autistas menores de 8 anos",
+        "intervencao": "Intervenções comportamentais (principalmente focadas em um objetivo, como treino de comunicação funcional)",
+        "comparador": "Grupo controle",
+        "desfecho": "Comportamento socioemocional ou desafiador",
+        "momento": "Pós-intervenção"
+      },
+      "fontes": [
+        {
+          "fonte": "sandbank-2023-bmj-project-aim",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Mesma revisão (confiança geral baixa). Efeito significativo nos ensaios randomizados (g=0,58; IC95% 0,11 a 1,06), mas conduzido por relato sem mascaramento de cuidadores ou professores; sem estimativa possível quando esses relatos são excluídos.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "não (falha crítica)", "motivo": "Atualização não registrada."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Bases múltiplas e registros."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "não relatado no texto", "motivo": "Sem lista nos trechos disponíveis."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Orientação Cochrane."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Variância robusta."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Os autores apontam a dependência de relatos não mascarados."},
+            {"dominio": "Viés de publicação", "nivel": "sim", "motivo": "Egger com assimetria geral."}
+          ],
+          "evidencias": [
+            {"o_que": "Efeito significativo em ensaios randomizados (g=0,58)", "trecho": "Statistically significant effects were estimated for behavioral interventions on social emotional or challenging behavior (g=0.58, 95% confidence interval 0.11 to 1.06)"},
+            {"o_que": "Efeito depende de relato não mascarado", "trecho": "These estimates are mainly driven by effects from unmasked caregiver or teacher report measures."},
+            {"o_que": "Autores qualificam como efeito possível", "trecho": "behavioral interventions might have moderate positive effects on social emotional or challenging behavior outcomes"},
+            {"o_que": "Aumento de ensaios veio de intervenções focadas", "trecho": "this increase was mostly due to randomized tests of focused behavioral interventions"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "muito grave (-2): efeito vem de relato de cuidadores e professores sem mascaramento (viés placebo por procuração); sem estimativa quando excluídos.",
+          "inconsistencia": "grave (-1): heterogeneidade alta (tau2 0,334).",
+          "evidencia_indireta": "leve: abordagens focadas muito variadas.",
+          "imprecisao": "grave (-1): IC95% 0,11 a 1,06.",
+          "vies_de_publicacao": "suspeito (-1): assimetria de funil geral."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Pais e professores relataram menos comportamentos difíceis depois de intervenções comportamentais focadas, mas eles sabiam que a criança estava em terapia, o que pode inflar o resultado. Não há ainda medidas feitas por quem não sabe quem fez a terapia para confirmar.",
+      "nao_responde": "Não confirma melhora com avaliadores mascarados; quase não há ensaios de intervenção comportamental intensiva (EIBI); não informa o efeito a longo prazo.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Intervenções comportamentais focadas podem reduzir comportamentos desafiadores segundo o relato de pais e professores, mas esse resultado ainda não foi confirmado por avaliadores que não sabiam qual criança recebeu a terapia."
+    },
+    {
+      "id": "outras-abordagens",
+      "pergunta": {
+        "populacao": "Crianças autistas menores de 8 anos",
+        "intervencao": "Integração sensorial, musicoterapia, terapia assistida por animais, TEACCH",
+        "comparador": "Grupo controle",
+        "desfecho": "Desenvolvimento (qualquer desfecho)",
+        "momento": "Pós-intervenção"
+      },
+      "fontes": [
+        {
+          "fonte": "sandbank-2023-bmj-project-aim",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "A revisão (confiança geral baixa) não conseguiu estimar efeitos dessas abordagens por falta de estudos controlados (6 a 10 estudos por tipo; TEACCH com poucos ensaios randomizados). Ausência de estimativa não é prova de ausência de efeito.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "não (falha crítica)", "motivo": "Atualização não registrada."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Bases múltiplas e registros."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "não relatado no texto", "motivo": "Sem lista nos trechos disponíveis."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Orientação Cochrane."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Estimativas só com mais de 5 graus de liberdade."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Os autores pedem cautela."},
+            {"dominio": "Viés de publicação", "nivel": "sim", "motivo": "Egger realizado."}
+          ],
+          "evidencias": [
+            {"o_que": "Estudos insuficientes para estimar efeitos", "trecho": "There were not enough controlled studies of animal assisted interventions, cognitive behavioral therapy, music therapy, sensory integration, or sensory based interventions to generate summary estimates of their effects on any outcome for young children."},
+            {"o_que": "TEACCH sem ensaios randomizados suficientes", "trecho": "there were not enough randomized controlled trials of TEACCH to generate summary effects for any outcome."},
+            {"o_que": "Autores pedem pesquisas mais rigorosas", "trecho": "there is a need for more rigorous research evaluating the efficacy of such approaches"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "não avaliável: sem estimativa.",
+          "inconsistencia": "não avaliável.",
+          "evidencia_indireta": "não avaliável.",
+          "imprecisao": "muito grave (-2): número de estudos insuficiente para estimar efeito.",
+          "vies_de_publicacao": "não avaliável."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Para essas abordagens, ainda não há estudos bem feitos em número suficiente para saber se ajudam o desenvolvimento. Isso não quer dizer que não funcionem, só que não dá para afirmar.",
+      "nao_responde": "Não mostra se elas ajudam ou atrapalham; não compara com outras abordagens; não avalia benefícios que a família considera importantes, como conforto ou bem-estar.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Para integração sensorial, musicoterapia, terapia com animais e TEACCH ainda não há estudos controlados suficientes para dizer se melhoram o desenvolvimento de crianças pequenas."
+    },
+    {
+      "id": "tecnologia",
+      "pergunta": {
+        "populacao": "Crianças autistas menores de 8 anos",
+        "intervencao": "Intervenções baseadas em tecnologia (computador, tablet, robô)",
+        "comparador": "Grupo controle",
+        "desfecho": "Habilidades sociais (comunicação social) e comportamento socioemocional ou desafiador",
+        "momento": "Pós-intervenção"
+      },
+      "fontes": [
+        {
+          "fonte": "sandbank-2023-bmj-project-aim",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão com 30 estudos de tecnologia (confiança geral baixa). Efeitos significativos apenas ao incluir relatos de cuidadores ou professores; sem esses relatos, as estimativas deixam de ser significativas. Os autores descrevem o benefício como em habilidades específicas e imediatas.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "não (falha crítica)", "motivo": "Atualização não registrada."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Bases múltiplas e registros."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "não relatado no texto", "motivo": "Sem lista nos trechos disponíveis."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Orientação Cochrane."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Variância robusta."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Os autores limitam as conclusões."},
+            {"dominio": "Viés de publicação", "nivel": "sim", "motivo": "Egger com assimetria geral."}
+          ],
+          "evidencias": [
+            {"o_que": "Efeitos significativos nos ensaios randomizados com todos os desfechos", "trecho": "for technology based interventions on social communication outcomes (0.33, 0.02 to 0.64) and social emotional or challenging behavior (0.57, 0.04 to 1.09)"},
+            {"o_que": "Sem relato de cuidadores, tecnologia não aparece entre os efeitos significativos", "trecho": "significant effects were estimated only for developmental interventions on social communication"},
+            {"o_que": "Evidência de alta qualidade é para desfechos próximos e específicos", "trecho": "most of the high quality evidence supporting the potential benefits of technology based interventions reflects effects on proximal, circumscribed outcomes"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "muito grave (-2): significância depende de relato de cuidadores e professores; sem eles IC incluem zero.",
+          "inconsistencia": "grave (-1): heterogeneidade alta (tau2 0,26 e 0,28).",
+          "evidencia_indireta": "grave (-1): tecnologias muito diferentes e efeito em habilidades específicas, não em comportamento geral.",
+          "imprecisao": "grave (-1): ICs de 0,02 a 0,64 e de 0,04 a 1,09.",
+          "vies_de_publicacao": "suspeito (-1): assimetria de funil geral."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Programas com computador, tablet ou robô parecem ajudar em habilidades específicas treinadas, segundo pais e professores. Quando só medidas de quem não sabia da terapia são usadas, o efeito não ficou claro.",
+      "nao_responde": "Não permite dizer qual tipo de tecnologia funciona; não mostra se as habilidades aparecem fora do treino; não avalia riscos como tempo de tela.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Intervenções com tecnologia podem ajudar em habilidades sociais específicas que são treinadas, segundo relatos de pais e professores, mas a evidência é muito incerta e não mostra melhora geral de comportamento."
+    },
+    {
+      "id": "seguranca",
+      "pergunta": {
+        "populacao": "Crianças autistas menores de 8 anos",
+        "intervencao": "Intervenções precoces em geral (NDBI, comportamentais, EIBI, mediadas por pais)",
+        "comparador": "Grupo controle",
+        "desfecho": "Eventos adversos, efeitos adversos e danos",
+        "momento": "Durante e após a intervenção"
+      },
+      "fontes": [
+        {
+          "fonte": "sandbank-2023-bmj-project-aim",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão (confiança geral baixa) com codificação de eventos adversos em todos os relatos: só 10% mencionaram eventos adversos, 34% destes relataram que ocorreram, e nenhum relato mencionou danos; monitoramento raro. Há exemplos de agressão intensa da criança e efeitos graves na saúde mental de pais.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "não (falha crítica)", "motivo": "Atualização não registrada."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Bases múltiplas e registros."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "não relatado no texto", "motivo": "Sem lista nos trechos disponíveis."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Codificação em duplicata."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Descrição de frequências, sem meta-análise para eventos adversos."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Autores concluem que não é possível pesar benefícios e danos."},
+            {"dominio": "Viés de publicação", "nivel": "sim", "motivo": "Egger realizado para os efeitos."}
+          ],
+          "evidencias": [
+            {"o_que": "Eventos adversos mal monitorados, mas possivelmente comuns", "trecho": "Adverse events were poorly monitored, but possibly common."},
+            {"o_que": "Exemplos atribuíveis à intervenção", "trecho": "Examples of adverse events that could be attributed to the intervention were intense child aggression and serious adverse effects on parent mental health after participating in a parent mediated intervention"},
+            {"o_que": "Monitoramento descrito em minoria", "trecho": "only 28% of articles that mentioned adverse events reported monitoring procedures"},
+            {"o_que": "Não se pode presumir segurança", "trecho": "it cannot be assumed that interventions and supports are harmless"}
+          ]
+        },
+        {
+          "fonte": "cochrane-reichow-2018-eibi",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Para EIBI (5 estudos, 219 crianças), nenhum estudo relatou efeitos adversos, mas só foram considerados piora em comportamento adaptativo ou gravidade do autismo, com alto risco de viés. Ausência de relato não prova ausência de danos. Confiança geral baixa.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "sim", "motivo": "Protocolo publicado em 2011."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Mais de 15 bases e registros."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "parcial", "motivo": "Só cinco exclusões-chave detalhadas."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Ferramenta Cochrane; alto risco de detecção em todos."},
+            {"dominio": "Método estatístico", "nivel": "parcial", "motivo": "Combina ensaio randomizado e não randomizados."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Qualidade baixa a muito baixa."},
+            {"dominio": "Viés de publicação", "nivel": "não avaliado", "motivo": "Poucos estudos."}
+          ],
+          "evidencias": [
+            {"o_que": "Nenhum efeito adverso relatado", "trecho": "No adverse effects were reported as a result of treatment in any study."},
+            {"o_que": "Definição restrita de efeito adverso", "trecho": "Adverse effects, defined as a deterioration or worsening in adaptive behaviour or autism symptom severity"}
+          ]
+        },
+        {
+          "fonte": "cochrane-oono-2013-parent-mediated",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "A revisão não avalia efeitos adversos de forma sistemática; recomenda que estudos futuros os relatem, e aponta que não foi possível avaliar se o treinamento aumenta o estresse dos pais. Confiança geral baixa.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "sim", "motivo": "Novo protocolo antes da atualização."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Várias bases e literatura cinzenta."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "sim", "motivo": "Exclusões com motivos."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Ferramenta Cochrane."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Efeitos aleatórios."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "GRADE."},
+            {"dominio": "Viés de publicação", "nivel": "não relatado no texto", "motivo": "Sem avaliação nos trechos disponíveis."}
+          ],
+          "evidencias": [
+            {"o_que": "Estudos devem relatar efeitos adversos", "trecho": "researchers should include an estimate of the costs of their interventions, as well as any adverse effects"},
+            {"o_que": "Possível aumento de estresse não foi explorado", "trecho": "whether the demands of receiving training and delivering intervention might lead to an increase in stress experienced"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "baixa",
+        "dominios": {
+          "risco_de_vies": "muito grave: eventos adversos raramente definidos ou monitorados; estudos sem monitoramento relatam mais 'nenhum evento' (76%) do que os com monitoramento (50%), sugerindo sub-registro.",
+          "inconsistencia": "não avaliável: relatos descritivos.",
+          "evidencia_indireta": "leve: abrange vários tipos de intervenção; a EIBI mediu só piora de duas escalas.",
+          "imprecisao": "não aplicável: sem estimativas pontuais.",
+          "vies_de_publicacao": "suspeito: sub-relato de danos; nenhum relato mencionou danos de longo prazo."
+        },
+        "certeza": "baixa",
+        "grade_publicado": "Reichow 2018: sem GRADE para efeitos adversos ('No adverse events were reported in any study'). Sandbank 2023: não publica GRADE; descreve eventos adversos como mal monitorados."
+      },
+      "direcao": "contra",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Não dá para dizer que as intervenções precoces não causam efeitos negativos: poucos estudos acompanham isso e alguns relataram agressividade da criança e piora da saúde mental dos pais. A recomendação é observar a criança e a família de perto quando começar uma terapia.",
+      "nao_responde": "Não permite estimar com que frequência ocorrem efeitos negativos nem quais intervenções são mais arriscadas; não cobre danos de longo prazo; a ausência de relato em alguns estudos não prova que não houve danos.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Ainda não se sabe se as intervenções precoces são livres de efeitos negativos: poucos estudos monitoram isso, e alguns relataram eventos adversos. Vale observar a criança e a família de perto."
+    }
+  ]
+}

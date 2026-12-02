@@ -1,0 +1,42 @@
+[
+  {
+    "id": "eibi-desenvolvimento",
+    "selo": "promissor",
+    "valido": true,
+    "trechos": 11,
+    "trechos_nao_encontrados": [],
+    "certeza": "baixa",
+    "direcao": "favoravel",
+    "discordancia": false
+  },
+  {
+    "id": "eibi-sintomas",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 4,
+    "trechos_nao_encontrados": [],
+    "certeza": "muito_baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  },
+  {
+    "id": "mais-horas",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 13,
+    "trechos_nao_encontrados": [],
+    "certeza": "baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  },
+  {
+    "id": "estilo-denver-tentativas",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 5,
+    "trechos_nao_encontrados": [],
+    "certeza": "baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  }
+]

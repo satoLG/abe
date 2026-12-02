@@ -1,0 +1,272 @@
+{
+  "avaliacoes": [
+    {
+      "id": "aparelho-de-fala",
+      "pergunta": {
+        "populacao": "Crianças com autismo, 5 a 8 anos, minimamente verbais (menos de 20 palavras espontâneas), com 2 anos ou mais de intervenção prévia",
+        "intervencao": "Intervenção naturalista de comunicação (JASPER + EMT) com dispositivo gerador de fala (SGD) desde o início",
+        "comparador": "A mesma intervenção naturalista só com fala (sem SGD)",
+        "desfecho": "Enunciados comunicativos espontâneos (total em amostra de linguagem de 20 min)",
+        "momento": "Fim do tratamento (semana 24) e seguimento de 3 meses (semana 36)"
+      },
+      "fontes": [
+        {
+          "fonte": "kasari-jasper-ecrs",
+          "ferramenta": "RoB 2",
+          "julgamento": "Ensaio randomizado SMART (n=61), desfecho TSCU. Risco de viés geral: algumas preocupações. Randomização independente e avaliadores cegos, mas terapeutas e famílias sabiam do grupo, houve perda de 14% (semana 24) e 25% (semana 36), tratada com imputação múltipla, e a amostra ficou em cerca de dois terços do planejado.",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "baixo", "motivo": "Randomização feita por centro de coordenação independente; grupos sem diferença nas características basais."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "algumas preocupações", "motivo": "Cegamento de terapeutas e participantes impossível; fidelidade foi monitorada e a análise foi por intenção de tratar."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "algumas preocupações", "motivo": "Perda de 14% na semana 24 e 25% na 36, sem diferença entre grupos, com imputação múltipla e análises de sensibilidade."},
+            {"dominio": "Mensuração do desfecho", "nivel": "baixo", "motivo": "Amostra de linguagem coletada por equipe cega e transcrita e codificada por codificadores cegos; concordância de 88,1%."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "algumas preocupações", "motivo": "Há registro do ensaio (NCT01013545) e desfecho primário declarado, mas o texto não informa que o plano de análise foi fixado antes."}
+          ],
+          "evidencias": [
+            {"o_que": "Efeito principal no fim do tratamento (semana 24)", "trecho": "Intervening with JASP+EMT+SGD initially (vs. starting with JASP+EMT alone) led to greater TSCU at week 24 (p<0.01; see Table 2)."},
+            {"o_que": "Médias e intervalos de confiança na semana 24", "trecho": "the average TSCU at week 24 for JASP+EMT+SGD was 61.9 utterances (95%CI, 52.8 to 71.0) vs. 40.3 utterances (95%CI, 32.7 to 48.0) for JASP+EMT"},
+            {"o_que": "Efeito diminuiu no seguimento (semana 36)", "trecho": "By week 36, treatment effects were maintained for TCOM, but attenuated for TSCU and TDWR."},
+            {"o_que": "Amostra menor que a planejada", "trecho": "Due to difficulties in recruiting participants who met the inclusion criteria, it was not possible to meet the total planned sample size of 97"},
+            {"o_que": "Quase todos os enunciados eram falados, não pelo aparelho", "trecho": "On average, 92.1% (95%CI, 87.8% to 96.5%) of the total TSCU (across all time points) in the JASP+EMT+SGD group were spoken utterances."},
+            {"o_que": "Perdas de participantes", "trecho": "attrition rates were 10% by week 12, 14% by week 24, and 25% by week 36"},
+            {"o_que": "Randomização independente", "trecho": "Randomization was conducted by an independent data-coordinating center."},
+            {"o_que": "Avaliadores cegos", "trecho": "Research staff blind to treatment condition administered the NLS"},
+            {"o_que": "Perfil dos participantes (2 anos ou mais de terapia prévia)", "trecho": "(4) at least 2 years of prior intervention, per parent report"},
+            {"o_que": "SGD adicionado mais tarde não deu o mesmo benefício", "trecho": "Adding in the SGD later for slow responders to JASP+EMT alone did not provide the same benefit as when adding in the SGD from the beginning of treatment."}
+          ]
+        },
+        {
+          "fonte": "pope-2025-ndbi-comunicacao-alternativa",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão sistemática de 29 estudos (maioria de caso único); só um estudo comparou diretamente com e sem SGD dentro de uma intervenção naturalista (o próprio Kasari 2014). Confiança geral: criticamente baixa, por falhas em itens críticos (protocolo não registrado, lista de excluídos não relatada). A análise de moderação não foi significativa e as comparações entre tipos de estudo são exploratórias.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes (crítico)", "nivel": "não atendido", "motivo": "Protocolo apenas 'disponível sob solicitação', sem registro prévio."},
+            {"dominio": "Busca abrangente (crítico)", "nivel": "parcial", "motivo": "Várias bases e busca de referências, mas só inglês e só artigos revisados por pares; os autores admitem que podem ter perdido estudos."},
+            {"dominio": "Lista e justificativa de excluídos (crítico)", "nivel": "não relatado", "motivo": "O texto traz o fluxo numérico (60 lidos, 29 incluídos), mas não a lista com motivos."},
+            {"dominio": "Risco de viés dos estudos (crítico)", "nivel": "parcial", "motivo": "Usou os critérios de Reichow (forte/adequado/fraco), não uma ferramenta de risco de viés padrão; seleção, extração e busca feitas por um só autor, com checagem de 7% a 15% por um segundo."},
+            {"dominio": "Método estatístico (crítico)", "nivel": "parcial", "motivo": "Tau-U (caso único) e d de Cohen (grupo) analisados separados, o que é adequado; os próprios autores dizem que não são comparáveis diretamente."},
+            {"dominio": "Risco de viés na interpretação (crítico)", "nivel": "parcial", "motivo": "Os autores reconhecem diferenças entre os estudos com e sem AAC e que as comparações são exploratórias, mas concluem com linguagem favorável."},
+            {"dominio": "Viés de publicação (crítico)", "nivel": "sim", "motivo": "Gráficos de funil feitos, embora com poucos estudos por grupo."}
+          ],
+          "evidencias": [
+            {"o_que": "Protocolo não registrado", "trecho": "The review protocol and codebook are available upon request."},
+            {"o_que": "Extração por um só autor", "trecho": "All search procedures, data extraction and variable coding, and effect size calculations were completed by the first author."},
+            {"o_que": "Qualidade avaliada por critérios de Reichow, não RoB 2", "trecho": "Certainty of evidence was assessed following guidelines from Reichow et al. (2008)."},
+            {"o_que": "Só peer review", "trecho": "only peer-reviewed articles were included, minimizing the contributions of dissertation and thesis research"},
+            {"o_que": "Moderação por AAC não significativa", "trecho": "However, results of the aided AAC moderator analysis that included all single-case studies (NDBI-Only and NDBI + AAC) were not statistically significant"},
+            {"o_que": "Comparações exploratórias", "trecho": "It is important to note that comparisons across these different studies and study types are exploratory in nature."},
+            {"o_que": "A comparação direta com SGD vem de um único estudo (Kasari 2014)", "trecho": "the only current comparative study directly investigating the added effect of incorporating aided AAC into a manualized NDBI (Kasari et al., 2014)"},
+            {"o_que": "Os autores pedem mais ensaios", "trecho": "Additional randomized clinical comparisons are needed to draw meaningful conclusions regarding the relative effectiveness of NDBI interventions with and without AAC as a component"},
+            {"o_que": "Viés de publicação aparentemente pequeno", "trecho": "However, funnel plots of included studies suggest publication bias may be minimal."}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 nível: ensaio único com algumas preocupações (sem cegamento de terapeutas e famílias, perda de 25% no seguimento, amostra de 61 em vez de 97 planejados).",
+          "inconsistencia": "Não rebaixa: só um ensaio randomizado; a revisão (Pope) aponta na mesma direção, mas seu ensaio é o próprio Kasari.",
+          "evidencia_indireta": "Não rebaixa pelo ensaio (população e intervenção coincidem com a afirmação), mas a afirmação vale só para 5 a 8 anos, com 2 anos ou mais de terapia prévia e atendimento em clínica universitária.",
+          "imprecisao": "Rebaixa 1 nível: um único ensaio pequeno; o efeito na semana 24 é preciso (IC 10,7 a 32,4), mas na semana 36 o IC inclui zero (-6,16 a 20,68).",
+          "vies_de_publicacao": "Não rebaixa: não avaliável com um ensaio; a revisão relata funil sem sinal importante."
+        },
+        "certeza": "baixa",
+        "grade_publicado": null
+      },
+      "direcao": "favoravel",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em um estudo com 61 crianças de 5 a 8 anos, as que usaram o aparelho de fala desde o início da terapia fizeram mais comunicação espontânea ao fim de 6 meses. Três meses depois a diferença já não era clara, quase tudo o que elas diziam era fala (não o aparelho) e ainda não há um segundo estudo para confirmar.",
+      "nao_responde": "Não permite dizer se o ganho se mantém depois do tratamento (a diferença não foi estatisticamente significativa na semana 36). Também não mostra o efeito em crianças menores de 5 anos, em quem tem menos de 2 anos de terapia, nem em atendimento fora de clínica universitária, nem se o aparelho em si, e não a troca de terapia, causa o ganho.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Em crianças de 5 a 8 anos que falam pouco, incluir um aparelho que fala desde o início de uma intervenção naturalista de comunicação parece aumentar a comunicação espontânea durante o tratamento. Isso vem de um único ensaio pequeno, e a diferença diminuiu três meses depois."
+    },
+    {
+      "id": "figuras-comunicacao",
+      "pergunta": {
+        "populacao": "Crianças com autismo minimamente verbais, 4 a 11 anos (ensaio principal), em turmas escolares específicas para autismo",
+        "intervencao": "PECS (sistema de comunicação por troca de figuras), ensinado a professores e pais com consultoria",
+        "comparador": "Tratamento habitual (sem treino em PECS)",
+        "desfecho": "Uso das figuras PECS e iniciativas de comunicação (verbais e não verbais)",
+        "momento": "Logo após a intervenção (cerca de 7,5 a 10,7 meses após a linha de base) e seguimento de 10 meses"
+      },
+      "fontes": [
+        {
+          "fonte": "brignell-2018-cochrane-minimamente-verbais",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão Cochrane com protocolo publicado, busca ampla, lista de excluídos com motivos, avaliação de risco de viés e GRADE por dois revisores. Confiança geral: alta. Só inclui 2 ensaios (um de PECS, n=84), sem metanálise; a revisão excluiu 10 ensaios que compararam duas intervenções entre si. O ensaio de PECS (Howlin 2007) tem risco de viés alto em cegamento de participantes e de avaliadores.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes (crítico)", "nivel": "sim", "motivo": "Seguiu protocolo publicado (Brignell 2016); desvios descritos."},
+            {"dominio": "Busca abrangente (crítico)", "nivel": "sim", "motivo": "Três bases principais, mais 12 bases e três registros de ensaios, sem restrição de data ou idioma, e consulta a especialistas."},
+            {"dominio": "Lista e justificativa de excluídos (crítico)", "nivel": "sim", "motivo": "Tabela de estudos excluídos, com motivo para cada um."},
+            {"dominio": "Risco de viés dos estudos (crítico)", "nivel": "sim", "motivo": "Sete domínios da Cochrane avaliados por dois revisores independentes."},
+            {"dominio": "Método estatístico (crítico)", "nivel": "sim", "motivo": "Não fez metanálise porque cada comparação tinha um só estudo; apresentou os resultados por estudo."},
+            {"dominio": "Risco de viés na interpretação (crítico)", "nivel": "sim", "motivo": "GRADE com rebaixamento por risco de viés e imprecisão; conclusão cautelosa."},
+            {"dominio": "Viés de publicação (crítico)", "nivel": "não aplicável", "motivo": "Revisão disse que não pôde avaliar viés de relato por haver poucos estudos."}
+          ],
+          "evidencias": [
+            {"o_que": "Uso das figuras PECS (OR com IC)", "trecho": "(OR 3.90, 95% CI 1.75 to 8.68, P < 0.001"},
+            {"o_que": "Efeito significativo no uso das figuras logo após a intervenção", "trecho": "Howlin 2007 reported a significant main effect of PECS on frequency of use of PECS symbols immediately postintervention."},
+            {"o_que": "Iniciativas de comunicação (verbais ou não)", "trecho": "Howlin 2007 reported a significant main effect of PECS on the frequency of communicative initiations immediately postintervention."},
+            {"o_que": "OR e IC das iniciativas", "trecho": "OR 2.73 95% CI 1.22 to 6.08, P < 0.05"},
+            {"o_que": "Efeito não se manteve", "trecho": "Neither study found an effect on the primary outcome that was maintained over time"},
+            {"o_que": "Avaliadores não cegos", "trecho": "We judged the other study, Howlin 2007, to be at high risk of detection bias, as assessors were not blinded to group assignment."},
+            {"o_que": "Risco de viés de desempenho", "trecho": "We considered both studies to be at high risk of performance bias (Howlin 2007; Siller 2013)."},
+            {"o_que": "Possível contaminação do grupo controle", "trecho": "It was possible there was some contamination in one of the included studies (Howlin 2007), as some teachers designated to the control group may still have been using some PECS"},
+            {"o_que": "GRADE publicado: muito baixa", "trecho": "we rated the quality of the evidence for all reported outcomes as very low."},
+            {"o_que": "Motivos do rebaixamento no ensaio de PECS", "trecho": "by two levels for imprecision due to small sample size, wide CIs, and because there was only one trial for comparison"},
+            {"o_que": "Idades do ensaio de PECS", "trecho": "Howlin 2007 included children aged 4 to 11 years"},
+            {"o_que": "Revisão excluiu comparações entre duas intervenções", "trecho": "Comparator: we excluded 10 studies due to lack of control comparator"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 nível: risco alto de viés de desempenho e de detecção (avaliadores não cegos) e possível contaminação do controle; ensaio por conglomerados (17 turmas).",
+          "inconsistencia": "Não rebaixa: só um ensaio de PECS contra tratamento habitual.",
+          "evidencia_indireta": "Não rebaixa: população, intervenção e desfechos correspondem à afirmação; vale para crianças em turmas escolares específicas de autismo, no Reino Unido.",
+          "imprecisao": "Rebaixa 2 níveis: um único ensaio, 84 crianças e ICs largos (OR 3,90, IC 1,75 a 8,68; OR 2,73, IC 1,22 a 6,08).",
+          "vies_de_publicacao": "Não avaliável (poucos estudos); não rebaixa por si."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": "Muito baixa para uso de figuras PECS e para iniciativas de comunicação, no ensaio de PECS (rebaixado 1 nível por risco de viés e 2 por imprecisão)."
+      },
+      "direcao": "favoravel",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em um estudo com 84 crianças de 4 a 11 anos, as que aprenderam PECS usaram mais as figuras e tomaram mais iniciativas de comunicação logo depois do treino do que as do grupo comparação. Dez meses depois essa diferença desapareceu, e a confiança nesse resultado é muito baixa porque vem de um único estudo pequeno, sem cegamento.",
+      "nao_responde": "Não mostra se o ganho dura (não se manteve no seguimento de 10 meses), nem se vale para crianças menores de 4 anos ou fora de turmas escolares específicas de autismo. Também não permite comparar PECS com outras intervenções nem dizer algo sobre efeitos adversos, que não foram medidos.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Ensinar comunicação por troca de figuras (PECS) aumentou o uso das figuras e as iniciativas de comunicação logo após o treino, em um estudo com crianças de 4 a 11 anos; o efeito não se manteve 10 meses depois, e a confiança nesse resultado é muito baixa."
+    },
+    {
+      "id": "figuras-fala",
+      "pergunta": {
+        "populacao": "Crianças com autismo minimamente verbais, de pré-escolares a 11 anos",
+        "intervencao": "PECS (sistema de comunicação por troca de figuras)",
+        "comparador": "Tratamento habitual, ou outra intervenção (comparação direta em outros estudos)",
+        "desfecho": "Quantidade de fala (frequência de fala e vocabulário falado)",
+        "momento": "Logo após a intervenção e em seguimentos de 6 a 10 meses"
+      },
+      "fontes": [
+        {
+          "fonte": "brignell-2018-cochrane-minimamente-verbais",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão Cochrane de confiança alta. Para fala, o único ensaio de PECS contra tratamento habitual (n=84) não encontrou efeito na frequência de fala nem no vocabulário falado, mas com IC largo na frequência de fala (OR 1,10; IC 0,46 a 2,62), que não exclui efeito. GRADE publicado: muito baixa. Ensaios que compararam PECS a outras intervenções foram excluídos da análise principal e descritos à parte.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes (crítico)", "nivel": "sim", "motivo": "Seguiu protocolo publicado (Brignell 2016)."},
+            {"dominio": "Busca abrangente (crítico)", "nivel": "sim", "motivo": "Várias bases e registros de ensaios, sem restrição de data ou idioma."},
+            {"dominio": "Lista e justificativa de excluídos (crítico)", "nivel": "sim", "motivo": "Tabela de excluídos com motivo, incluindo 10 ensaios sem grupo controle."},
+            {"dominio": "Risco de viés dos estudos (crítico)", "nivel": "sim", "motivo": "Sete domínios avaliados por dois revisores."},
+            {"dominio": "Método estatístico (crítico)", "nivel": "sim", "motivo": "Sem metanálise por haver um só estudo por comparação; resultados apresentados separadamente."},
+            {"dominio": "Risco de viés na interpretação (crítico)", "nivel": "sim", "motivo": "Qualidade rebaixada e conclusão cautelosa."},
+            {"dominio": "Viés de publicação (crítico)", "nivel": "não aplicável", "motivo": "Não avaliado por haver poucos estudos."}
+          ],
+          "evidencias": [
+            {"o_que": "Sem efeito na frequência de fala (IC largo)", "trecho": "Howlin 2007 found no significant main effect of PECS on frequency of speech (OR 1.10, 95% CI 0.46 to 2.62, P = 0.83"},
+            {"o_que": "Sem efeito no vocabulário expressivo", "trecho": "Howlin 2007 found no significant main effect of PECS on expressive vocabulary (OR 1.01, 95% CI 0.89 to 1.15, P = 0.87)."},
+            {"o_que": "GRADE publicado: muito baixa para todos os desfechos", "trecho": "we rated the quality of the evidence for all reported outcomes as very low."},
+            {"o_que": "Motivo do rebaixamento (imprecisão)", "trecho": "by two levels for imprecision due to small sample size, wide CIs, and because there was only one trial for comparison"},
+            {"o_que": "Conclusão geral da revisão", "trecho": "Across all outcomes, available data are insufficient to show whether verbally based or AAC interventions (specifically PECS and FPI) are effective"},
+            {"o_que": "Comparação direta PECS versus RPMT: efeito não se manteve", "trecho": "Effects were not maintained 6 months after the end of intervention"},
+            {"o_que": "Comparação direta PECS versus PRT: sem diferença", "trecho": "There was no main effect of intervention type found on any measure."}
+          ]
+        },
+        {
+          "fonte": "pope-2025-ndbi-comunicacao-alternativa",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão sobre intervenções naturalistas com e sem comunicação alternativa. PECS aparece só como comparador em dois estudos de grupo, descritos pelos autores como não sendo uma intervenção naturalista, e a descrição do PECS foi mínima. A direção do efeito de PECS sobre a fala no texto é ambígua. Confiança geral: criticamente baixa (protocolo não registrado, lista de excluídos não relatada, avaliação de qualidade não padronizada). Evidência indireta para esta pergunta.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes (crítico)", "nivel": "não atendido", "motivo": "Protocolo disponível apenas sob solicitação."},
+            {"dominio": "Busca abrangente (crítico)", "nivel": "parcial", "motivo": "Só inglês e só artigos revisados por pares."},
+            {"dominio": "Lista e justificativa de excluídos (crítico)", "nivel": "não relatado", "motivo": "Apenas o fluxo numérico, sem lista de excluídos com motivos."},
+            {"dominio": "Risco de viés dos estudos (crítico)", "nivel": "parcial", "motivo": "Critérios de Reichow, não ferramenta padrão; um autor fez a extração e a codificação."},
+            {"dominio": "Método estatístico (crítico)", "nivel": "parcial", "motivo": "Os três estudos comparativos não tiveram média combinada; valores apresentados por estudo."},
+            {"dominio": "Risco de viés na interpretação (crítico)", "nivel": "parcial", "motivo": "Limitações reconhecidas, mas a descrição do PECS nos estudos era mínima."},
+            {"dominio": "Viés de publicação (crítico)", "nivel": "sim", "motivo": "Gráficos de funil feitos, embora para outros grupos de estudos."}
+          ],
+          "evidencias": [
+            {"o_que": "Descrição do PECS nos estudos comparativos era mínima", "trecho": "Two studies simply reported using PECS, and the third a speech-generating device (SGD)."},
+            {"o_que": "Tamanhos de efeito de PECS contra NDBI (direção descrita de modo ambíguo)", "trecho": "ranged from 0.41–0.63, indicating a small to medium effect of PECS on language growth when compared to the NDBIs."},
+            {"o_que": "Comparações entre estudos são exploratórias", "trecho": "It is important to note that comparisons across these different studies and study types are exploratory in nature."},
+            {"o_que": "Protocolo não registrado", "trecho": "The review protocol and codebook are available upon request."},
+            {"o_que": "Pede ensaios randomizados adicionais", "trecho": "Additional randomized clinical comparisons are needed to draw meaningful conclusions regarding the relative effectiveness of NDBI interventions with and without AAC as a component"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 nível: ensaio de PECS com avaliadores não cegos e possível contaminação do controle; ensaios comparativos descritos como fortes por critério diferente (Reichow).",
+          "inconsistencia": "Rebaixa 1 nível: o ensaio contra tratamento habitual não achou efeito na fala, enquanto na comparação direta com RPMT o PECS teve efeito não mantido e na comparação com PRT não houve diferença; comparadores diferentes tornam a leitura incerta.",
+          "evidencia_indireta": "Rebaixa 1 nível: a revisão de Pope compara PECS com intervenções naturalistas, não com tratamento habitual, e não descreve o PECS usado; as idades variam de 21 meses a 11 anos.",
+          "imprecisao": "Rebaixa 2 níveis: um ensaio pequeno por comparação, IC da frequência de fala largo (OR 1,10; IC 0,46 a 2,62), que não exclui benefício nem prejuízo.",
+          "vies_de_publicacao": "Não avaliável (poucos estudos); não rebaixa por si."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": "Muito baixa para frequência de fala no ensaio de PECS contra tratamento habitual (Brignell 2018: rebaixado 1 nível por risco de viés e 2 por imprecisão)."
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "O estudo mais confiável sobre PECS não achou que as crianças falassem mais, mas era pequeno e a margem de erro é grande, então não dá para afirmar nem que ajuda nem que não ajuda. Por isso não dá para prometer que o PECS faça a criança falar mais.",
+      "nao_responde": "Não permite dizer que o PECS não aumenta a fala (a ausência de diferença significativa com IC largo não prova ausência de efeito), nem que aumenta. Em outros estudos que compararam PECS com outras terapias, os resultados foram misturados e, em um deles, o efeito não se manteve 6 meses depois.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Ainda não há evidência confiável de que ensinar comunicação por troca de figuras (PECS) faça a criança falar mais: o principal ensaio não encontrou aumento da fala, mas era pequeno e não permite descartar um efeito."
+    },
+    {
+      "id": "comunicacao-minimamente-verbais",
+      "pergunta": {
+        "populacao": "Crianças com autismo até 12 anos que falam pouco (menos de 30 palavras funcionais ou incapazes de se comunicar só com fala)",
+        "intervencao": "Qualquer intervenção de comunicação (verbal, comunicação alternativa, combinada ou abrangente)",
+        "comparador": "Nenhum tratamento, lista de espera ou tratamento habitual",
+        "desfecho": "Melhora comprovada e mantida da comunicação falada ou não falada",
+        "momento": "Logo após a intervenção e em seguimento"
+      },
+      "fontes": [
+        {
+          "fonte": "brignell-2018-cochrane-minimamente-verbais",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão Cochrane de confiança alta que encontrou apenas 2 ensaios (154 crianças), com qualidade muito baixa, e concluiu que os dados são insuficientes para mostrar que as intervenções (PECS e intervenção verbal de brincadeira com os pais) sejam eficazes. Nenhum dos efeitos principais se manteve no tempo. Os autores recomendam cautela a famílias e profissionais. Ensaios que comparam duas intervenções (por exemplo Kasari 2014) ficaram fora da análise e são citados só como evidência indireta.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes (crítico)", "nivel": "sim", "motivo": "Protocolo publicado (Brignell 2016)."},
+            {"dominio": "Busca abrangente (crítico)", "nivel": "sim", "motivo": "Busca em 18 bases e registros, sem restrição de idioma ou data, mais busca manual e consulta a especialistas."},
+            {"dominio": "Lista e justificativa de excluídos (crítico)", "nivel": "sim", "motivo": "52 estudos excluídos, com motivos."},
+            {"dominio": "Risco de viés dos estudos (crítico)", "nivel": "sim", "motivo": "Dois revisores independentes, sete domínios da Cochrane."},
+            {"dominio": "Método estatístico (crítico)", "nivel": "sim", "motivo": "Sem metanálise por heterogeneidade e por haver um estudo por comparação."},
+            {"dominio": "Risco de viés na interpretação (crítico)", "nivel": "sim", "motivo": "GRADE aplicado e conclusão limitada à qualidade da evidência."},
+            {"dominio": "Viés de publicação (crítico)", "nivel": "não aplicável", "motivo": "Não avaliável com apenas dois estudos."}
+          ],
+          "evidencias": [
+            {"o_que": "Conclusão: dados insuficientes para mostrar eficácia", "trecho": "Across all outcomes, available data are insufficient to show whether verbally based or AAC interventions (specifically PECS and FPI) are effective"},
+            {"o_que": "Nenhum efeito principal se manteve", "trecho": "Neither study found an effect on the primary outcome that was maintained over time"},
+            {"o_que": "Aviso a famílias e profissionais", "trecho": "Clinicians, families and consumers should be aware of the lack of evidence for the effectiveness of communication interventions for minimally verbal children with ASD."},
+            {"o_que": "GRADE publicado: muito baixa", "trecho": "we rated the quality of the evidence for all reported outcomes as very low."},
+            {"o_que": "Só dois estudos", "trecho": "We identified only two studies with a total of 154 participants."},
+            {"o_que": "Estudos que compararam duas intervenções foram excluídos", "trecho": "Comparator: we excluded 10 studies due to lack of control comparator"},
+            {"o_que": "Faixa de idade da revisão", "trecho": "They were under 12 years of age."}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 nível: os dois ensaios têm risco de viés alto ou incerto em pelo menos 4 de 7 domínios, com ausência de cegamento de participantes e pessoal.",
+          "inconsistencia": "Rebaixa 1 nível (a revisão cita inconsistência, ICs grandes): os dois estudos testaram intervenções diferentes e com resultados diferentes (PECS com efeito imediato em figuras e iniciativas, sem efeito em fala; intervenção de brincadeira sem efeito geral).",
+          "evidencia_indireta": "Não rebaixa pela revisão, pois população e comparadores correspondem à afirmação; mas nenhum dos estudos testou 'uma intervenção com eficácia bem comprovada'.",
+          "imprecisao": "Rebaixa 2 níveis: dois ensaios pequenos (70 e 84 crianças), ICs largos, um ensaio por tipo de intervenção.",
+          "vies_de_publicacao": "Não avaliável (poucos estudos)."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": "Muito baixa para todos os desfechos relatados (PECS e intervenção de brincadeira focada), por risco de viés e imprecisão."
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "A principal revisão encontrou só dois estudos pequenos e de qualidade muito baixa, e concluiu que os dados não bastam para dizer que alguma intervenção de comunicação funcione bem para crianças que falam pouco. Isso não prova que nada funcione, mas também não permite dizer que já existe um tratamento com eficácia bem comprovada.",
+      "nao_responde": "Não permite dizer que nenhuma intervenção funciona: a revisão deixou de fora 10 ensaios que comparam duas intervenções entre si e alguns tiveram resultados positivos, e há resultados promissores em crianças específicas. Também não avalia efeitos adversos, qualidade de vida nem comunicação no dia a dia, que não foram medidos.",
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Ainda não há intervenção de comunicação com eficácia bem comprovada para crianças com autismo que falam pouco: a melhor revisão disponível encontrou poucos estudos, de qualidade muito baixa, e os ganhos não se mantiveram no tempo."
+    }
+  ]
+}

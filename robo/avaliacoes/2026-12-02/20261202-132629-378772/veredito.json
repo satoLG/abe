@@ -1,0 +1,42 @@
+[
+  {
+    "id": "aparelho-de-fala",
+    "selo": "promissor",
+    "valido": true,
+    "trechos": 19,
+    "trechos_nao_encontrados": [],
+    "certeza": "baixa",
+    "direcao": "favoravel",
+    "discordancia": false
+  },
+  {
+    "id": "figuras-comunicacao",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 12,
+    "trechos_nao_encontrados": [],
+    "certeza": "muito_baixa",
+    "direcao": "favoravel",
+    "discordancia": false
+  },
+  {
+    "id": "figuras-fala",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 12,
+    "trechos_nao_encontrados": [],
+    "certeza": "muito_baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  },
+  {
+    "id": "comunicacao-minimamente-verbais",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 7,
+    "trechos_nao_encontrados": [],
+    "certeza": "muito_baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  }
+]
