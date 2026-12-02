@@ -1,0 +1,187 @@
+{
+  "descricao": "Certeza copiada das tabelas Summary of findings. A direção foi derivada por nós da margem de erro publicada. Os textos não são versionados.",
+  "fontes": {
+    "cochrane-musica-2022": {
+      "pmc": "PMC9082683",
+      "revisao": "Geretsegger 2022, musicoterapia"
+    },
+    "cochrane-oxigenio-2016": {
+      "pmc": "PMC6464144",
+      "revisao": "Xiong 2016, oxigênio hiperbárico"
+    },
+    "cochrane-memantina-2022": {
+      "pmc": "PMC9409629",
+      "revisao": "Brignell 2022, memantina"
+    },
+    "cochrane-colinesterase-2023": {
+      "pmc": "PMC10233795",
+      "revisao": "inibidores da acetilcolinesterase 2023"
+    },
+    "cochrane-toc-2021": {
+      "pmc": "PMC8543671",
+      "revisao": "terapia cognitivo-comportamental para TOC 2021"
+    }
+  },
+  "itens": [
+    {
+      "id": "q01",
+      "grupo": "g1",
+      "fonte": "cochrane-musica-2022",
+      "pergunta": "A musicoterapia, comparada a terapia placebo ou atendimento habitual, aumenta a chance de melhora global logo após a intervenção?",
+      "certeza": "moderada",
+      "direcao": "favoravel"
+    },
+    {
+      "id": "q02",
+      "grupo": "g1",
+      "fonte": "cochrane-musica-2022",
+      "pergunta": "A musicoterapia, comparada a terapia placebo ou atendimento habitual, melhora a interação social logo após a intervenção?",
+      "certeza": "baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q03",
+      "grupo": "g1",
+      "fonte": "cochrane-musica-2022",
+      "pergunta": "A musicoterapia, comparada a terapia placebo ou atendimento habitual, melhora a comunicação não verbal logo após a intervenção?",
+      "certeza": "baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q04",
+      "grupo": "g1",
+      "fonte": "cochrane-musica-2022",
+      "pergunta": "A musicoterapia, comparada a terapia placebo ou atendimento habitual, melhora a comunicação verbal logo após a intervenção?",
+      "certeza": "muito_baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q05",
+      "grupo": "g1",
+      "fonte": "cochrane-musica-2022",
+      "pergunta": "A musicoterapia, comparada a terapia placebo ou atendimento habitual, melhora a qualidade de vida logo após a intervenção?",
+      "certeza": "moderada",
+      "direcao": "favoravel"
+    },
+    {
+      "id": "q06",
+      "grupo": "g1",
+      "fonte": "cochrane-musica-2022",
+      "pergunta": "A musicoterapia, comparada a terapia placebo ou atendimento habitual, reduz a gravidade total das características do autismo logo após a intervenção?",
+      "certeza": "moderada",
+      "direcao": "favoravel"
+    },
+    {
+      "id": "q07",
+      "grupo": "g1",
+      "fonte": "cochrane-musica-2022",
+      "pergunta": "A musicoterapia, comparada a terapia placebo ou atendimento habitual, aumenta os eventos adversos logo após a intervenção?",
+      "certeza": "moderada",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q08",
+      "grupo": "g2",
+      "fonte": "cochrane-oxigenio-2016",
+      "pergunta": "A oxigenoterapia hiperbárica, comparada a câmara com ar de concentração normal, melhora interação social e comunicação, pela avaliação dos pais, logo após a intervenção?",
+      "certeza": "baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q09",
+      "grupo": "g2",
+      "fonte": "cochrane-oxigenio-2016",
+      "pergunta": "A oxigenoterapia hiperbárica, comparada a câmara com ar de concentração normal, reduz problemas de comportamento, pela avaliação dos pais, logo após a intervenção?",
+      "certeza": "baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q10",
+      "grupo": "g2",
+      "fonte": "cochrane-memantina-2022",
+      "pergunta": "A memantina, comparada a placebo, reduz as características centrais do autismo logo após a intervenção?",
+      "certeza": "muito_baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q11",
+      "grupo": "g2",
+      "fonte": "cochrane-memantina-2022",
+      "pergunta": "A memantina, comparada a placebo, altera a chance de efeitos adversos graves o bastante para interromper o tratamento?",
+      "certeza": "baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q12",
+      "grupo": "g2",
+      "fonte": "cochrane-memantina-2022",
+      "pergunta": "A memantina, comparada a placebo, melhora o comportamento adaptativo logo após a intervenção?",
+      "certeza": "baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q13",
+      "grupo": "g2",
+      "fonte": "cochrane-memantina-2022",
+      "pergunta": "A memantina, comparada a placebo, reduz a irritabilidade logo após a intervenção?",
+      "certeza": "baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q14",
+      "grupo": "g3",
+      "fonte": "cochrane-colinesterase-2023",
+      "pergunta": "Galantamina junto com risperidona, comparada a placebo junto com risperidona, melhora a comunicação social logo após a intervenção?",
+      "certeza": "muito_baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q15",
+      "grupo": "g3",
+      "fonte": "cochrane-colinesterase-2023",
+      "pergunta": "Galantamina junto com risperidona, comparada a placebo junto com risperidona, aumenta os eventos adversos logo após a intervenção?",
+      "certeza": "baixa",
+      "direcao": "favoravel"
+    },
+    {
+      "id": "q16",
+      "grupo": "g3",
+      "fonte": "cochrane-colinesterase-2023",
+      "pergunta": "Galantamina junto com risperidona, comparada a placebo junto com risperidona, reduz a irritabilidade logo após a intervenção?",
+      "certeza": "baixa",
+      "direcao": "favoravel"
+    },
+    {
+      "id": "q17",
+      "grupo": "g3",
+      "fonte": "cochrane-colinesterase-2023",
+      "pergunta": "O donepezil, comparado a placebo, reduz as características gerais do autismo logo após a intervenção?",
+      "certeza": "muito_baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q18",
+      "grupo": "g3",
+      "fonte": "cochrane-colinesterase-2023",
+      "pergunta": "O donepezil, comparado a placebo, reduz a hiperatividade logo após a intervenção?",
+      "certeza": "muito_baixa",
+      "direcao": "contra"
+    },
+    {
+      "id": "q19",
+      "grupo": "g3",
+      "fonte": "cochrane-toc-2021",
+      "pergunta": "Em autistas com transtorno obsessivo-compulsivo, a terapia cognitivo-comportamental, comparada ao manejo de ansiedade, reduz os sintomas obsessivo-compulsivos logo após a intervenção?",
+      "certeza": "baixa",
+      "direcao": "inconclusiva"
+    },
+    {
+      "id": "q20",
+      "grupo": "g3",
+      "fonte": "cochrane-toc-2021",
+      "pergunta": "Em autistas com transtorno obsessivo-compulsivo, a terapia cognitivo-comportamental, comparada ao manejo de ansiedade, melhora a qualidade de vida logo após a intervenção?",
+      "certeza": "baixa",
+      "direcao": "inconclusiva"
+    }
+  ]
+}

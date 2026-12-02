@@ -1,0 +1,289 @@
+{
+  "avaliacoes": [
+    {
+      "id": "q14",
+      "pergunta": {"populacao": "Crianças de 4 a 12 anos com autismo e irritabilidade (ABC-C ≥ 12), sem outro transtorno psiquiátrico (Ghaleiha 2014, Irã)", "intervencao": "Galantamina (até 12–24 mg/dia) + risperidona", "comparador": "Placebo + risperidona", "desfecho": "Comunicação social (subescala da ABC-C relatada pelos pais)", "momento": "Pós-intervenção (semana 10)"},
+      "fontes": [{
+        "fonte": "cochrane-colinesterase-2023",
+        "ferramenta": "AMSTAR 2",
+        "julgamento": "Revisão Cochrane com busca ampla e seleção/extração em duplicata. Apenas um ensaio (Ghaleiha 2014) cobre esta comparação. O ensaio tem baixo risco de viés em todos os domínios (RoB 1 da revisão), mas o texto fornecido não traz o resultado numérico de comunicação social (tabela 'Totals not selected') nem uma conclusão em palavras. Confiança na revisão: baixa (avaliação de viés de publicação não realizada com 2 estudos; seção de discussão ausente do texto).",
+        "dominios": [
+          {"dominio": "AMSTAR 2 - busca abrangente", "nivel": "adequado", "motivo": "Várias bases e registros até nov/2022, sem restrição de idioma, contato com autores e fabricantes."},
+          {"dominio": "AMSTAR 2 - excluídos listados com justificativa", "nivel": "adequado", "motivo": "Tabela de estudos excluídos com motivos."},
+          {"dominio": "AMSTAR 2 - risco de viés dos estudos incluídos", "nivel": "adequado", "motivo": "RoB 1 por dois avaliadores."},
+          {"dominio": "AMSTAR 2 - método estatístico", "nivel": "adequado", "motivo": "Sem metanálise por haver estudos e desfechos diferentes; síntese narrativa."},
+          {"dominio": "AMSTAR 2 - viés de publicação", "nivel": "não avaliado", "motivo": "Não testado; com 2 estudos não é possível. Há 3 estudos em andamento e um sem resultados publicados desde 2007."},
+          {"dominio": "Estudo primário - randomização/sigilo de alocação", "nivel": "baixo", "motivo": "Sequência gerada por pessoa independente; envelopes opacos numerados."},
+          {"dominio": "Estudo primário - cegamento e dados ausentes", "nivel": "baixo", "motivo": "Cegamento verificado; 8 desistências (5 vs 3) antes da primeira avaliação, sem ITT."},
+          {"dominio": "Estudo primário - mensuração do desfecho", "nivel": "algumas preocupações", "motivo": "Escala relatada pelos pais; a revisão e as características do estudo divergem sobre qual subescala mede comunicação social (Lethargy/Social Withdrawal vs Inappropriate Speech)."}
+        ],
+        "evidencias": [
+          {"o_que": "Só um estudo cobre a comparação", "trecho": "Only one study investigated this comparison (Ghaleiha 2014; see Table 1)."},
+          {"o_que": "Subescala usada para comunicação social no texto principal", "trecho": "They used the lethargy/social withdrawal subscale to measure social communication impairment"},
+          {"o_que": "Risco de viés do ensaio", "trecho": "We judged Ghaleiha 2014 to be at low risk of bias across all domains"},
+          {"o_que": "Participantes randomizados e que completaram", "trecho": "out of 65 screened, 48 were randomised (galantamine + risperidone (treatment) = 25; placebo + risperidone (control) = 23); 40 completed"}
+        ]
+      }],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Não rebaixa: ensaio com baixo risco de viés em todos os domínios.",
+          "inconsistencia": "Não aplicável (um único estudo); não rebaixa por si.",
+          "evidencia_indireta": "Rebaixa 1: mensuração por subescala de questionário dos parentes (ABC-C) em vez de instrumento diagnóstico; subescala usada é descrita de modo divergente; apenas crianças de 4 a 12 anos, sem outro diagnóstico psiquiátrico, todas com irritabilidade, tomando risperidona.",
+          "imprecisao": "Rebaixa 2: 40 participantes analisados, um único estudo; o texto não traz estimativa nem intervalo de confiança para este desfecho.",
+          "vies_de_publicacao": "Não avaliável; há estudos de galantamina em andamento/sem resultados publicados (NCT00252603)."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Só um estudo pequeno, com 40 crianças, testou galantamina junto com risperidona, e o texto que avaliamos não mostra o resultado em comunicação social. Por isso não dá para dizer se ajuda ou não.",
+      "nao_responde": "Não permite dizer se há melhora ou não na comunicação social, nem em adolescentes, adultos, crianças sem irritabilidade ou quem não usa risperidona, nem se o efeito dura além de 10 semanas.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q15",
+      "pergunta": {"populacao": "Crianças de 4 a 12 anos com autismo e irritabilidade (Ghaleiha 2014)", "intervencao": "Galantamina + risperidona", "comparador": "Placebo + risperidona", "desfecho": "Eventos adversos (lista de 25 itens; ganho de peso)", "momento": "Durante e ao fim das 10 semanas"},
+      "fontes": [{
+        "fonte": "cochrane-colinesterase-2023",
+        "ferramenta": "AMSTAR 2",
+        "julgamento": "Um único ensaio com baixo risco de viés pela RoB 1 da revisão. Houve mais eventos adversos no grupo galantamina (15 vs 7) e maior ganho de peso (0,75 kg vs 0,19 kg), mas foram contados eventos, não participantes, a lista não tem validação clara e o texto não traz teste estatístico nem intervalo de confiança. Confiança na revisão: baixa (viés de publicação não avaliado; discussão ausente).",
+        "dominios": [
+          {"dominio": "AMSTAR 2 - busca, excluídos, risco de viés, método estatístico", "nivel": "adequado", "motivo": "Busca ampla até nov/2022, excluídos listados, RoB 1 em duplicata, síntese narrativa."},
+          {"dominio": "AMSTAR 2 - viés de publicação", "nivel": "não avaliado", "motivo": "Não testado com 2 estudos."},
+          {"dominio": "Estudo primário - randomização, cegamento, dados ausentes, relato seletivo", "nivel": "baixo", "motivo": "Todos os domínios com baixo risco segundo a revisão."},
+          {"dominio": "Estudo primário - mensuração do desfecho", "nivel": "algumas preocupações", "motivo": "Lista de efeitos colaterais com validação 'unclear'; contagem de eventos e não de pessoas."}
+        ],
+        "evidencias": [
+          {"o_que": "Contagem de eventos adversos", "trecho": "A total of 15 adverse events were reported in the treatment group, compared with 7 adverse events reported in the comparison group."},
+          {"o_que": "Ganho de peso", "trecho": "Participants treated with galantamine experienced a weight gain of 0.75 (1.29) kg; those in the placebo group gained 0.19 (0.52) kg"},
+          {"o_que": "Limitação da medida", "trecho": "Ghaleiha 2014 reported on the frequency of adverse events rather than the number of participants experiencing adverse events."}
+        ]
+      }],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Não rebaixa pelo desenho (baixo risco de viés).",
+          "inconsistencia": "Não aplicável (um estudo).",
+          "evidencia_indireta": "Rebaixa 1: eventos contados e não pessoas; só 6 de 25 tipos de evento registrados; população restrita (4 a 12 anos, sem outro diagnóstico, sem outros medicamentos).",
+          "imprecisao": "Rebaixa 2: 40 participantes, poucos eventos (15 vs 7), sem intervalo de confiança no texto.",
+          "vies_de_publicacao": "Não avaliável."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "No único estudo, o grupo da galantamina teve mais efeitos adversos (15 contra 7) e ganhou um pouco mais de peso, mas são números pequenos e sem teste estatístico no texto. Não dá para afirmar com segurança se a galantamina aumenta os efeitos adversos.",
+      "nao_responde": "Não permite estimar a frequência real de efeitos adversos por criança, nem eventos raros ou de longo prazo, nem o risco fora de crianças de 4 a 12 anos. Também não separa o efeito da galantamina do da risperidona, embora ambos os grupos a recebessem.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q16",
+      "pergunta": {"populacao": "Crianças de 4 a 12 anos com autismo e irritabilidade (ABC-C ≥ 12) (Ghaleiha 2014)", "intervencao": "Galantamina + risperidona", "comparador": "Placebo + risperidona", "desfecho": "Irritabilidade (subescala ABC-C, relato dos pais)", "momento": "Pós-intervenção (semana 10)"},
+      "fontes": [{
+        "fonte": "cochrane-colinesterase-2023",
+        "ferramenta": "AMSTAR 2",
+        "julgamento": "Um ensaio com baixo risco de viés em todos os domínios. A revisão descreve uma diferença pequena a favor da galantamina na queda da irritabilidade, mas o texto fornecido não traz diferença de médias nem intervalo de confiança. Uma limitação: a irritabilidade era critério de inclusão e, segundo os autores do estudo, desfecho primário (a revisão a trata como secundário). Confiança na revisão: baixa (viés de publicação não avaliado).",
+        "dominios": [
+          {"dominio": "AMSTAR 2 - itens críticos", "nivel": "um item crítico falho", "motivo": "Viés de publicação não avaliado; demais itens críticos adequados."},
+          {"dominio": "Estudo primário - randomização, sigilo, cegamento, dados ausentes, relato", "nivel": "baixo", "motivo": "Sequência independente, envelopes opacos, cegamento verificado; desistências 5 vs 3 antes do primeiro seguimento."},
+          {"dominio": "Estudo primário - mensuração do desfecho", "nivel": "baixo", "motivo": "ABC-C relatada pelos pais sob supervisão, com cegamento verificado."}
+        ],
+        "evidencias": [
+          {"o_que": "Resultado de irritabilidade", "trecho": "the galantamine group showed a greater decline in the irritability subscale than the placebo group, measured postintervention"},
+          {"o_que": "Irritabilidade como desfecho primário do estudo", "trecho": "Note, this was specified as a primary outcome by the study authors."},
+          {"o_que": "Um único estudo", "trecho": "Only one study investigated this comparison (Ghaleiha 2014; see Table 1)."}
+        ]
+      }],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Não rebaixa.",
+          "inconsistencia": "Não aplicável (um estudo).",
+          "evidencia_indireta": "Rebaixa 1: população restrita a crianças de 4 a 12 anos com irritabilidade, usando risperidona, sem outros medicamentos; desfecho por questionário dos pais.",
+          "imprecisao": "Rebaixa 1: 40 participantes analisados, um estudo, sem intervalo de confiança no texto; a diferença é descrita como pequena.",
+          "vies_de_publicacao": "Não avaliável; estudos de galantamina sem resultados publicados."
+        },
+        "certeza": "baixa",
+        "grade_publicado": null
+      },
+      "direcao": "favoravel",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em um estudo pequeno com crianças que já tomavam risperidona, a irritabilidade caiu um pouco mais com galantamina do que com placebo. Como foi um só estudo, com poucas crianças, a confiança nesse resultado é baixa.",
+      "nao_responde": "Não permite saber o tamanho da melhora (o texto não traz números), se ela é importante no dia a dia, se dura após 10 semanas, nem se vale para crianças sem irritabilidade, adolescentes ou adultos. Também não mostra o benefício da galantamina sem risperidona.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q17",
+      "pergunta": {"populacao": "Crianças e adolescentes de 8 a 17 anos com autismo, QI > 75 e dificuldades de função executiva (Handen 2010, EUA)", "intervencao": "Donepezil até 10 mg/dia", "comparador": "Placebo", "desfecho": "Características gerais do autismo (escore total da Real Life Rating Scale, relato dos pais)", "momento": "Pós-intervenção (semana 10)"},
+      "fontes": [{
+        "fonte": "cochrane-colinesterase-2023",
+        "ferramenta": "AMSTAR 2",
+        "julgamento": "Um ensaio de 34 participantes (Handen 2010) com risco de viés alto para relato seletivo e outras fontes, e incerto para randomização, sigilo, cegamento do avaliador e dados ausentes. Sem evidência clara de diferença no escore geral. Ausência de diferença em estudo pequeno não prova que não haja efeito. Confiança na revisão: baixa (viés de publicação não avaliado).",
+        "dominios": [
+          {"dominio": "AMSTAR 2 - viés de publicação", "nivel": "não avaliado", "motivo": "Não testado com 2 estudos; há um estudo de donepezil em andamento no Irã."},
+          {"dominio": "Estudo primário - randomização e sigilo de alocação", "nivel": "incerto", "motivo": "Processo citado mas não descrito."},
+          {"dominio": "Estudo primário - cegamento de participantes", "nivel": "baixo", "motivo": "Cápsulas opacas idênticas."},
+          {"dominio": "Estudo primário - cegamento do avaliador e dados ausentes", "nivel": "incerto", "motivo": "Não descrito se o avaliador permaneceu cego; 3 de 34 saíram, com última observação levada adiante e N da análise não informado."},
+          {"dominio": "Estudo primário - relato seletivo", "nivel": "alto", "motivo": "Sem registro; desfechos espalhados por vários relatos; sem dados de eventos adversos entre grupos."},
+          {"dominio": "Estudo primário - outros vieses", "nivel": "alto", "motivo": "Apoio de empresas farmacêuticas que forneceram o medicamento e o placebo."}
+        ],
+        "evidencias": [
+          {"o_que": "Resultado do escore geral", "trecho": "There was no clear evidence of a difference immediately postintervention in overall autism features"},
+          {"o_que": "Tamanho do estudo", "trecho": "This comparison was explored in one study with 34 participants (Handen 2010; See Table 2)."},
+          {"o_que": "Risco de viés do ensaio", "trecho": "Handen 2010 at low risk for performance bias, high risk of reporting bias and other bias, and unclear on the remaining domains"}
+        ]
+      }],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1: relato seletivo e outras fontes de viés altos; sigilo, avaliador cego e dados ausentes incertos.",
+          "inconsistencia": "Não aplicável (um estudo).",
+          "evidencia_indireta": "Rebaixa 1: apenas 8 a 17 anos, QI > 75, com dificuldades de função executiva; escala RLRS modificada com validação 'unclear'.",
+          "imprecisao": "Rebaixa 1: 34 participantes; o texto não traz intervalo de confiança, mas a diferença de ausência de efeito não pode ser excluída.",
+          "vies_de_publicacao": "Não avaliável."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Um único estudo com 34 crianças e adolescentes não encontrou diferença clara entre donepezil e placebo nas características gerais do autismo. Como o estudo é pequeno e tem problemas de método, isso não prova que o donepezil não funciona.",
+      "nao_responde": "Não permite concluir que o donepezil não tem efeito, nem avaliar crianças menores, pessoas com deficiência intelectual ou adultos, nem tratamentos mais longos que 10 semanas.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q18",
+      "pergunta": {"populacao": "Crianças e adolescentes de 8 a 17 anos com autismo, QI > 75 e dificuldades de função executiva (Handen 2010)", "intervencao": "Donepezil até 10 mg/dia", "comparador": "Placebo", "desfecho": "Hiperatividade/atenção (subescala de atenção da CBCL, relato dos pais)", "momento": "Pós-intervenção (semana 10)"},
+      "fontes": [{
+        "fonte": "cochrane-colinesterase-2023",
+        "ferramenta": "AMSTAR 2",
+        "julgamento": "Um único ensaio de 34 participantes com risco de viés alto (relato seletivo, outras fontes) e vários domínios incertos. A frase do texto sobre irritabilidade e hiperatividade está truncada no arquivo fornecido (falta a conclusão), então não é possível confirmar com palavras da revisão o que ela diz; as análises 2.4 e 2.5 aparecem sem números. Nada no texto mostra redução da hiperatividade. Confiança na revisão: baixa (viés de publicação não avaliado).",
+        "dominios": [
+          {"dominio": "AMSTAR 2 - viés de publicação", "nivel": "não avaliado", "motivo": "Não testado com 2 estudos."},
+          {"dominio": "Estudo primário - randomização, sigilo, avaliador cego, dados ausentes", "nivel": "incerto", "motivo": "Processos não descritos."},
+          {"dominio": "Estudo primário - relato seletivo e outros vieses", "nivel": "alto", "motivo": "Sem registro; apoio de empresas farmacêuticas."},
+          {"dominio": "Estudo primário - mensuração do desfecho", "nivel": "algumas preocupações", "motivo": "Relato dos pais; subescalas de atenção e problemas de atenção como substituto de hiperatividade."}
+        ],
+        "evidencias": [
+          {"o_que": "Frase truncada sobre hiperatividade e irritabilidade", "trecho": "compared to placebo, across all analyses immediately postintervention: irritability/oppositionality , and hyperactivity ."},
+          {"o_que": "Estudo único com 34 participantes", "trecho": "This comparison was explored in one study with 34 participants (Handen 2010; See Table 2)."},
+          {"o_que": "Medida usada para atenção/hiperatividade", "trecho": "Handen 2010 measured attention, rule breaking, and aggression with subscales of the Child Behavior Checklist"}
+        ]
+      }],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1: relato seletivo e outras fontes de viés altos; vários domínios incertos.",
+          "inconsistencia": "Não aplicável (um estudo).",
+          "evidencia_indireta": "Rebaixa 1: população restrita; hiperatividade medida por subescala de atenção da CBCL; ponto de partida do estudo era déficit de função executiva, não hiperatividade.",
+          "imprecisao": "Rebaixa 1: 34 participantes e sem estimativa de efeito legível no texto.",
+          "vies_de_publicacao": "Não avaliável."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Só um estudo pequeno avaliou o donepezil na hiperatividade, e o texto não mostra redução. Os dados são poucos e de qualidade limitada, então a pergunta continua sem resposta.",
+      "nao_responde": "Não permite dizer se o donepezil reduz ou não a hiperatividade, nem em crianças com hiperatividade importante, nem a longo prazo. O trecho da revisão sobre este resultado está incompleto no texto avaliado.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q19",
+      "pergunta": {"populacao": "Adolescentes e adultos (14 a 65 anos) com autismo, QI verbal > 70 e TOC (Y-BOCS > 16) (Russell 2013)", "intervencao": "Terapia cognitivo-comportamental adaptada, majoritariamente com exposição e prevenção de resposta, até 20 sessões", "comparador": "Manejo de ansiedade (controle ativo, mesma duração)", "desfecho": "Sintomas obsessivo-compulsivos (Y-BOCS, avaliador cego)", "momento": "Fim do tratamento (1 semana após a última sessão)"},
+      "fontes": [{
+        "fonte": "cochrane-toc-2021",
+        "ferramenta": "AMSTAR 2",
+        "julgamento": "Revisão Cochrane com busca ampla e seleção em duplicata, mas com um único ensaio (Russell 2013; 46 randomizados, 40 na análise). Risco de viés alto para sigilo de alocação e cegamento e incerto em dados ausentes e outros vieses; para a Y-BOCS, avaliadores cegos reduzem o risco de detecção. A diferença de 3 pontos na Y-BOCS (IC 95% -8,02 a 2,02) inclui nenhum efeito, e os autores do estudo concluem que ambos os tratamentos funcionaram sem diferença significativa. Confiança na revisão: baixa (viés de publicação não avaliado com 1 estudo; discussão ausente).",
+        "dominios": [
+          {"dominio": "AMSTAR 2 - busca, excluídos, risco de viés, método estatístico", "nivel": "adequado", "motivo": "Busca ampla até ago/2020 incluindo literatura cinzenta; 49 excluídos com motivos; RoB 1 em duplicata; síntese narrativa de um estudo."},
+          {"dominio": "AMSTAR 2 - viés de publicação", "nivel": "não avaliado", "motivo": "Funil e Egger exigem 10 estudos; só 1 incluído."},
+          {"dominio": "Estudo primário - sigilo de alocação", "nivel": "alto", "motivo": "Sem descrição clara de como foi mantido."},
+          {"dominio": "Estudo primário - cegamento de participantes e pessoal", "nivel": "alto", "motivo": "As diferenças entre as terapias são fáceis de perceber."},
+          {"dominio": "Estudo primário - detecção (Y-BOCS, clínico cego)", "nivel": "baixo", "motivo": "Avaliadores cegos acertaram o grupo em 60% dos casos; ninguém foi desmascarado pelo participante."},
+          {"dominio": "Estudo primário - dados ausentes", "nivel": "incerto", "motivo": "20 de 23 por grupo completaram o tratamento; cerca de um quarto perdido no seguimento de 1 mês."},
+          {"dominio": "Estudo primário - relato seletivo", "nivel": "baixo", "motivo": "Registro feito retrospectivamente (revisão classificou como baixo no texto, mas incerto na seção de detalhes)."}
+        ],
+        "evidencias": [
+          {"o_que": "Imprecisão do resultado primário", "trecho": "the 95% CI indicated a high level of imprecision"},
+          {"o_que": "Conclusão do estudo primário", "trecho": "but there was no statistically significant difference between the two treatments."},
+          {"o_que": "Risco de viés do ensaio", "trecho": "We judged the risk of bias as being high for the allocation concealment and blinding domains, and unclear for incomplete outcome data and other biases, and low for random sequence generation and selective reporting."},
+          {"o_que": "Cegamento de avaliadores para medidas clínicas", "trecho": "The authors took steps to demonstrate that assessors who rated before treatment and at one, three, six and twelve months afterwards, were blind to treatment group."},
+          {"o_que": "População do estudo", "trecho": "46 adolescents and adults with ASD and comorbid OCD"}
+        ]
+      }],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1: sigilo de alocação e cegamento de participantes com risco alto; dados ausentes incertos (mitigado pelo avaliador cego na Y-BOCS).",
+          "inconsistencia": "Não aplicável (um estudo).",
+          "evidencia_indireta": "Rebaixa 1: apenas autistas de 14 a 65 anos com QI verbal > 70 e TOC confirmado; resultados de adolescentes e adultos misturados; comparador é uma terapia ativa, então a pergunta é diferente de 'TCC versus nada'.",
+          "imprecisao": "Rebaixa 2: 40 participantes; IC 95% de -8,02 a 2,02 inclui nenhum efeito e benefício importante.",
+          "vies_de_publicacao": "Não avaliável com um estudo."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em um estudo com 40 pessoas, a terapia cognitivo-comportamental ficou um pouco à frente do manejo de ansiedade, mas a diferença pode ser acaso. Os dois tratamentos tiveram melhora e não dá para afirmar que um seja melhor.",
+      "nao_responde": "Não permite dizer que a terapia cognitivo-comportamental é igual ou pior que o manejo de ansiedade, nem que ela seja melhor. Também não informa sobre crianças menores de 14 anos, pessoas com deficiência intelectual e efeitos de longo prazo.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q20",
+      "pergunta": {"populacao": "Adolescentes e adultos (14 a 65 anos) com autismo, QI verbal > 70 e TOC (Russell 2013)", "intervencao": "Terapia cognitivo-comportamental adaptada para TOC", "comparador": "Manejo de ansiedade", "desfecho": "Qualidade de vida (Work and Social Adjustment Scale, autorrelato)", "momento": "Fim do tratamento"},
+      "fontes": [{
+        "fonte": "cochrane-toc-2021",
+        "ferramenta": "AMSTAR 2",
+        "julgamento": "Um único ensaio (34 participantes com dados de WSAS). O desfecho é de autorrelato, com risco de detecção alto porque os participantes sabiam o grupo. O texto diz que no fim do tratamento as diferenças favoreceram a TCC, mas a tabela da revisão mostra diferença de médias de 5,20 (IC 95% -1,41 a 11,81) numa escala em que escore maior é pior, o que apontaria para o outro lado; essa discrepância não é explicada no texto. De todo modo, o IC inclui nenhum efeito e é muito amplo. Confiança na revisão: baixa (viés de publicação não avaliado).",
+        "dominios": [
+          {"dominio": "AMSTAR 2 - viés de publicação", "nivel": "não avaliado", "motivo": "Só 1 estudo."},
+          {"dominio": "Estudo primário - sigilo de alocação e cegamento de participantes", "nivel": "alto", "motivo": "Sem descrição do sigilo; terapias fáceis de distinguir."},
+          {"dominio": "Estudo primário - mensuração do desfecho (autorrelato)", "nivel": "alto", "motivo": "Participantes não cegos ao grupo; a revisão classifica detecção como alta para desfechos autorrelatados."},
+          {"dominio": "Estudo primário - dados ausentes", "nivel": "incerto", "motivo": "Mais perdas nas medidas de autorrelato do que na Y-BOCS (34 de 46 com dados de WSAS)."}
+        ],
+        "evidencias": [
+          {"o_que": "Resultado e imprecisão no fim do tratamento", "trecho": "At the end of treatment, as with all other outcomes, differences favoured the CBT group"},
+          {"o_que": "Imprecisão", "trecho": "but with a high level of imprecision indicated by the wide 95% CI."},
+          {"o_que": "Direção da escala (escore maior = pior)", "trecho": "Scores range from 0 to 40, with higher scores indicating more severe disability."},
+          {"o_que": "Maior perda de dados em autorrelato", "trecho": "The authors state that there was more attrition after the end of treatment for self"}
+        ]
+      }],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 2: desfecho de autorrelato sem cegamento, sigilo de alocação alto, mais perdas nas medidas de autorrelato.",
+          "inconsistencia": "Não aplicável (um estudo); porém há conflito entre a descrição em texto (favorece TCC) e a tabela (5,20 em escala em que maior é pior).",
+          "evidencia_indireta": "Rebaixa 1: população restrita; WSAS mede incapacidade funcional e é usada como medida de qualidade de vida; comparador ativo.",
+          "imprecisao": "Rebaixa 1: 34 participantes e IC amplo que inclui nenhum efeito.",
+          "vies_de_publicacao": "Não avaliável."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em um único estudo pequeno, não ficou claro se a terapia melhora a qualidade de vida mais do que o manejo de ansiedade: os números são imprecisos e o próprio texto da revisão traz sinais contraditórios. Por isso não dá para afirmar que melhora.",
+      "nao_responde": "Não permite dizer se a terapia cognitivo-comportamental melhora ou não a qualidade de vida, nem se o efeito dura. Também não separa adolescentes de adultos.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "avaliacoes": [
+    {
+      "id": "q08",
+      "pergunta": {"populacao": "Crianças de 3 a 9 anos com autismo (DSM-IV), sem OHB prévia, sem convulsões/asma não controlada", "intervencao": "Oxigenoterapia hiperbárica (1,5 ATA, 100% O2, 20 sessões de 1 h em 10 semanas)", "comparador": "Câmara com ar ambiente (21% O2) a 1,15 ATA", "desfecho": "Interação social e comunicação, avaliadas pelos pais (ATEC)", "momento": "Logo após as 20 sessões"},
+      "fontes": [
+        {
+          "fonte": "cochrane-oxigenio-2016",
+          "ferramenta": "RoB 2",
+          "julgamento": "Revisão Cochrane com um único ensaio randomizado (Sampanthavivat 2012, n=60). O risco de viés foi lido a partir dos julgamentos da revisão (que usou a ferramenta RoB 1) e mapeado para os domínios do RoB 2: algumas preocupações, por sigilo de alocação incerto e ausência de protocolo/registro. Pais e avaliadores cegados e perdas baixas. A revisão tem busca ampla e dois revisores independentes, mas não relata GRADE completo nem viés de publicação (só 1 estudo).",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "algumas preocupações", "motivo": "Sequência por tabela de números aleatórios (baixo risco), mas sigilo de alocação não descrito."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "baixo", "motivo": "Crianças, pais e investigadores cegados; câmara de controle imitava a experiência; só o técnico não foi cegado."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "baixo", "motivo": "Perdas baixas (2/60 após alocação), equilibradas entre grupos."},
+            {"dominio": "Mensuração do desfecho", "nivel": "baixo", "motivo": "Pais e avaliadores cegados à alocação; ATEC é questionário validado, embora a nota ATEC combine interação social e comunicação."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "algumas preocupações", "motivo": "Sem registro nem protocolo localizado; autores não responderam."}
+          ],
+          "evidencias": [
+            {"o_que": "Resultado: sem diferença significativa na nota dos pais (IC 95% amplo, n=60, evidência de baixa qualidade).", "trecho": "They reported no significant difference between intervention (hyperbaric oxygen therapy) and control groups"},
+            {"o_que": "Apenas um estudo pequeno incluído.", "trecho": "We did not perform a subgroup analysis because we identified only one small study consisting of 60 children."},
+            {"o_que": "Cegamento adequado.", "trecho": "Children and their parents, as well as all investigators and assessors involved in the study, were kept blinded to group assignments."},
+            {"o_que": "Sigilo de alocação incerto.", "trecho": "Investigators in Sampanthavivat 2012 randomized children by using a random number table; however, allocation concealment was unclear."},
+            {"o_que": "Sem registro do ensaio.", "trecho": "We did not find trial registry information for Sampanthavivat 2012, and no study authors replied to our email inquiry."},
+            {"o_que": "Participantes do estudo.", "trecho": "Sampanthavivat 2012 randomized 60 children with autism using criteria from the Diagnostic and Statistical Manual of Mental Disorders"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 nível: sigilo de alocação incerto e sem protocolo/registro, apesar do bom cegamento.",
+          "inconsistencia": "Não se aplica (um único estudo).",
+          "evidencia_indireta": "Sem rebaixa para o desfecho; porém só crianças de 3 a 9 anos (média 4,9), quase todas meninos, usando risperidona/suplementos; exclusão de quem tinha convulsões ou asma.",
+          "imprecisao": "Rebaixa 1 nível: 60 crianças e intervalo de confiança amplo, que inclui benefício e prejuízo possíveis.",
+          "vies_de_publicacao": "Não avaliável com um só estudo."
+        },
+        "certeza": "baixa",
+        "grade_publicado": "A revisão classifica o desfecho de interação social e comunicação (nota dos pais) como evidência de baixa qualidade; concorda com esta avaliação."
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em um único estudo pequeno com 60 crianças, a câmara com oxigênio não melhorou a interação social e a comunicação, segundo os pais, mais do que a câmara com ar comum. Como o estudo é pequeno, não dá para afirmar que melhora nem que não faz diferença.",
+      "nao_responde": "Não permite concluir sobre efeitos a longo prazo, em crianças maiores, adolescentes ou adultos, nem em crianças com convulsões ou asma (excluídas), nem sobre outros protocolos de pressão e número de sessões. Também não prova ausência de efeito.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q09",
+      "pergunta": {"populacao": "Crianças de 3 a 9 anos com autismo (DSM-IV), sem OHB prévia", "intervencao": "Oxigenoterapia hiperbárica (1,5 ATA, 100% O2, 20 sessões)", "comparador": "Câmara com ar ambiente (21% O2) a 1,15 ATA", "desfecho": "Problemas de comportamento, avaliados pelos pais (ATEC)", "momento": "Logo após as 20 sessões"},
+      "fontes": [
+        {
+          "fonte": "cochrane-oxigenio-2016",
+          "ferramenta": "RoB 2",
+          "julgamento": "Mesmo ensaio único (n=60). Risco de viés: algumas preocupações (sigilo de alocação incerto, sem protocolo). A revisão não apresenta no texto as estimativas numéricas nem o IC para o comportamento, só que não houve diferença significativa; não relata GRADE para este desfecho.",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "algumas preocupações", "motivo": "Tabela de números aleatórios, mas sigilo de alocação não descrito."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "baixo", "motivo": "Participantes, pais e investigadores cegados."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "baixo", "motivo": "2/60 perdas, equilibradas."},
+            {"dominio": "Mensuração do desfecho", "nivel": "baixo", "motivo": "Avaliadores e pais cegados; ATEC tem subescala de saúde, física e comportamento."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "algumas preocupações", "motivo": "Sem protocolo nem registro."}
+          ],
+          "evidencias": [
+            {"o_que": "Sem diferença significativa em problemas de comportamento (nota dos pais e do clínico); números não apresentados no texto.", "trecho": "Results showed no significant differences between intervention (hyperbaric oxygen therapy) and control groups"},
+            {"o_que": "Comportamento medido pelo ATEC.", "trecho": "Sampanthavivat 2012 assessed behavioral problems by using the ATEC"},
+            {"o_que": "Apenas um estudo.", "trecho": "We found only one study consisting of 60 children; thus, we performed no sensitivity analyses."},
+            {"o_que": "Protocolo indisponível.", "trecho": "We were unable to obtain the protocol for the one included study"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 nível: sigilo de alocação incerto, sem protocolo/registro.",
+          "inconsistencia": "Não se aplica (um estudo).",
+          "evidencia_indireta": "Crianças pequenas (média 4,9 anos), quase todas meninos; escala ATEC (subescala geral de saúde/comportamento) é medida indireta de comportamento problemático.",
+          "imprecisao": "Rebaixa 1 nível: só 60 crianças; o texto não traz o intervalo de confiança.",
+          "vies_de_publicacao": "Não avaliável."
+        },
+        "certeza": "baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "No único estudo disponível, com 60 crianças, os pais e os clínicos não viram diferença no comportamento entre a câmara com oxigênio e a com ar comum. O estudo é pequeno, então não dá para dizer que reduz nem que não reduz os problemas de comportamento.",
+      "nao_responde": "Não permite concluir sobre efeito em outras idades, em quem tem convulsões ou asma, a longo prazo, ou com outros protocolos. Ausência de diferença significativa em um estudo pequeno não prova ausência de efeito.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q10",
+      "pergunta": {"populacao": "Crianças com autismo, em média 9,4 anos (6 a 12 anos nos estudos americanos, menos de 14 anos no iraniano); QI médio em torno de 77 a 80, com linguagem verbal em dois estudos", "intervencao": "Memantina oral (3 a 15 mg/dia conforme o peso)", "comparador": "Placebo (em um estudo, ambos os grupos recebiam terapia ABA)", "desfecho": "Características centrais do autismo (SRS e GARS combinados)", "momento": "Logo após a intervenção (12 semanas)"},
+      "fontes": [
+        {
+          "fonte": "cochrane-memantina-2022",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Revisão Cochrane de 2022 com busca ampla em muitas bases e registros, seleção e extração em duplicata, risco de viés avaliado com RoB 1 e considerado na interpretação, lista de estudos excluídos e protocolo registrado (Brignell 2021). Limitações: sem avaliação de viés de publicação (poucos estudos), sem análise de sensibilidade. Confiança na revisão: moderada a alta. As evidências, porém, são fracas: os 3 ensaios (n=204) foram todos considerados de alto risco de viés (RoB 2 equivalente: alto).",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "sim", "motivo": "Protocolo citado (Brignell 2021) com métodos pré-planejados."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Mais de 20 bases e registros, sem limite de idioma ou data."},
+            {"dominio": "Lista e justificativa dos excluídos", "nivel": "sim", "motivo": "Excluídos descritos com motivos (ex.: risperidona em ambos os grupos)."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Avaliado em duplicata; todos alto risco."},
+            {"dominio": "Métodos estatísticos", "nivel": "sim", "motivo": "Efeitos aleatórios com estimador robusto; combinação de escalas diferentes (SRS e GARS) por DMP."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "parcial", "motivo": "Reconhece alto risco em todos, sem análise de sensibilidade."},
+            {"dominio": "Viés de publicação", "nivel": "não", "motivo": "Funil não indicado (apenas dois estudos por desfecho)."}
+          ],
+          "evidencias": [
+            {"o_que": "Dois estudos, 181 participantes; os autores julgaram as escalas semelhantes o bastante para combinar.", "trecho": "While the two studies used different tools to assess autism symptoms (SRS and GARS), we deemed these sufficiently similar to combine"},
+            {"o_que": "Resultado combinado descrito como efeito médio (DMP -0,74; IC 95% de -2,07 a 0,58 na tabela, que inclui nenhum efeito).", "trecho": "This was a medium effect size (where small = 0.2, medium = 0.5, and large = 0.8; Cohen 1988)."},
+            {"o_que": "Todos os estudos têm alto risco de viés.", "trecho": "Regardless, all studies were rated as high risk of bias overall (Figure 2), so there was no differentiation in the ratings."},
+            {"o_que": "Em Aman 2017a, outras escalas centrais não mostraram diferença significativa e não puderam ser combinadas.", "trecho": "We were unable to combine these results with the other measures of autistic symptoms because there were no specific test statistics or P values in the publication"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 2 níveis: ambos os estudos combinados com alto risco (atrito desigual e patrocínio em Aman 2017a; cegamento insuficiente e sem registro em Karahmadi 2018).",
+          "inconsistencia": "Rebaixa 1 nível: os estudos apontam direções diferentes (o maior, Aman 2017a, sem diferença nas escalas adicionais; o menor, Karahmadi 2018, com redução), e a heterogeneidade não pôde ser estimada com só dois estudos.",
+          "evidencia_indireta": "Sem rebaixa maior: desfecho direto, mas SRS e GARS são medidas diferentes combinadas e as crianças têm 6 a 14 anos, linguagem funcional.",
+          "imprecisao": "Rebaixa 1 nível: 181 participantes e IC de -2,07 a 0,58, que inclui nenhum efeito e efeito grande.",
+          "vies_de_publicacao": "Não avaliável com dois estudos; um estudo com 76 crianças pequenas aguarda classificação e três estudos estão em andamento."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em dois estudos com cerca de 180 crianças, a memantina pareceu reduzir os sintomas do autismo na média, mas o resultado é muito incerto e pode significar nenhum efeito. Todos os estudos tinham problemas de método, por isso a confiança é muito baixa.",
+      "nao_responde": "Não permite concluir sobre crianças menores de 6 anos, adolescentes, adultos, pessoas sem linguagem ou com irritabilidade alta (excluídas em Aman e Soorya), nem sobre efeitos a longo prazo. O estudo de Karahmadi usou ABA em ambos os grupos.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q11",
+      "pergunta": {"populacao": "Crianças de 6 a 12 anos com autismo (dois estudos americanos)", "intervencao": "Memantina oral (3 a 15 mg/dia conforme o peso)", "comparador": "Placebo", "desfecho": "Efeitos adversos que levaram à interrupção do tratamento", "momento": "Durante 12 a 24 semanas de tratamento"},
+      "fontes": [
+        {
+          "fonte": "cochrane-memantina-2022",
+          "ferramenta": "AMSTAR 2",
+          "julgamento": "Mesma revisão (confiança moderada a alta). Dois ensaios com dados de abandono por efeitos adversos (144 participantes); Karahmadi 2018 não relatou efeitos adversos. Os dois estudos têm alto risco de viés (RoB 2 equivalente: alto).",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "sim", "motivo": "Protocolo de 2021 citado."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Múltiplas bases e registros."},
+            {"dominio": "Lista de excluídos", "nivel": "sim", "motivo": "Justificados."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "RoB 1 em duplicata."},
+            {"dominio": "Métodos estatísticos", "nivel": "sim", "motivo": "Razão de chances (OR) com efeitos aleatórios."},
+            {"dominio": "Viés de publicação", "nivel": "não", "motivo": "Poucos estudos."}
+          ],
+          "evidencias": [
+            {"o_que": "Sem evidência de diferença nos abandonos por efeitos adversos (OR 0,64; IC 95% 0,17 a 2,39; 2 estudos; 144 participantes).", "trecho": "There was no evidence of a difference in adverse effects resulting in dropouts between the memantine and placebo groups."},
+            {"o_que": "Um dos três estudos não relatou efeitos adversos.", "trecho": "Karahmadi 2018 did not report on adverse effects."},
+            {"o_que": "Sem efeitos adversos graves em Soorya 2021.", "trecho": "Soorya 2021 reported no serious adverse effects in either group."},
+            {"o_que": "Estudo Soorya 2021 foi reduzido a 23 participantes.", "trecho": "a hold was placed on the study by the FDA to collect more toxicity data, which reduced the budget and narrowed the study to 23 participants and only two sites"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 a 2 níveis: Aman 2017a com atrito desigual e patrocínio da indústria; Soorya 2021 com 35% de perdas, relato seletivo e conflitos de interesse.",
+          "inconsistencia": "Sem rebaixa: apenas dois estudos, ambos sem diferença; heterogeneidade não estimável.",
+          "evidencia_indireta": "Sem rebaixa importante; crianças de 6 a 12 anos com QI mediano a normal, sem irritabilidade alta e sem outros psicotrópicos (Aman).",
+          "imprecisao": "Rebaixa 2 níveis: poucos eventos (3 abandonos em Soorya e poucos em Aman) e IC de 0,17 a 2,39, compatível com redução de 80% ou mais que dobra a chance.",
+          "vies_de_publicacao": "Não avaliável."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Nos dois estudos que contaram os abandonos por efeitos adversos, não houve diferença entre memantina e placebo. Mas houve poucos casos e os estudos eram frágeis, então não dá para garantir que o risco seja igual.",
+      "nao_responde": "Não permite concluir sobre segurança a longo prazo, em crianças menores, adolescentes ou adultos, ou em quem usa outros medicamentos (excluídos em parte dos estudos). Ausência de diferença significativa não prova que o risco é igual.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q12",
+      "pergunta": {"populacao": "Crianças de 6 a 12 anos com autismo verbal e dificuldades motoras (um estudo, 23 participantes)", "intervencao": "Memantina oral (até 6, 9 ou 12 mg/dia conforme o peso)", "comparador": "Placebo", "desfecho": "Comportamento adaptativo (Vineland-II)", "momento": "12 e 24 semanas (efeito calculado com 24 semanas)"},
+      "fontes": [
+        {
+          "fonte": "cochrane-memantina-2022",
+          "ferramenta": "RoB 2",
+          "julgamento": "Só um ensaio (Soorya 2021, n=23) mediu comportamento adaptativo. A revisão o classificou com alto risco de viés (35% de perdas, relato seletivo, conflitos de interesse, mudança de protocolo); aqui equivale a RoB 2 alto.",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "algumas preocupações", "motivo": "Método de sequência e sigilo de alocação não descritos."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "baixo", "motivo": "Participantes e investigadores cegados."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "alto", "motivo": "8 de 23 saíram; só 65% completaram a semana 24."},
+            {"dominio": "Mensuração do desfecho", "nivel": "baixo", "motivo": "Vineland é entrevista com cuidador, avaliadores cegados."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "alto", "motivo": "Medidas publicadas que não estavam no protocolo; estudo reduzido de 144 para 23."}
+          ],
+          "evidencias": [
+            {"o_que": "Vineland sem efeito do tratamento (ES 0,19; IC 95% de -0,63 a 1,01, na revisão).", "trecho": "Soorya 2021 investigated adaptive behaviour using the VABS at baseline and at 12 and 24 weeks."},
+            {"o_que": "Estudo reduzido para 23 participantes.", "trecho": "a hold was placed on the study by the FDA to collect more toxicity data, which reduced the budget and narrowed the study to 23 participants and only two sites"},
+            {"o_que": "Os outros dois estudos não mediram comportamento adaptativo.", "trecho": "Aman 2017a and Karahmadi 2018 did not provide data on adaptive behaviour."}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 2 níveis: perdas altas e relato seletivo.",
+          "inconsistencia": "Não se aplica (um estudo).",
+          "evidencia_indireta": "Sem rebaixa maior; população específica (verbal, com dificuldades motoras), medido a 24 semanas e não logo após 12 semanas.",
+          "imprecisao": "Rebaixa 2 níveis: 23 crianças e IC que vai de -0,63 a 1,01 desvio-padrão.",
+          "vies_de_publicacao": "Não avaliável."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Só um estudo pequeno, com 23 crianças, avaliou isso e não viu melhora no comportamento adaptativo com memantina. Como o estudo é muito pequeno e perdeu muitos participantes, não dá para concluir nada com segurança.",
+      "nao_responde": "Não permite concluir sobre outras idades, crianças sem linguagem ou sem dificuldades motoras, ou efeitos a longo prazo. Não encontrar diferença em 23 crianças não prova ausência de efeito.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "q13",
+      "pergunta": {"populacao": "Crianças de 6 a 12 anos com autismo, com irritabilidade inicial baixa (ABC-Irritabilidade abaixo de 17), QI de leve a normal, que falavam frases de ao menos 3 palavras", "intervencao": "Memantina oral (3 ou 6 mg/dia conforme o peso)", "comparador": "Placebo", "desfecho": "Irritabilidade (ABC-Irritabilidade, relato dos cuidadores)", "momento": "12 semanas"},
+      "fontes": [
+        {
+          "fonte": "cochrane-memantina-2022",
+          "ferramenta": "RoB 2",
+          "julgamento": "Só Aman 2017a (n=121, patrocinado pela indústria) tem resultado de irritabilidade no texto. Alto risco de viés pela revisão (perdas desiguais, 82% vs 90% retidos, patrocínio). A revisão não traz estatísticas nem valores de P para a irritabilidade; só que não houve diferença estatisticamente significativa. Soorya 2021 só usou a escala de forma exploratória, sem dados de mudança.",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "algumas preocupações", "motivo": "Códigos gerados por instituto externo, mas sigilo de alocação não declarado."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "baixo", "motivo": "Duplo-cego."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "alto", "motivo": "Retenção de 82% (placebo) e 90% (memantina), sem motivos por grupo."},
+            {"dominio": "Mensuração do desfecho", "nivel": "baixo", "motivo": "Cuidadores cegados completaram a escala ABC."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "algumas preocupações", "motivo": "Protocolo registrado e seguido, mas sem estatísticas para o ABC-C no texto da revisão."}
+          ],
+          "evidencias": [
+            {"o_que": "Só Aman 2017a mediu irritabilidade com ABC; sem diferença estatisticamente significativa.", "trecho": "Aman 2017a investigated the outcome of irritability, measured using the Aberrant Behavior Checklist"},
+            {"o_que": "Estatísticas ausentes e não fornecidas pelos autores.", "trecho": "Aman 2017a did not contain specific test statistics or P values, and these data were not available from the study authors."},
+            {"o_que": "Patrocínio da indústria na concepção, análise e decisão de publicar.", "trecho": "The study sponsor was involved in the study design, data collection (via contracted clinical investigator sites), analysis and interpretation of data, and the decision to present these results."}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 2 níveis: atrito desigual e alto, patrocínio com envolvimento na análise.",
+          "inconsistencia": "Não se aplica (um estudo com dados utilizáveis).",
+          "evidencia_indireta": "Rebaixa 1 nível: o estudo excluiu crianças com irritabilidade inicial alta (ABC-I de 17 ou mais), então pouca margem de melhora, e a pergunta fala de irritabilidade em geral.",
+          "imprecisao": "Rebaixa 1 nível: sem estimativa nem IC; um estudo; só se sabe que o resultado não foi estatisticamente significativo.",
+          "vies_de_publicacao": "Não avaliável."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Um estudo com 121 crianças não encontrou diferença na irritabilidade entre memantina e placebo, mas só incluiu crianças pouco irritáveis e a empresa fabricante patrocinou. Isso não permite dizer se a memantina ajuda ou não com irritabilidade.",
+      "nao_responde": "Não permite concluir sobre crianças já muito irritáveis (excluídas), outras idades, ou efeitos a longo prazo. Também não dá valores de efeito, e a falta de diferença significativa não prova ausência de efeito.",
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    }
+  ]
+}

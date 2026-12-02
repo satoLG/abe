@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q01",
+    "selo": "promissor",
+    "valido": true,
+    "trechos": 9,
+    "trechos_nao_encontrados": [],
+    "certeza": "baixa",
+    "direcao": "favoravel",
+    "discordancia": false
+  },
+  {
+    "id": "q02",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 5,
+    "trechos_nao_encontrados": [],
+    "certeza": "muito_baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  },
+  {
+    "id": "q03",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 3,
+    "trechos_nao_encontrados": [],
+    "certeza": "muito_baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  },
+  {
+    "id": "q04",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 3,
+    "trechos_nao_encontrados": [],
+    "certeza": "muito_baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  },
+  {
+    "id": "q05",
+    "selo": "promissor",
+    "valido": true,
+    "trechos": 5,
+    "trechos_nao_encontrados": [],
+    "certeza": "baixa",
+    "direcao": "favoravel",
+    "discordancia": false
+  },
+  {
+    "id": "q06",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 4,
+    "trechos_nao_encontrados": [],
+    "certeza": "muito_baixa",
+    "direcao": "favoravel",
+    "discordancia": false
+  },
+  {
+    "id": "q07",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 5,
+    "trechos_nao_encontrados": [],
+    "certeza": "muito_baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  }
+]
