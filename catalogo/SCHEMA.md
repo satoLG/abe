@@ -17,6 +17,7 @@ Cada fonte em `fontes.json` é um objeto com:
 | `achados_via_busca` | o que foi obtido até o nível indicado em `status_verificacao` |
 | `limitacoes_conhecidas` | ressalvas apontadas pela própria fonte ou por revisões |
 | `verificar` | o que falta conferir |
+| `lido_em` | data da leitura do texto completo |
 
 ## Níveis de evidência (uso no agente)
 - **A** — meta-análise/revisão sistemática de ECRs, ou diretriz formal baseada nelas.

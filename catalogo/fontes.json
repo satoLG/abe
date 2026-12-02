@@ -1,5 +1,5 @@
 {
-  "versao": "0.2",
+  "versao": "0.3",
   "criado_em": "2026-12-01",
   "aviso": "Ver status_verificacao de cada entrada: identificado_via_busca, pagina_lida, resumo_lido ou texto_lido.",
   "fontes": [
@@ -50,13 +50,14 @@
       "doi": "10.1136/bmj-2023-076733",
       "pmid": "37963634",
       "acesso": "aberto",
-      "status_verificacao": "identificado_via_busca",
-      "achados_via_busca": "Base de evidência quase dobrou em 4 anos. Entre ECRs, efeitos em características diagnósticas; resumos divergem sobre efeitos em cognição/linguagem/comunicação social (verificar). Muitos ECRs com risco de viés (placebo-by-proxy, detecção). Eventos adversos pouco monitorados. Autores enfatizam que isso não significa que intervenções sejam ineficazes.",
-      "limitacoes_conhecidas": "Viés de publicação; cobre categorias principais de intervenção.",
+      "status_verificacao": "texto_lido",
+      "achados_via_busca": "Revisão de estudos com grupo de comparação em autistas com menos de 8 anos (busca até nov/2021): 252 amostras, 13.304 participantes, 173 ensaios randomizados. Entre os ensaios randomizados, intervenções naturalistas desenvolvimentais comportamentais (NDBI, como ESDM e JASPER) tiveram efeitos pequenos em comunicação social (g=0,35), medidas das características do autismo (0,38), adaptação (0,23), brincar (0,19) e linguagem (0,16); intervenções desenvolvimentais, em comunicação social (0,28); intervenções comportamentais, em comportamento socioemocional ou desafiador (0,58), puxado sobretudo por relatos de cuidadores ou professores. Excluindo desfechos com alto risco de viés de detecção, só um efeito permaneceu significativo: NDBI em medidas das características do autismo (0,30; IC 95% 0,03 a 0,57). Eventos adversos foram pouco monitorados, por isso benefícios não podem ser pesados contra possíveis danos.",
+      "limitacoes_conhecidas": "Cerca de 65% dos desfechos com risco de viés de detecção e 46% vindos de relato de cuidador ou professor; assimetria sugere viés de publicação ou de estudos pequenos; atualização não registrada previamente; só estudos em inglês no período novo; não usa GRADE; estudos de caso único ficam fora. Quase não houve ensaio novo de intervenção comportamental intensiva abrangente, então o resultado das comportamentais não responde sobre ela.",
       "verificar": [
-        "tamanhos de efeito e certeza GRADE por categoria",
-        "resultado exato por desfecho nos ECRs"
-      ]
+        "material suplementar e figuras (não lidos)",
+        "divergência no texto sobre comunicação social em NDBI com baixo viés de detecção (tabela: 0,11, não significativo)"
+      ],
+      "lido_em": "2026-12-02"
     },
     {
       "id": "sandbank-2020-psych-bull-project-aim",

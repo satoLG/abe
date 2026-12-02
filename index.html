@@ -46,7 +46,7 @@
     <h1 id="titulo" tabindex="-1">Catálogo de fontes</h1>
     <p class="linha-fina">Estudos, diretrizes e políticas sobre cuidados no autismo.</p>
   </div>
-  <div class="aviso"><strong>Em construção.</strong> Veja em cada fonte o quanto foi lido: as marcadas como "não verificado" vieram só de resultados de busca. Isto não é orientação clínica: converse com a equipe que acompanha a pessoa.</div>
+  <div class="aviso"><strong>Em construção.</strong> Veja em cada fonte o quanto foi lido: as marcadas como "só visto em busca" ainda não foram conferidas na fonte. Isto não é orientação clínica: converse com a equipe que acompanha a pessoa.</div>
   <p class="mut">Níveis (descrevem o desenho do estudo, não a certeza do achado): A revisão sistemática ou diretriz · B ensaio clínico ou coorte · C observacional, vigilância ou consenso · D opinião · N/A política pública.</p>
   <search class="filtros">
     <div><label for="q">Buscar</label><input id="q" type="search" placeholder="Ex.: pais, ESDM, SUS"></div>
@@ -75,7 +75,7 @@ function card(f) {
   tags.setAttribute('role', 'list');
   tags.append(el('li', 'Nível ' + f.nivel_evidencia, 'nivel'),
     el('li', 'idade: ' + f.faixa_etaria),
-    el('li', ({texto_lido: 'texto lido', resumo_lido: 'resumo lido', pagina_lida: 'página lida'})[f.status_verificacao] || 'não verificado'),
+    el('li', ({texto_lido: 'texto lido', resumo_lido: 'resumo lido', pagina_lida: 'página lida'})[f.status_verificacao] || 'só visto em busca'),
     ...f.temas.map(t => el('li', rotulo(t))));
   a.append(h, meta, tags, el('p', f.achados_via_busca));
   if (f.limitacoes_conhecidas) a.append(el('p', 'Limitações: ' + f.limitacoes_conhecidas, 'mut'));
