@@ -1,5 +1,5 @@
 {
-  "versao": "0.6",
+  "versao": "0.7",
   "criado_em": "2026-12-01",
   "aviso": "Ver status_verificacao de cada entrada: identificado_via_busca, pagina_lida, resumo_lido ou texto_lido.",
   "fontes": [
@@ -413,30 +413,34 @@
     },
     {
       "id": "kasari-jasper-ecrs",
-      "titulo": "JASPER/EMT e comunicação em crianças minimamente verbais (série de ECRs: Kasari 2014 e seguintes; AIM-ASD)",
-      "autores": "Kasari et al.",
+      "titulo": "Communication interventions for minimally verbal children with autism: a sequential multiple assignment randomized trial",
+      "autores": "Kasari, Kaiser, Goods, Nietfeld, Mathy, Landa, Murphy, Almirall",
       "ano": 2014,
-      "veiculo": "vários",
+      "veiculo": "JAACAP",
       "tipo": "ensaio_clinico",
       "nivel_evidencia": "B",
       "temas": [
         "comunicacao",
         "minimamente_verbal",
-        "abordagem_naturalista"
+        "abordagem_naturalista",
+        "comunicacao_alternativa"
       ],
-      "faixa_etaria": "3-8",
+      "faixa_etaria": "5-8",
       "idioma": "en",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4030683",
-      "doi": null,
-      "pmid": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4030683/",
+      "doi": "10.1016/j.jaac.2014.01.019",
+      "pmid": "24839882",
       "acesso": "aberto",
-      "status_verificacao": "identificado_via_busca",
-      "achados_via_busca": "Crianças minimamente verbais em idade escolar podem ter ganhos rápidos de fala espontânea com JASPER+EMT (±dispositivo de fala). Em AIM-ASD (194 crianças, 5-8 anos), sem diferença em fala aos 16 semanas entre começar por DTT ou por JASP-EMT. ECR pré-escolar DTT vs JASPER com resultado de fala favorável ao DTT no seguimento (a confirmar).",
-      "limitacoes_conhecidas": "Resultados mistos; dependem de idade e desenho.",
+      "status_verificacao": "texto_lido",
+      "achados_via_busca": "Ensaio randomizado em 3 universidades dos EUA com 61 crianças de 5 a 8 anos que falavam pouco (menos de 20 palavras diferentes em uma amostra de 20 minutos, com 5 exceções) e já tinham ao menos 2 anos de intervenção. Todas receberam intervenção naturalista de comunicação (JASPER + ensino de linguagem no ambiente) por 6 meses, sorteadas para começar com ou sem aparelho gerador de fala. Com aparelho desde o início, em 24 semanas houve mais falas espontâneas comunicativas (61,9 contra 40,3; diferença 21,6; IC 95% 10,7 a 32,4; efeito 0,62), mais palavras diferentes (0,29) e mais comentários (0,44). Cerca de 92% dessas falas no grupo com aparelho foram faladas; contando só a fala, a vantagem permaneceu (0,51). Em 36 semanas a diferença no desfecho principal já não era significativa. Acrescentar o aparelho depois, só a quem respondia devagar, não mostrou a mesma vantagem.",
+      "limitacoes_conhecidas": "61 crianças de 97 planejadas; 25% de perda até 36 semanas; sem grupo sem intervenção; exigia compreensão de linguagem de pelo menos 24 meses; excluídas crianças com surdez, deficiência motora ou convulsões não controladas. A versão no PMC é o manuscrito aceito sem edição final, e a tabela 2 tem números inconsistentes nos desfechos secundários.",
       "verificar": [
-        "separar cada ECR em entrada própria",
-        "confirmar resultado pré-escolar DTT vs JASPER"
-      ]
+        "tabela 2 na versão publicada",
+        "figuras (não lidas)",
+        "estudo AIM-ASD (194 crianças, visto só em busca): criar entrada própria",
+        "ensaios com pré-escolares que não falam"
+      ],
+      "lido_em": "2026-12-02"
     },
     {
       "id": "aba-evidencia-fraca-2023-2025",

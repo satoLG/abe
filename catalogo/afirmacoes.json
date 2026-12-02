@@ -1,5 +1,5 @@
 {
-  "versao": "0.3",
+  "versao": "0.4",
   "atualizado_em": "2026-12-02",
   "afirmacoes": [
     {
@@ -140,6 +140,21 @@
       "ressalva": "Não responde sobre ABA intensiva e abrangente: quase não houve ensaio novo desse tipo.",
       "fontes": [
         "sandbank-2023-bmj-project-aim"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "aparelho-de-fala",
+      "tema": "Crianças que falam pouco",
+      "curta": "Aparelho que fala desde o início",
+      "texto": "Para crianças que falam pouco, incluir desde o início um aparelho que fala (como um tablet com voz) numa intervenção naturalista de comunicação aumenta a comunicação espontânea.",
+      "selo": "promissor",
+      "idade": "5 a 8 anos",
+      "porque": "Um ensaio randomizado com avaliação cega achou vantagem clara ao fim do tratamento. É um estudo só, menor que o planejado, e a vantagem no resultado principal diminuiu três meses depois.",
+      "numeros": "61 crianças. Em 24 semanas: 61,9 contra 40,3 falas espontâneas comunicativas (efeito 0,62). Contando apenas a fala: 0,51. Em 36 semanas: diferença de 7,3, não significativa.",
+      "ressalva": "Neste estudo o aparelho não apareceu como obstáculo à fala: o grupo que o usou teve vantagem também contando só o que foi falado. Não testou crianças de 3 anos, crianças sem nenhuma palavra como grupo, nem quem compreendia linguagem abaixo do nível de 24 meses. Não houve grupo sem intervenção.",
+      "fontes": [
+        "kasari-jasper-ecrs"
       ],
       "avaliado_em": "2026-12-02"
     },
