@@ -1,11 +1,26 @@
 # Pesquisador do ABE
 
+Pasta fora do site (`.vercelignore`).
+
+## Peças
+- `rodada.py` — rodada semanal (erratas, retratações, estudos novos) e revisão de propostas rejeitadas. Só abre propostas (pull requests `proposta/…`).
+- `buscas.json` — consultas no PubMed e as perguntas que cada uma pode afetar.
+- `pubmed.py`, `aplicar.py` — leitura da API do NCBI e aplicação da avaliação ao catálogo.
 - `skills/avaliar-evidencia/` — método de avaliação (RoB 2, ROBINS-I, AMSTAR 2, GRADE).
 - `selo.py` — calcula o selo por regra fixa e confere os trechos citados.
-- `avaliar.sh` — roda a avaliação com o Claude Sonnet mais atual (apelido `sonnet`), sem Bash e sem rede.
-- `perfil/SOUL.md` — instruções do perfil `pesquisador`.
+- `avaliar.sh` — roda a avaliação com o Claude Sonnet mais atual (apelido `sonnet`) pela assinatura, sem Bash e sem rede.
+- `correcoes.md` — comentários de rejeição, lidos nas avaliações seguintes (criado na primeira rejeição).
+- `provas/cochrane/` — prova cega do avaliador.
+- `testes/` — `node --test robo/testes/admin.test.mjs`, `python robo/testes/rodada_test.py`, `node robo/testes/servidor.mjs` (tela com GitHub de mentira).
 
-Regra do selo:
+## Fluxo
+1. O pesquisador abre uma proposta.
+2. Em `/admin`, o responsável aprova (junta na `main`, o site publica) ou rejeita com comentário.
+3. A checagem diária lê a rejeição, reavalia com o comentário e abre nova proposta.
+
+A tela só aprova mudanças no catálogo, nas avaliações e nas correções; nunca no código.
+
+## Regra do selo
 
 | Direção e certeza | Selo |
 |---|---|
@@ -16,4 +31,7 @@ Regra do selo:
 | resto, com consenso de diretriz | Consenso de especialistas |
 | resto | Sem evidência suficiente |
 
-Esta pasta fica fora do site (`.vercelignore`). Não há agendamento ainda.
+## Limites
+- Só lê estudos com texto completo entregue pela API do PMC; o resto entra como pendência de PDF.
+- No máximo 2 estudos novos e 6 perguntas por rodada.
+- Busca não é revisão sistemática: pode deixar estudo de fora.
