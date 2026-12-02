@@ -1,0 +1,399 @@
+{
+  "avaliacoes": [
+    {
+      "id": "pais-interacao",
+      "pergunta": {
+        "populacao": "Crianças autistas de 1 a 6 anos e seus pais",
+        "intervencao": "Treino de pais (intervenção mediada pelos pais, com coaching sobre o estilo de interação)",
+        "comparador": "Nenhum tratamento ou tratamento habitual",
+        "desfecho": "Mudança no modo de interação dos pais (sincronia) e atenção compartilhada na brincadeira pais-criança",
+        "momento": "Logo após a intervenção; no PACT também 6 anos depois"
+      },
+      "fontes": [
+        {
+          "fonte": "cochrane-oono-2013-parent-mediated",
+          "ferramenta": "AMSTAR 2",
+          "responde": true,
+          "resumo_da_fonte": "Revisão Cochrane de 17 ensaios randomizados (919 crianças autistas de 1 a 6 anos). Nas análises combinadas, a sincronia dos pais e a atenção compartilhada na brincadeira melhoraram com o treino de pais.",
+          "limitacoes_da_fonte": "Cada análise reúne poucos estudos (3). Os autores relatam alto risco de viés em ocultação da alocação e dados incompletos, e a qualidade da evidência foi classificada como baixa. Não houve avaliação de viés de publicação no texto disponível.",
+          "julgamento": "Revisão sistemática com busca ampla, lista de excluídos com motivos, risco de viés avaliado por dois autores e GRADE publicado. Viés de publicação não relatado no texto fornecido (não dá para dizer que não foi feito). Confiança moderada.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "parcial", "motivo": "Novo protocolo escrito antes da atualização (fev/2012); registro público não descrito no texto."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Várias bases (CENTRAL, MEDLINE, Embase, PsycINFO, ERIC), literatura cinzenta, contato com especialistas."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "sim", "motivo": "23 artigos excluídos, com motivos descritos por categoria."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Avaliado por dois autores com a ferramenta Cochrane."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Efeitos aleatórios; medidas diretas (cegas) separadas dos relatos dos pais."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Análise de sensibilidade por risco de viés e GRADE."},
+            {"dominio": "Viés de publicação", "nivel": "não relatado", "motivo": "Não aparece avaliação específica no texto fornecido."}
+          ],
+          "evidencias": [
+            {"o_que": "Atenção compartilhada: efeito pequeno e significativo", "trecho": "shared attention: standardised mean difference (SMD) 0.41; 95% confidence interval (CI) 0.14 to 0.68, P value < 0.05"},
+            {"o_que": "Sincronia dos pais: efeito grande e significativo", "trecho": "parent synchrony: SMD 0.90; 95% CI 0.56 to 1.23, P value < 0.05"},
+            {"o_que": "GRADE publicado: baixa", "trecho": "Quality of evidence has been rated as low across domains due to the small numbers of studies combined."},
+            {"o_que": "Riscos de viés dos estudos", "trecho": "High risk of bias was evident in the studies in relation to allocation concealment and incomplete outcome data; blinding of participants was not possible."}
+          ]
+        },
+        {
+          "fonte": "pickles-2016-pact",
+          "ferramenta": "RoB 2",
+          "responde": true,
+          "resumo_da_fonte": "Seguimento do ensaio PACT: 152 crianças autistas de 2 a 4 anos que fizeram 1 ano de treino de pais ou tratamento habitual, reavaliadas cerca de 6 anos depois. A sincronia dos pais foi forte no fim do treino, mas a diferença entre os grupos desapareceu no seguimento; o efeito ao longo de todo o período continuou significativo.",
+          "limitacoes_da_fonte": "Um único ensaio, só crianças com autismo bem marcado. Perdeu-se 20% no seguimento, com desequilíbrio entre os grupos em escolaridade dos pais e sexo (ajustado na análise). Atenção compartilhada não foi medida como tal (mediu-se iniciação da criança).",
+          "julgamento": "Resultado de interação: algumas preocupações de risco de viés (perdas no seguimento com diferença entre grupos; randomização descrita em outra publicação).",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "sem informação neste texto", "motivo": "Descrita no artigo original do ensaio; aqui só se cita o desenho randomizado de dois braços."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "baixo", "motivo": "Análise por intenção de tratar; ocultar a intervenção dos pais não é possível, sem sinal de desvios que afetem a interação."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "algumas preocupações", "motivo": "80% reavaliados (77% vs 83%); analisado assumindo perdas ao acaso, com imputação múltipla como checagem; grupos desbalanceados no seguimento."},
+            {"dominio": "Mensuração do desfecho", "nivel": "baixo", "motivo": "Vídeo de brincadeira codificado por avaliadores sem conhecer o grupo, em contexto diferente do da terapia."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "baixo", "motivo": "Hipóteses pré-definidas, protocolo e plano estatístico no apêndice; mudança de pontuação do ADOS declarada."}
+          ],
+          "evidencias": [
+            {"o_que": "Sincronia dos pais sumiu no seguimento de 6 anos", "trecho": "we found no trace of the group difference in parent synchrony that was previously reported"},
+            {"o_que": "Efeito ao longo de todo o período segue significativo", "trecho": "when the overall time period is taken into account (figure 3), the effects of intervention were significant"},
+            {"o_que": "Perdas no seguimento", "trecho": "121 (80%) of the 152 trial participants (59 [77%] of 77 assigned to PACT intervention vs 62 [83%] of 75 assigned to treatment as usual)"},
+            {"o_que": "Avaliadores sem conhecer o grupo", "trecho": "Assessment of primary outcomes was done by assessors unaware of treatment allocation."}
+          ]
+        },
+        {
+          "fonte": "sandbank-2023-bmj-project-aim",
+          "ferramenta": "AMSTAR 2",
+          "responde": false,
+          "resumo_da_fonte": "Revisão ampla de 252 estudos (13.304 crianças autistas com menos de 8 anos) por tipo de intervenção. Não isola o treino de pais nem mede atenção compartilhada ou sincronia dos pais; a categoria 'desenvolvimentista' mistura intervenções com e sem os pais.",
+          "limitacoes_da_fonte": "Sem relação direta com o desfecho da pergunta. Atualização não registrada previamente; assimetria de funil sugere viés de publicação. O efeito em comunicação social dos desenvolvimentistas depende de medidas com risco de viés de detecção. Não usada no julgamento.",
+          "julgamento": "Fonte de contexto, não responde à pergunta específica. Confiança baixa (atualização não registrada antes, falha em item crítico).",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "não", "motivo": "A atualização não foi registrada."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Dez bases, dissertações e registros de ensaios."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "não relatado", "motivo": "Fluxograma citado; lista de excluídos não aparece no texto."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Diretrizes Cochrane, por desfecho."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Variância robusta para efeitos correlacionados."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Resultados estratificados por risco de viés."},
+            {"dominio": "Viés de publicação", "nivel": "sim", "motivo": "Teste de Egger feito; indicou assimetria."}
+          ],
+          "evidencias": [
+            {"o_que": "Intervenções desenvolvimentistas melhoram comunicação social em interações com cuidadores (não é o desfecho da pergunta)", "trecho": "Evidence also shows that developmental interventions improve social communication in interactions with caregivers"},
+            {"o_que": "Confiança limitada por viés de detecção", "trecho": "our confidence in this estimate is limited by the risk of detection bias"},
+            {"o_que": "Atualização sem registro prévio", "trecho": "This update was not registered but replicated procedures used in the previous"}
+          ]
+        },
+        {
+          "fonte": "johnstone-cooke-2026-42627285",
+          "ferramenta": "AMSTAR 2",
+          "responde": false,
+          "resumo_da_fonte": "Revisão sobre treino de cuidadores para a linguagem de crianças com menos de 5 anos em risco de Transtorno do Desenvolvimento da Linguagem. Exclui crianças com autismo.",
+          "limitacoes_da_fonte": "População diferente (sem autismo) e desfecho diferente (linguagem, não atenção compartilhada). Os números de participantes variam dentro do próprio texto (947, 997, 1.405, 1.407). Por isso não entrou no julgamento.",
+          "julgamento": "Não responde: população excluída do escopo (autismo).",
+          "dominios": [
+            {"dominio": "Aplicabilidade", "nivel": "não se aplica", "motivo": "A revisão exclui explicitamente crianças com autismo."}
+          ],
+          "evidencias": [
+            {"o_que": "Autismo é critério de exclusão", "trecho": "Children with a diagnosis of autism or where the stated primary difficulty is social communication"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 nível: alto risco em ocultação da alocação e dados incompletos (Oono); algumas preocupações no PACT.",
+          "inconsistencia": "Sem rebaixar: sincronia e atenção compartilhada apontam na mesma direção entre os estudos.",
+          "evidencia_indireta": "Sem rebaixar: o desfecho (interação pais-criança) é justamente o que a pergunta pede. Mas é um resultado próximo do treino; a sincronia sumiu 6 anos depois no PACT.",
+          "imprecisao": "Rebaixa 1 nível: só 3 estudos por análise (215 a 244 crianças), apenas um estudo bem dimensionado.",
+          "vies_de_publicacao": "Não avaliado pela revisão Cochrane; não rebaixado."
+        },
+        "certeza": "baixa",
+        "grade_publicado": "Oono 2013: baixa para sincronia dos pais (SMD 0,90; 3 estudos, 244 crianças); atenção compartilhada sem linha própria na tabela. Coincide com a avaliação acima."
+      },
+      "direcao": "favoravel",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Em crianças autistas pequenas, o treino de pais mudou o modo como os pais respondem à criança e aumentou a atenção compartilhada logo após o treino. A confiança é baixa porque são poucos estudos, com falhas, e no estudo de longo prazo a mudança no estilo dos pais não durou até os 10 anos.",
+      "nao_responde": "Não mostra que a mudança na interação se mantém por anos, nem que ela leve a ganhos de linguagem ou de desenvolvimento geral. Só avalia crianças autistas; não vale para outros grupos.",
+      "texto_para_o_site": {
+        "porque": "Os estudos mostram mudança no jeito de interagir, mas são poucos e têm falhas de método. Por isso a confiança é baixa.",
+        "numeros": "Atenção compartilhada: diferença pequena (0,41; margem de erro de 0,14 a 0,68; 3 estudos, 215 crianças). Sincronia dos pais: diferença grande (0,90; de 0,56 a 1,23; 3 estudos, 244 crianças). No estudo PACT, 6 anos depois, a diferença na sincronia dos pais tinha desaparecido.",
+        "ressalva": "Mudar a interação não prova, por si só, melhora na linguagem ou no desenvolvimento. O que foi medido está perto do que foi treinado."
+      },
+      "motivo_da_mudanca": "A resposta atual se apoia em poucos ensaios por análise, com falhas de método, e na perda do efeito sobre os pais no longo prazo; a fonte nova (Johnstone-Cooke) não entra porque exclui crianças autistas.",
+      "resposta_ao_comentario": null,
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "pais-linguagem",
+      "pergunta": {
+        "populacao": "Crianças autistas de 1 a 6 anos",
+        "intervencao": "Intervenção aplicada pelos pais",
+        "comparador": "Nenhum tratamento ou tratamento habitual",
+        "desfecho": "Linguagem da criança (expressiva, compreensão, composto de linguagem)",
+        "momento": "Logo após a intervenção; no PACT, cerca de 6 anos depois"
+      },
+      "fontes": [
+        {
+          "fonte": "cochrane-oono-2013-parent-mediated",
+          "ferramenta": "AMSTAR 2",
+          "responde": true,
+          "resumo_da_fonte": "Revisão Cochrane de 17 ensaios (919 crianças autistas). Nas avaliações diretas e cegas da linguagem, nenhuma diferença chegou a ser significativa. Só a compreensão relatada pelos pais mostrou ganho, com margem de erro muito larga.",
+          "limitacoes_da_fonte": "Poucos estudos por análise (2 a 3), margens de erro largas, alto risco de viés em ocultação da alocação e dados incompletos. Os autores descrevem os resultados como em grande parte inconclusivos e inconsistentes.",
+          "julgamento": "Confiança moderada na revisão. Para linguagem, GRADE publicado baixo e resultados sem significância em medidas diretas.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "parcial", "motivo": "Novo protocolo escrito antes da atualização; registro público não descrito."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Várias bases, literatura cinzenta, especialistas."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "sim", "motivo": "23 excluídos com motivos."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Ferramenta Cochrane, dois autores."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Efeitos aleatórios; medidas cegas separadas das relatadas pelos pais."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Sensibilidade e GRADE."},
+            {"dominio": "Viés de publicação", "nivel": "não relatado", "motivo": "Não aparece no texto fornecido."}
+          ],
+          "evidencias": [
+            {"o_que": "Conclusão geral sobre linguagem", "trecho": "with findings largely inconclusive and inconsistent across studies"},
+            {"o_que": "Medidas diretas: sem significância, mas apontam a favor", "trecho": "directly assessed language effect size estimates were fairly consistent across studies, and though not statistically significant they suggest an effect of intervention"},
+            {"o_que": "Compreensão relatada pelos pais: ganho com margem larga", "trecho": "MD 36.26; 95% CI 1.31 to 71.20, P value < 0.05"},
+            {"o_que": "Dois estudos discordam na compreensão direta", "trecho": "From the Forest plot, it is clear that the two studies are inconsistent in their effects size estimates"}
+          ]
+        },
+        {
+          "fonte": "pickles-2016-pact",
+          "ferramenta": "RoB 2",
+          "responde": true,
+          "resumo_da_fonte": "Seguimento de 6 anos do PACT (152 crianças autistas, treino de pais por 1 ano). No composto de linguagem avaliado às cegas não houve diferença entre os grupos aos 10 anos.",
+          "limitacoes_da_fonte": "Um estudo; 20% de perda no seguimento; linguagem foi um dos três desfechos principais, mas o treino mirava comunicação social. Só crianças com autismo bem marcado.",
+          "julgamento": "Resultado de linguagem com algumas preocupações de risco de viés (perdas e desequilíbrio no seguimento). Margem de erro larga: não prova ausência de efeito.",
+          "dominios": [
+            {"dominio": "Processo de randomização", "nivel": "sem informação neste texto", "motivo": "Detalhes no artigo original."},
+            {"dominio": "Desvios das intervenções pretendidas", "nivel": "baixo", "motivo": "Intenção de tratar."},
+            {"dominio": "Dados de desfecho ausentes", "nivel": "algumas preocupações", "motivo": "77% vs 83% reavaliados; desequilíbrio demográfico ajustado."},
+            {"dominio": "Mensuração do desfecho", "nivel": "baixo", "motivo": "Composto de seis testes de linguagem avaliado por avaliadores sem conhecer o grupo."},
+            {"dominio": "Seleção do resultado relatado", "nivel": "baixo", "motivo": "Desfecho principal pré-definido e protocolo no apêndice."}
+          ],
+          "evidencias": [
+            {"o_que": "Sem diferença na linguagem aos 10 anos", "trecho": "This child language outcome composite showed no evidence of group difference"},
+            {"o_que": "Ajuste para desequilíbrios no seguimento", "trecho": "demographic imbalances in the follow-up sample were adjusted for in the analysis"}
+          ]
+        },
+        {
+          "fonte": "johnstone-cooke-2026-42627285",
+          "ferramenta": "AMSTAR 2",
+          "responde": false,
+          "resumo_da_fonte": "Revisão de treino de cuidadores para linguagem em crianças com menos de 5 anos em risco de Transtorno do Desenvolvimento da Linguagem; achou efeito pequeno no composto de linguagem (0,129; margem de 0,001 a 0,257) em 9 ensaios, sem efeito significativo na fala expressiva.",
+          "limitacoes_da_fonte": "Exclui crianças com autismo, então o resultado não vale para a população da pergunta. Números de participantes inconsistentes no texto (947, 997, 1.405, 1.407). Não entrou no julgamento.",
+          "julgamento": "Não responde: população sem autismo.",
+          "dominios": [
+            {"dominio": "Aplicabilidade", "nivel": "não se aplica", "motivo": "Autismo é critério de exclusão da revisão."}
+          ],
+          "evidencias": [
+            {"o_que": "A população exclui autismo", "trecho": "in the absence of other neurodevelopmental or genetic conditions such as intellectual disability or autism"},
+            {"o_que": "Resultado dela (não usado)", "trecho": "with a standardised mean difference of 0.129 (95% CI: 0.001 to 0.257, p = 0.048)"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 nível: alto risco em ocultação da alocação e dados incompletos (Oono); algumas preocupações no PACT.",
+          "inconsistencia": "Sem rebaixar de forma adicional: nas medidas diretas as estimativas são razoavelmente consistentes, mas dois estudos discordam na compreensão e medidas relatadas pelos pais divergem das diretas (considerado dentro da imprecisão).",
+          "evidencia_indireta": "Sem rebaixar: população e desfecho correspondem; parte das medidas é relato dos pais, que sabem o grupo.",
+          "imprecisao": "Rebaixa 1 nível: 2 a 3 estudos por análise, margens de erro incluem de nenhum efeito a efeito moderado (por exemplo 0,14, de -0,16 a 0,45).",
+          "vies_de_publicacao": "Não avaliado; não rebaixado."
+        },
+        "certeza": "baixa",
+        "grade_publicado": "Oono 2013: baixa para linguagem expressiva (SMD 0,14; 3 estudos, 264), compreensão (SMD 0,29; 2 estudos, 200) e linguagem conjunta (SMD 0,45; 2 estudos, 64). Coincide com a avaliação acima."
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Nos testes de linguagem feitos por avaliadores que não sabiam o grupo, o treino de pais não mostrou ganho claro, e aos 10 anos também não houve diferença. Os números apontam um pouco a favor, mas com incerteza grande; só o relato dos próprios pais sobre compreensão mostrou melhora.",
+      "nao_responde": "Não permite dizer que o treino de pais melhora a linguagem, nem que não melhora. Não vale para crianças sem autismo (como as de atraso de linguagem) e não diz nada sobre cada programa isolado.",
+      "texto_para_o_site": {
+        "porque": "Poucos estudos, pequenos, e as medidas feitas às cegas não mostraram diferença clara. Os resultados favoráveis vêm do relato dos pais, que sabem em qual grupo estão.",
+        "numeros": "Fala expressiva (teste direto): 0,14, com margem de erro de -0,16 a 0,45 (3 estudos, 264 crianças). Compreensão (teste direto): 0,29, de -0,20 a 0,78 (2 estudos, 200). Compreensão relatada pelos pais: ganho de 36 pontos, de 1,3 a 71,2. PACT aos 10 anos: 0,15, de -0,23 a 0,53.",
+        "ressalva": "Não encontrar diferença não prova que não existe efeito: os estudos são pequenos demais para afirmar nem um nem outro."
+      },
+      "motivo_da_mudanca": "Os testes diretos de linguagem em crianças autistas têm margens de erro largas e incluem tanto nenhum efeito quanto efeito moderado; a fonte nova não vale por excluir crianças autistas.",
+      "resposta_ao_comentario": null,
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Em crianças autistas pequenas, intervenções aplicadas pelos pais melhoram a linguagem?"
+    },
+    {
+      "id": "pais-estresse",
+      "pergunta": {
+        "populacao": "Pais de crianças autistas de até 6 anos",
+        "intervencao": "Intervenções com participação dos pais (treino de pais; programas intensivos com componente familiar)",
+        "comparador": "Nenhum tratamento ou tratamento habitual",
+        "desfecho": "Nível de estresse dos pais",
+        "momento": "Logo após a intervenção"
+      },
+      "fontes": [
+        {
+          "fonte": "cochrane-oono-2013-parent-mediated",
+          "ferramenta": "AMSTAR 2",
+          "responde": true,
+          "resumo_da_fonte": "Revisão Cochrane de ensaios de treino de pais em crianças autistas. Nas duas análises sobre estresse dos pais (2 estudos, 55 crianças) não houve diferença significativa; estudos fora da análise também não mostraram diferença.",
+          "limitacoes_da_fonte": "Apenas 55 participantes; margem de erro larga. Os autores notam que a maior parte dos programas visava a criança, não o estresse dos pais, e não puderam avaliar se o treino aumenta o estresse.",
+          "julgamento": "Revisão com confiança moderada. Desfecho de estresse com GRADE baixo.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "parcial", "motivo": "Protocolo escrito antes da atualização; registro público não descrito."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Várias bases e literatura cinzenta."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "sim", "motivo": "Excluídos descritos com motivos."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Ferramenta Cochrane."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Efeitos aleatórios."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "GRADE e sensibilidade."},
+            {"dominio": "Viés de publicação", "nivel": "não relatado", "motivo": "Não aparece no texto fornecido."}
+          ],
+          "evidencias": [
+            {"o_que": "Evidência sobre reduzir estresse é inconclusiva", "trecho": "Evidence of whether such interventions may reduce parent stress is inconclusive."},
+            {"o_que": "Sem redução significativa", "trecho": "No significant reduction in parent stress was demonstrated in this review (Analysis 2.1)."}
+          ]
+        },
+        {
+          "fonte": "cochrane-reichow-2018-eibi",
+          "ferramenta": "AMSTAR 2",
+          "responde": true,
+          "resumo_da_fonte": "Revisão Cochrane de 5 estudos (219 crianças autistas, 1 ensaio randomizado e 4 controlados sem sorteio) de intervenção comportamental intensiva (EIBI). Só um estudo mediu estresse dos pais: sem diferença entre os grupos.",
+          "limitacoes_da_fonte": "O programa é aplicado por terapeutas, com a família participando; não é treino de pais. Um único estudo sem sorteio, sem números no texto. Alto risco de viés (grupos escolhidos pela preferência dos pais).",
+          "julgamento": "Revisão de confiança baixa (viés de publicação não avaliado; mistura de ensaio e estudos sem sorteio). Evidência indireta e muito limitada para estresse.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "sim", "motivo": "Protocolo publicado em 2011."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Muitas bases e registros, sem limite de data ou idioma."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "sim", "motivo": "Excluídos descritos com motivo."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Ferramenta Cochrane, dois autores."},
+            {"dominio": "Método estatístico", "nivel": "parcial", "motivo": "Juntou um ensaio e quatro estudos sem sorteio numa só análise, sem consenso na área."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "GRADE rebaixado por estudos sem sorteio."},
+            {"dominio": "Viés de publicação", "nivel": "não", "motivo": "Funil não feito por poucos estudos; justificativa dada."}
+          ],
+          "evidencias": [
+            {"o_que": "Estresse dos pais igual nos dois grupos (1 estudo)", "trecho": "parents of children receiving EIBI had similar levels of stress compared to parents of children receiving TAU"},
+            {"o_que": "A família participa do EIBI, mas o programa não é treino de pais", "trecho": "EIBI also typically includes a family component in that parents implement, manage, or assist in treatment planning and delivery"},
+            {"o_que": "Viés de desempenho alto nos 5 estudos", "trecho": "we considered all five studies to be at high risk of performance bias"}
+          ]
+        },
+        {
+          "fonte": "johnstone-cooke-2026-42627285",
+          "ferramenta": "AMSTAR 2",
+          "responde": false,
+          "resumo_da_fonte": "Revisão sobre treino de cuidadores para linguagem em crianças com menos de 5 anos em risco de Transtorno do Desenvolvimento da Linguagem, sem autismo. Mediu confiança e uso de estratégias pelos cuidadores, não estresse.",
+          "limitacoes_da_fonte": "Estresse dos cuidadores é critério de exclusão de desfecho; população sem autismo. Não entrou no julgamento.",
+          "julgamento": "Não responde: desfecho (estresse) excluído e população sem autismo.",
+          "dominios": [
+            {"dominio": "Aplicabilidade", "nivel": "não se aplica", "motivo": "Estresse dos cuidadores está nos critérios de exclusão de desfecho e autismo está excluído da população."}
+          ],
+          "evidencias": [
+            {"o_que": "Estresse do cuidador não foi um desfecho incluído", "trecho": "Caregiver quality of life or caregiver stress"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "alta",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 nível: ensaios com alto risco em ocultação da alocação e dados incompletos; o estudo de EIBI tem alto risco em vários itens.",
+          "inconsistencia": "Sem rebaixar: os estudos não mostram diferença em estresse.",
+          "evidencia_indireta": "Leve: o estudo de EIBI não é treino de pais; não rebaixado de forma adicional por ser só confirmação.",
+          "imprecisao": "Rebaixa 1 nível: 55 participantes em 2 estudos; margem de erro de -0,70 a 0,36 inclui benefício e piora.",
+          "vies_de_publicacao": "Não avaliado; não rebaixado."
+        },
+        "certeza": "baixa",
+        "grade_publicado": "Oono 2013: baixa (estresse dos pais SMD -0,17; 2 estudos, 55). Reichow 2018 não publica GRADE para estresse. Coincide com a avaliação acima."
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Nos poucos estudos que mediram o estresse dos pais, não apareceu redução, mas também não se pode dizer que não reduz, porque são poucos pais e a margem de erro é grande. A maioria dos programas mirava a criança, não o bem-estar dos pais.",
+      "nao_responde": "Não permite dizer que o estresse dos pais diminui nem que aumenta. Não avalia programas feitos para reduzir o estresse dos pais.",
+      "texto_para_o_site": {
+        "porque": "Só dois estudos pequenos mediram o estresse dos pais com treino de pais, e o resultado foi impreciso.",
+        "numeros": "Estresse dos pais: diferença de -0,17, com margem de erro de -0,70 a 0,36 (2 estudos, 55 crianças). Um estudo de programa intensivo também não achou diferença.",
+        "ressalva": "Não encontrar diferença não prova que não há efeito. Também não se sabe se participar do treino aumenta o cansaço dos pais."
+      },
+      "motivo_da_mudanca": "Os poucos estudos sobre estresse têm margens de erro que incluem ganho e piora; a fonte nova (Johnstone-Cooke) não mediu estresse e exclui crianças autistas.",
+      "resposta_ao_comentario": null,
+      "texto_da_afirmacao_adequado": true,
+      "sugestao_de_texto": null
+    },
+    {
+      "id": "outras-abordagens",
+      "pergunta": {
+        "populacao": "Crianças autistas menores de 8 anos",
+        "intervencao": "Integração sensorial, musicoterapia, terapia com animais ou TEACCH",
+        "comparador": "Nenhum tratamento, tratamento habitual ou atividade sem música",
+        "desfecho": "Desenvolvimento (comunicação social, linguagem, comportamento adaptativo, qualidade de vida)",
+        "momento": "Logo após a intervenção"
+      },
+      "fontes": [
+        {
+          "fonte": "sandbank-2023-bmj-project-aim",
+          "ferramenta": "AMSTAR 2",
+          "responde": true,
+          "resumo_da_fonte": "Revisão de 252 estudos (13.304 crianças autistas com menos de 8 anos). Para terapia com animais, musicoterapia, integração sensorial e TEACCH, não havia estudos controlados suficientes para calcular um efeito.",
+          "limitacoes_da_fonte": "Atualização não registrada antes; sinal de viés de publicação no conjunto. Dizer 'estudos insuficientes' não é o mesmo que 'não funciona'.",
+          "julgamento": "Revisão com confiança baixa (sem registro prévio). Para as quatro abordagens, o que ela mostra é falta de evidência analisável.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "não", "motivo": "A atualização não foi registrada."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Dez bases, dissertações e registros de ensaios."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "não relatado", "motivo": "Lista não aparece no texto."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "Diretrizes Cochrane."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Variância robusta."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "sim", "motivo": "Efeitos estratificados por risco de viés."},
+            {"dominio": "Viés de publicação", "nivel": "sim", "motivo": "Egger feito; assimetria detectada."}
+          ],
+          "evidencias": [
+            {"o_que": "Sem estimativa para terapia com animais, musicoterapia e integração sensorial", "trecho": "There were not enough controlled studies of animal assisted interventions, cognitive behavioral therapy, music therapy, sensory integration, or sensory based interventions to generate summary estimates"},
+            {"o_que": "Sem estimativa para TEACCH (só ensaios randomizados)", "trecho": "there were not enough randomized controlled trials of TEACCH to generate summary effects for any outcome"},
+            {"o_que": "Quantos estudos existem", "trecho": "9 studies (9 reports) of TEACCH"},
+            {"o_que": "Sem registro prévio", "trecho": "This update was not registered but replicated procedures used in the previous"}
+          ]
+        },
+        {
+          "fonte": "lu-2026-42920630",
+          "ferramenta": "AMSTAR 2",
+          "responde": true,
+          "resumo_da_fonte": "Revisão de 33 estudos (1.880 crianças e jovens autistas com menos de 18 anos) sobre musicoterapia. Comunicação social melhorou em média (0,64; margem de erro de 0,25 a 1,03), linguagem melhorou pouco (0,32), mas comportamento adaptativo e qualidade de vida não tiveram efeito significativo.",
+          "limitacoes_da_fonte": "Sem registro prévio; só 1 de 28 ensaios com baixo risco de viés e os 5 estudos sem sorteio com risco sério. Idades até 18 anos, sem análise por idade. Na camada mais confiável a linguagem não foi significativa. O efeito grande em escalas de autismo vem de estudos sem cegamento e de medidas que os próprios autores dizem não representar bem bem-estar. Trata só de musicoterapia.",
+          "julgamento": "Confiança baixa na revisão: item crítico (registro prévio) falhou. Os resultados são positivos em média, mas frágeis.",
+          "dominios": [
+            {"dominio": "Protocolo registrado antes", "nivel": "não", "motivo": "A revisão não foi registrada previamente."},
+            {"dominio": "Busca abrangente", "nivel": "sim", "motivo": "Dez bases, incluindo bases chinesas, até agosto de 2026."},
+            {"dominio": "Lista e justificativa de excluídos", "nivel": "parcial", "motivo": "Critérios de exclusão descritos; lista com motivos não aparece no texto."},
+            {"dominio": "Risco de viés dos estudos", "nivel": "sim", "motivo": "RoB 2 e ROBINS-I, dois avaliadores."},
+            {"dominio": "Método estatístico", "nivel": "sim", "motivo": "Efeitos aleatórios com correção de Hartung-Knapp e intervalo de predição."},
+            {"dominio": "Risco de viés na interpretação", "nivel": "parcial", "motivo": "Análises de sensibilidade; mesmo assim as conclusões destacam efeitos significativos."},
+            {"dominio": "Viés de publicação", "nivel": "parcial", "motivo": "Egger só relatado para as escalas de autismo (16 estudos); não relatado para os demais desfechos."}
+          ],
+          "evidencias": [
+            {"o_que": "Comunicação social: efeito médio e heterogeneidade", "trecho": "Across 10 studies, the pooled effect was g = 0.64 (95% CI 0.25 to 1.03, p = 0.0046;"},
+            {"o_que": "Linguagem: efeito pequeno no conjunto", "trecho": "Eleven studies yielded a significant small effect, g = 0.32 (95% CI 0.10 to 0.54, p = 0.009;"},
+            {"o_que": "Linguagem na camada mais confiável perde a significância", "trecho": "the primary evidence layer produced a smaller estimate whose confidence interval included zero"},
+            {"o_que": "Adaptativo e qualidade de vida sem efeito", "trecho": "estimates did not reach statistical significance"},
+            {"o_que": "Sem registro prévio", "trecho": "Because the review was not prospectively registered and study-level information was limited, all moderator analyses were treated as exploratory."},
+            {"o_que": "Risco de viés dos estudos", "trecho": "Among the 28 studies appraised with RoB 2, one was classified as low risk, 23 as having some concerns, and four as high risk for the selected outcomes."},
+            {"o_que": "Escalas de autismo não equivalem a bem-estar", "trecho": "is not interchangeable with greater participation or quality of life"}
+          ]
+        }
+      ],
+      "grade": {
+        "inicio": "baixa",
+        "dominios": {
+          "risco_de_vies": "Rebaixa 1 nível: na musicoterapia só 1 de 28 ensaios com baixo risco, vários sem cegamento; os demais três métodos quase sem estudos controlados.",
+          "inconsistencia": "Rebaixa 1 nível: heterogeneidade moderada a alta (59,6% em comunicação social, 77% em escalas de autismo); intervalo de predição de -0,35 a 1,63 em comunicação social.",
+          "evidencia_indireta": "Rebaixa 1 nível: idades até 18 anos (a pergunta é menores de 8); os desfechos com efeito são escalas de autismo ou tarefas próximas do treino; nenhum dado para animais, integração sensorial e TEACCH.",
+          "imprecisao": "Rebaixa 1 nível: margens de erro largas (adaptativo -1,06 a 1,99; qualidade de vida -0,29 a 2,16) e poucos estudos por desfecho.",
+          "vies_de_publicacao": "Sem rebaixar de forma adicional: Egger sem assimetria nas escalas de autismo; no conjunto da revisão Sandbank há assimetria (considerado dentro de risco de viés)."
+        },
+        "certeza": "muito_baixa",
+        "grade_publicado": null
+      },
+      "direcao": "inconclusiva",
+      "discordancia": false,
+      "consenso_de_diretriz": false,
+      "justificativa_simples": "Para terapia com animais, integração sensorial e TEACCH, não há estudos suficientes para saber se ajudam. Para musicoterapia há alguns resultados positivos, mas em estudos de qualidade fraca, sem melhora em comportamento do dia a dia e qualidade de vida.",
+      "nao_responde": "Não permite dizer que essas abordagens funcionam nem que não funcionam para crianças pequenas. Os dados de musicoterapia incluem jovens até 18 anos e não valem para as outras três abordagens.",
+      "texto_para_o_site": {
+        "porque": "Para três das quatro abordagens, a revisão maior não encontrou estudos suficientes. Para música, os estudos são frágeis e os ganhos aparecem sobretudo em medidas pouco confiáveis.",
+        "numeros": "Musicoterapia: comunicação social 0,64 (margem de erro de 0,25 a 1,03; 10 estudos); linguagem 0,32 (de 0,10 a 0,54; 11 estudos), mas 0,19 (de -0,17 a 0,55) nos estudos mais confiáveis. Comportamento adaptativo e qualidade de vida: sem efeito significativo (3 estudos cada). Animais, integração sensorial e TEACCH: estudos insuficientes para calcular.",
+        "ressalva": "Faltar evidência não é o mesmo que não funcionar. Ainda não se sabe, e a música pode ajudar algumas crianças, mas isso não está provado nos estudos."
+      },
+      "motivo_da_mudanca": "A única abordagem com dados somados (musicoterapia) tem estudos frágeis, resultados que perdem força nos estudos mais confiáveis e idades fora da faixa; as outras três não têm dados suficientes.",
+      "resposta_ao_comentario": null,
+      "texto_da_afirmacao_adequado": false,
+      "sugestao_de_texto": "Separar a afirmação por abordagem (musicoterapia; integração sensorial; terapia com animais; TEACCH), pois a evidência é muito diferente em cada uma."
+    }
+  ]
+}
