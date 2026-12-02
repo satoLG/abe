@@ -1,5 +1,5 @@
 {
-  "versao": "0.4",
+  "versao": "0.5",
   "atualizado_em": "2026-12-02",
   "afirmacoes": [
     {
@@ -150,11 +150,58 @@
       "texto": "Para crianças que falam pouco, incluir desde o início um aparelho que fala (como um tablet com voz) numa intervenção naturalista de comunicação aumenta a comunicação espontânea.",
       "selo": "promissor",
       "idade": "5 a 8 anos",
-      "porque": "Um ensaio randomizado com avaliação cega achou vantagem clara ao fim do tratamento. É um estudo só, menor que o planejado, e a vantagem no resultado principal diminuiu três meses depois.",
-      "numeros": "61 crianças. Em 24 semanas: 61,9 contra 40,3 falas espontâneas comunicativas (efeito 0,62). Contando apenas a fala: 0,51. Em 36 semanas: diferença de 7,3, não significativa.",
+      "porque": "Um ensaio randomizado com avaliação cega achou vantagem clara ao fim do tratamento. É um estudo só, menor que o planejado, e a vantagem no resultado principal diminuiu três meses depois. Uma revisão de 2025 aponta na mesma direção, mas apoiada em estudos pequenos, e a diferença não foi significativa na análise de moderação.",
+      "numeros": "61 crianças. Em 24 semanas: 61,9 contra 40,3 falas espontâneas comunicativas (efeito 0,62). Contando apenas a fala: 0,51. Em 36 semanas: diferença de 7,3, não significativa. Revisão de 2025, estudos de caso único: 0,85 com comunicação alternativa e 0,74 sem.",
       "ressalva": "Neste estudo o aparelho não apareceu como obstáculo à fala: o grupo que o usou teve vantagem também contando só o que foi falado. Não testou crianças de 3 anos, crianças sem nenhuma palavra como grupo, nem quem compreendia linguagem abaixo do nível de 24 meses. Não houve grupo sem intervenção.",
       "fontes": [
-        "kasari-jasper-ecrs"
+        "kasari-jasper-ecrs",
+        "pope-2025-ndbi-comunicacao-alternativa"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "figuras-comunicacao",
+      "tema": "Crianças que falam pouco",
+      "curta": "Figuras (PECS) e iniciativas",
+      "texto": "Ensinar comunicação por troca de figuras (PECS) aumenta o uso das figuras e as iniciativas de comunicação.",
+      "selo": "promissor",
+      "idade": "4 a 11 anos no ensaio principal",
+      "porque": "Há ganho logo após o ensino em um ensaio com controle, mas a certeza foi classificada como muito baixa e o ganho não se manteve meses depois.",
+      "numeros": "84 crianças: chance de estar em faixa mais alta de uso de figuras 3,90 vezes maior (razão de chances); de iniciativas, 2,73. Cerca de 10 meses depois, sem diferença.",
+      "ressalva": "Estudo em escolas especializadas do Reino Unido, com avaliadores que sabiam o grupo.",
+      "fontes": [
+        "brignell-2018-cochrane-minimamente-verbais"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "figuras-fala",
+      "tema": "Crianças que falam pouco",
+      "curta": "Figuras (PECS) e fala",
+      "texto": "Ensinar comunicação por troca de figuras (PECS) faz a criança falar mais.",
+      "selo": "insuficiente",
+      "idade": "pré-escolar a 11 anos",
+      "porque": "Os resultados variam: o ensaio com controle não achou mudança na fala; em comparações entre métodos com pré-escolares, uma achou vantagem do PECS e outra não achou diferença.",
+      "numeros": "84 crianças de 4 a 11 anos: frequência de fala sem diferença (OR 1,10; IC 95% 0,46 a 2,62).",
+      "ressalva": "Não aumentar a fala não é o mesmo que prejudicá-la. As comparações com pré-escolares não entraram na análise da Cochrane e não foram lidas aqui no texto completo.",
+      "fontes": [
+        "brignell-2018-cochrane-minimamente-verbais",
+        "pope-2025-ndbi-comunicacao-alternativa"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "comunicacao-minimamente-verbais",
+      "tema": "Crianças que falam pouco",
+      "curta": "O que está comprovado para quem fala pouco",
+      "texto": "Já existe uma intervenção de comunicação com eficácia bem comprovada para crianças com autismo que falam pouco.",
+      "selo": "insuficiente",
+      "idade": "até 12 anos",
+      "porque": "A revisão Cochrane encontrou só dois ensaios com grupo controle, de certeza muito baixa. Há outros ensaios comparando métodos, vários com resultados positivos.",
+      "numeros": "2 ensaios, 154 crianças. Ganhos principais não mantidos ou não demonstrados; nenhum estudo relatou eventos adversos.",
+      "ressalva": "Falta de comprovação não é motivo para não intervir. Os revisores recomendam acompanhar de perto o progresso e ajustar.",
+      "fontes": [
+        "brignell-2018-cochrane-minimamente-verbais"
       ],
       "avaliado_em": "2026-12-02"
     },

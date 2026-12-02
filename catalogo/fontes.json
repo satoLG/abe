@@ -1,5 +1,5 @@
 {
-  "versao": "0.7",
+  "versao": "0.8",
   "criado_em": "2026-12-01",
   "aviso": "Ver status_verificacao de cada entrada: identificado_via_busca, pagina_lida, resumo_lido ou texto_lido.",
   "fontes": [
@@ -958,6 +958,115 @@
         "replicações"
       ],
       "lido_em": "2026-12-02"
+    },
+    {
+      "id": "brignell-2018-cochrane-minimamente-verbais",
+      "titulo": "Communication interventions for autism spectrum disorder in minimally verbal children",
+      "autores": "Brignell, Chenausky, Song, Zhu, Suo, Morgan",
+      "ano": 2018,
+      "veiculo": "Cochrane Database Syst Rev CD012324",
+      "tipo": "revisao_sistematica",
+      "nivel_evidencia": "A",
+      "temas": [
+        "comunicacao",
+        "comunicacao_alternativa",
+        "minimamente_verbal"
+      ],
+      "faixa_etaria": "até 12",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516977/",
+      "doi": "10.1002/14651858.CD012324.pub2",
+      "pmid": "30395694",
+      "acesso": "aberto",
+      "status_verificacao": "texto_lido",
+      "lido_em": "2026-12-02",
+      "achados_via_busca": "Só ensaios randomizados com grupo controle em crianças que falam pouco (menos de 30 palavras funcionais). Entraram 2 estudos, 154 crianças de 32 meses a 11 anos. PECS (figuras) na escola, 84 crianças de 4 a 11 anos: logo após, mais uso de figuras e mais iniciativas de comunicação; sem mudança na fala ou no vocabulário; ganhos não se mantiveram cerca de 10 meses depois. Brincadeira focada com os pais, 70 crianças: sem ganho médio de linguagem expressiva; análise exploratória sugere ganho em quem começou com linguagem mais baixa. Certeza muito baixa (GRADE). Nenhum estudo relatou eventos adversos. Dez ensaios sem grupo controle foram descritos e vários tiveram resultados positivos.",
+      "limitacoes_conhecidas": "Busca até novembro de 2017; critérios estritos deixaram a maior parte dos ensaios de fora; apenas um estudo por tipo de intervenção.",
+      "verificar": [
+        "apêndices (não lidos)",
+        "existe atualização?"
+      ]
+    },
+    {
+      "id": "pope-2025-ndbi-comunicacao-alternativa",
+      "titulo": "The Effect of Naturalistic Developmental Behavioral Interventions and Aided AAC on the Language Development of Children on the Autism Spectrum with Minimal Speech: A Systematic Review and Meta-analysis",
+      "autores": "Pope, Light, Laubscher",
+      "ano": 2025,
+      "veiculo": "Journal of Autism and Developmental Disorders",
+      "tipo": "meta_analise",
+      "nivel_evidencia": "C",
+      "temas": [
+        "comunicacao",
+        "comunicacao_alternativa",
+        "minimamente_verbal",
+        "abordagem_naturalista"
+      ],
+      "faixa_etaria": "2-13 (maioria 2-5)",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12208088/",
+      "doi": "10.1007/s10803-024-06382-7",
+      "pmid": "38848009",
+      "acesso": "aberto",
+      "status_verificacao": "texto_lido",
+      "lido_em": "2026-12-02",
+      "achados_via_busca": "29 estudos, 517 crianças com pouca fala, misturando estudos de caso único e de grupo. Intervenções naturalistas tiveram efeitos grandes em estudos de caso único, com ou sem comunicação alternativa com apoio (figuras, aparelhos), e média um pouco maior com ela (0,85 contra 0,74), diferença não significativa na análise de moderação. Três ensaios comparativos (136 crianças) apontam efeitos pequenos a médios a favor da comunicação alternativa. Os autores concluem que incluí-la pode aumentar o ganho de linguagem.",
+      "limitacoes_conhecidas": "As 7 pesquisas que combinavam as duas coisas são de caso único, com 21 crianças; extração feita principalmente por uma pessoa; intervenções por pais e colegas excluídas; efeito de grupo das naturalistas com margem que inclui zero; a revisão apresenta efeito de 0,41 no ensaio de Schreibman, que a revisão Cochrane descreve como sem diferença entre os grupos.",
+      "verificar": [
+        "figuras (não lidas)",
+        "Schlosser e Wendt 2008 sobre fala e comunicação alternativa (citado, não lido)"
+      ]
+    },
+    {
+      "id": "yoder-stone-2006-fala",
+      "titulo": "A randomized comparison of the effect of two prelinguistic communication interventions on the acquisition of spoken communication in preschoolers with ASD",
+      "autores": "Yoder, Stone",
+      "ano": 2006,
+      "veiculo": "J Speech Lang Hear Res",
+      "tipo": "ensaio_clinico",
+      "nivel_evidencia": "B",
+      "temas": [
+        "comunicacao",
+        "comunicacao_alternativa",
+        "minimamente_verbal"
+      ],
+      "faixa_etaria": "pré-escolar",
+      "idioma": "en",
+      "url": "https://doi.org/10.1044/1092-4388(2006/051)",
+      "doi": "10.1044/1092-4388(2006/051)",
+      "pmid": "16908870",
+      "acesso": "desconhecido",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "36 pré-escolares; PECS comparado a uma intervenção pré-linguística (RPMT), até 24 horas em 6 meses. Ao fim, PECS teve mais falas espontâneas e palavras diferentes. No crescimento ao longo do seguimento, a vantagem dependeu de quanto a criança explorava objetos no início.",
+      "limitacoes_conhecidas": "Só o resumo foi lido.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "yoder-stone-2006-atencao",
+      "titulo": "Randomized comparison of two communication interventions for preschoolers with autism spectrum disorders",
+      "autores": "Yoder, Stone",
+      "ano": 2006,
+      "veiculo": "J Consult Clin Psychol",
+      "tipo": "ensaio_clinico",
+      "nivel_evidencia": "B",
+      "temas": [
+        "comunicacao",
+        "comunicacao_alternativa",
+        "minimamente_verbal"
+      ],
+      "faixa_etaria": "pré-escolar",
+      "idioma": "en",
+      "url": "https://doi.org/10.1037/0022-006x.74.3.426",
+      "doi": "10.1037/0022-006x.74.3.426",
+      "pmid": "16822100",
+      "acesso": "desconhecido",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "36 pré-escolares. RPMT aumentou mais alternância de turnos e iniciativas de atenção compartilhada (esta só em quem já mostrava alguma no início). PECS aumentou mais pedidos em quem tinha muito pouca atenção compartilhada.",
+      "limitacoes_conhecidas": "Só o resumo foi lido.",
+      "verificar": [
+        "ler texto completo"
+      ]
     }
   ]
 }
