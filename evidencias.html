@@ -8,6 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <script>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}</script>
 <script src="tema.js" type="module"></script>
+<script src="topo.js" type="module"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&family=Fraunces:opsz,wght@9..144,600&display=swap">
@@ -17,13 +18,17 @@
 <body>
 <a class="pular escondido" href="#titulo">Pular para o conteúdo</a>
 <header class="topo"><div>
-  <a class="marca" href="./"><img src="icone.svg" alt="" width="40" height="40"><span><b>ABE</b> <small>Autismo Baseado em Evidências</small></span></a>
+  <a class="marca" href="./"><img src="icone.svg" alt="" width="40" height="40"><span class="nome"><span><b>ABE</b> <small>Autismo Baseado em Evidências</small></span></span></a>
   <nav aria-label="Principal"><ul>
     <li><a href="entender.html">Entender o autismo</a></li>
     <li><a href="evidencias.html" aria-current="page">O que tem evidência</a></li>
     <li><a href="./">Catálogo de fontes</a></li>
     <li><a href="metodo.html">Como classificamos</a></li>
   </ul></nav>
+  <a class="historico" href="historico.html">
+    <span class="escondido">O que mudou no site</span>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 3.8v4.4h4.4M12 7.5V12l3.2 2"/></svg>
+  </a>
   <button type="button" class="tema">
     <span class="escondido para-escuro">Mudar para tema escuro</span>
     <span class="escondido para-claro">Mudar para tema claro</span>

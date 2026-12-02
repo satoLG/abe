@@ -2,8 +2,8 @@
 // e aponta tudo que impede a aprovação.
 
 export const SELOS = ['consolidado', 'promissor', 'debate', 'consenso', 'insuficiente', 'contra'];
-const CATALOGO = ['catalogo/afirmacoes.json', 'catalogo/fontes.json'];
-const PERMITIDOS = [/^catalogo\/(afirmacoes|fontes)\.json$/, /^robo\/avaliacoes\/[\w./-]+\.json$/, /^robo\/propostas\/[\w.-]+\.md$/, /^robo\/correcoes\.md$/];
+const CATALOGO = ['catalogo/afirmacoes.json', 'catalogo/fontes.json', 'catalogo/publicacoes.json'];
+const PERMITIDOS = [/^catalogo\/(afirmacoes|fontes|publicacoes)\.json$/, /^robo\/avaliacoes\/[\w./-]+\.json$/, /^robo\/propostas\/[\w.-]+\.md$/, /^robo\/correcoes\.md$/];
 const CAMPOS = { texto: 'Pergunta', porque: 'Por quê', numeros: 'Números', ressalva: 'O que isto não diz', idade: 'Idade estudada', curta: 'Nome curto', tema: 'Tema' };
 
 const igual = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -22,6 +22,9 @@ export function comparar({ antes, depois, avaliacoes = [] }) {
   const fontesAntes = porId(antes.fontes.fontes);
   const afAntes = porId(antes.afirmacoes.afirmacoes);
   const afDepois = porId(depois.afirmacoes.afirmacoes);
+
+  const publicadas = antes.publicacoes?.publicacoes ?? [];
+  if (!igual((depois.publicacoes?.publicacoes ?? []).slice(0, publicadas.length), publicadas)) problemas.push('histórico de publicações antigo foi alterado');
 
   const afirmacoes = [];
   for (const [id, x] of afDepois) {

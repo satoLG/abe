@@ -6,6 +6,7 @@ Pasta fora do site (`.vercelignore`).
 - `rodada.py` — rodada semanal (erratas, retratações, estudos novos) e revisão de propostas rejeitadas. Só abre propostas (pull requests `proposta/…`).
 - `buscas.json` — consultas no PubMed e as perguntas que cada uma pode afetar.
 - `pubmed.py`, `aplicar.py` — leitura da API do NCBI e aplicação da avaliação ao catálogo.
+- `publicacoes.py` — monta o histórico público (`catalogo/publicacoes.json`, página `historico.html`). Cada proposta leva a própria entrada; só vai ao ar se aprovada. Mudança feita à mão no catálogo também precisa acrescentar a entrada.
 - `skills/avaliar-evidencia/` — método de avaliação (RoB 2, ROBINS-I, AMSTAR 2, GRADE).
 - `selo.py` — calcula o selo por regra fixa e confere os trechos citados.
 - `avaliar.sh` — roda a avaliação com o Claude Sonnet mais atual (apelido `sonnet`) pela assinatura, sem Bash e sem rede.

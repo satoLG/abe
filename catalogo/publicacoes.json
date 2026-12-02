@@ -1,0 +1,888 @@
+{
+  "publicacoes": [
+    {
+      "id": "be1e8bb",
+      "data": "2026-12-02",
+      "titulo": "Catálogo semente de evidências sobre autismo e página estática",
+      "perguntas": [],
+      "estudos": [
+        {
+          "id": "nice-cg170",
+          "titulo": "Autism spectrum disorder in under 19s: support and management (CG170)",
+          "ano": 2013,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "sandbank-2023-bmj-project-aim",
+          "titulo": "Autism Intervention Meta-Analysis of Early Childhood Studies (Project AIM): updated systematic review and secondary analysis",
+          "ano": 2023,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "sandbank-2020-psych-bull-project-aim",
+          "titulo": "Project AIM: Autism intervention meta-analysis for studies of young children",
+          "ano": 2020,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "sandbank-intensidade-horas",
+          "titulo": "Determining associations between intervention amount and outcomes for young autistic children",
+          "ano": null,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "ncaep-2020-ebp",
+          "titulo": "Evidence-based practices for children, youth, and young adults with autism spectrum disorder (NCAEP 2020)",
+          "ano": 2020,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "cochrane-reichow-2018-eibi",
+          "titulo": "Early intensive behavioral intervention (EIBI) for young children with autism spectrum disorders (ASD)",
+          "ano": 2018,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "cochrane-oono-2013-parent-mediated",
+          "titulo": "Early intervention delivered by parents for young children with autism spectrum disorders",
+          "ano": 2013,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "lancet-commission-2022",
+          "titulo": "The Lancet Commission on the future of care and clinical research in autism",
+          "ano": 2022,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "zwaigenbaum-2015-under3",
+          "titulo": "Early intervention for children with autism spectrum disorder under 3 years of age: recommendations for practice and research",
+          "ano": 2015,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "pickles-2016-pact",
+          "titulo": "Parent-mediated social communication therapy for young children with autism (PACT): long-term follow-up of a randomised controlled trial",
+          "ano": 2016,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "dawson-2010-esdm",
+          "titulo": "Randomized, controlled trial of an intervention for toddlers with autism: the Early Start Denver Model",
+          "ano": 2010,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "rogers-2019-esdm-multisite",
+          "titulo": "Randomized trial of ESDM vs treatment as usual (multisite) in toddlers with ASD",
+          "ano": 2019,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "aap-2020-hyman",
+          "titulo": "Identification, evaluation, and management of children with autism spectrum disorder",
+          "ano": 2020,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "cdc-addm-2022-mmwr",
+          "titulo": "Prevalence and early identification of ASD among children aged 4 and 8 years — ADDM Network, 2022",
+          "ano": 2025,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "landa-2022-estabilidade-diagnostica",
+          "titulo": "Diagnostic stability of autism from toddlerhood to school age (elevated-likelihood cohort)",
+          "ano": 2022,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "kasari-jasper-ecrs",
+          "titulo": "JASPER/EMT e comunicação em crianças minimamente verbais (série de ECRs: Kasari 2014 e seguintes; AIM-ASD)",
+          "ano": 2014,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "aba-evidencia-fraca-2023-2025",
+          "titulo": "Revisões críticas da qualidade da evidência de ABA abrangente (BMC Psychiatry 2023; revisão 2025 Child Adolesc Psychiatry Ment Health)",
+          "ano": 2025,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "travers-tincani-2025-defesa-aba",
+          "titulo": "Comentário em defesa da ABA (Travers & Tincani, 2025)",
+          "ano": 2025,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "australia-guideline-2023-diagnostico",
+          "titulo": "National Guideline for the Assessment and Diagnosis of Autism in Australia (2023 update)",
+          "ano": 2023,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "ms-2014-diretrizes-reabilitacao",
+          "titulo": "Diretrizes de Atenção à Reabilitação da Pessoa com Transtornos do Espectro do Autismo (TEA)",
+          "ano": 2014,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "ms-2015-linha-de-cuidado",
+          "titulo": "Linha de Cuidado para a Atenção às Pessoas com TEA e suas Famílias na RAPS do SUS",
+          "ano": 2015,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "ms-2025-2026-nova-linha-consulta",
+          "titulo": "Nova Linha de Cuidado TEA (set/2025) e Consulta Pública de revisão do Guia de Cuidado Integral (2026)",
+          "ano": 2026,
+          "situacao": "novo no catálogo"
+        }
+      ]
+    },
+    {
+      "id": "ab30aba",
+      "data": "2026-12-02",
+      "titulo": "Adiciona seção Entender o autismo com fontes lidas",
+      "perguntas": [],
+      "estudos": [
+        {
+          "id": "who-ficha-2025",
+          "titulo": "Autism (fact sheet)",
+          "ano": 2025,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "cdc-diagnostico-2025",
+          "titulo": "Clinical Testing and Diagnosis for ASD",
+          "ano": 2025,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "cdc-sinais-2024",
+          "titulo": "Signs and Symptoms of ASD",
+          "ano": 2024,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "nimh-tea-2024",
+          "titulo": "Autism Spectrum Disorder",
+          "ano": 2024,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "bai-2019-herdabilidade",
+          "titulo": "Association of Genetic and Environmental Factors With Autism in a 5-Country Cohort",
+          "ano": 2019,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "satterstrom-2020-exoma",
+          "titulo": "Large-Scale Exome Sequencing Study Implicates Both Developmental and Functional Changes in the Neurobiology of Autism",
+          "ano": 2020,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "ahlqvist-2024-paracetamol",
+          "titulo": "Acetaminophen Use During Pregnancy and Children's Risk of Autism, ADHD, and Intellectual Disability",
+          "ano": 2024,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "who-gacvs-2025",
+          "titulo": "WHO expert group's new analysis reaffirms there is no link between vaccines and autism",
+          "ano": 2025,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "cdc-vacinas-2026",
+          "titulo": "Autism and Vaccines",
+          "ano": 2026,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "hviid-2019-mmr",
+          "titulo": "Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study",
+          "ano": 2019,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "taylor-2014-vacinas",
+          "titulo": "Vaccines are not associated with autism: an evidence-based meta-analysis",
+          "ano": 2014,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "cdc-dados-2025",
+          "titulo": "Data and Statistics on ASD",
+          "ano": 2025,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "loomes-2017-proporcao-sexo",
+          "titulo": "What Is the Male-to-Female Ratio in Autism Spectrum Disorder? A Systematic Review and Meta-Analysis",
+          "ano": 2017,
+          "situacao": "novo no catálogo"
+        }
+      ]
+    },
+    {
+      "id": "0411e1f",
+      "data": "2026-12-02",
+      "titulo": "Adiciona medalhas aos selos de certeza e corrige metadados de fontes",
+      "perguntas": [],
+      "estudos": [
+        {
+          "id": "sandbank-intensidade-horas",
+          "titulo": "Determining associations between intervention amount and outcomes for young autistic children",
+          "ano": 2024,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "cochrane-oono-2013-parent-mediated",
+          "titulo": "Parent-mediated early intervention for young children with autism spectrum disorders (ASD)",
+          "ano": 2013,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "lancet-commission-2022",
+          "titulo": "The Lancet Commission on the future of care and clinical research in autism",
+          "ano": 2022,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "rogers-2019-esdm-multisite",
+          "titulo": "A Multisite Randomized Controlled Two-Phase Trial of the Early Start Denver Model Compared to Treatment as Usual",
+          "ano": 2019,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "landa-2022-estabilidade-diagnostica",
+          "titulo": "Diagnostic Stability and Phenotypic Differences Among School-Age Children Diagnosed With ASD Before Age 2",
+          "ano": 2022,
+          "situacao": "ficha corrigida"
+        }
+      ]
+    },
+    {
+      "id": "b83ae30",
+      "data": "2026-12-02",
+      "titulo": "Registra leitura completa do Project AIM 2023 e clareia rótulo de leitura",
+      "perguntas": [],
+      "estudos": [
+        {
+          "id": "sandbank-2023-bmj-project-aim",
+          "titulo": "Autism Intervention Meta-Analysis of Early Childhood Studies (Project AIM): updated systematic review and secondary analysis",
+          "ano": 2023,
+          "situacao": "passou a lido no texto completo"
+        }
+      ]
+    },
+    {
+      "id": "35ef244",
+      "data": "2026-12-02",
+      "titulo": "Anota errata de 2026 do Project AIM",
+      "perguntas": [],
+      "estudos": [
+        {
+          "id": "sandbank-2023-bmj-project-aim",
+          "titulo": "Autism Intervention Meta-Analysis of Early Childhood Studies (Project AIM): updated systematic review and secondary analysis",
+          "ano": 2023,
+          "situacao": "ficha corrigida"
+        }
+      ]
+    },
+    {
+      "id": "4b243f8",
+      "data": "2026-12-02",
+      "titulo": "Adiciona síntese por afirmação com selos e registra leitura de Cochrane e PACT",
+      "perguntas": [
+        {
+          "id": "naturalistas-comunicacao",
+          "pergunta": "Intervenções naturalistas (como o modelo Denver e o JASPER) melhoram a comunicação social de crianças pequenas.",
+          "selo": "promissor",
+          "nova": true
+        },
+        {
+          "id": "naturalistas-caracteristicas",
+          "pergunta": "Intervenções naturalistas reduzem um pouco a pontuação em testes que medem características do autismo.",
+          "selo": "promissor",
+          "nova": true
+        },
+        {
+          "id": "pais-interacao",
+          "pergunta": "Treinar os pais muda a forma de interagir: eles passam a acompanhar mais o foco da criança e há mais atenção compartilhada.",
+          "selo": "promissor",
+          "nova": true
+        },
+        {
+          "id": "pais-linguagem",
+          "pergunta": "Intervenções aplicadas pelos pais melhoram a linguagem da criança.",
+          "selo": "insuficiente",
+          "nova": true
+        },
+        {
+          "id": "pact-longo-prazo",
+          "pergunta": "Uma terapia específica mediada por pais (PACT) deixa efeito nas características do autismo anos depois.",
+          "selo": "promissor",
+          "nova": true
+        },
+        {
+          "id": "pais-estresse",
+          "pergunta": "Intervenções em que os pais participam reduzem o estresse deles.",
+          "selo": "insuficiente",
+          "nova": true
+        },
+        {
+          "id": "eibi-desenvolvimento",
+          "pergunta": "A intervenção comportamental intensiva (ABA, mais de 24 h por semana) melhora comportamento adaptativo, QI e linguagem, comparada ao atendimento habitual.",
+          "selo": "promissor",
+          "nova": true
+        },
+        {
+          "id": "eibi-sintomas",
+          "pergunta": "A intervenção comportamental intensiva reduz a gravidade das características do autismo e os comportamentos problema.",
+          "selo": "insuficiente",
+          "nova": true
+        },
+        {
+          "id": "comportamentais-socioemocional",
+          "pergunta": "Intervenções comportamentais, principalmente as focadas em um objetivo, melhoram o comportamento socioemocional ou desafiador.",
+          "selo": "promissor",
+          "nova": true
+        },
+        {
+          "id": "outras-abordagens",
+          "pergunta": "Integração sensorial, musicoterapia, terapia com animais ou TEACCH melhoram o desenvolvimento de crianças pequenas.",
+          "selo": "insuficiente",
+          "nova": true
+        },
+        {
+          "id": "tecnologia",
+          "pergunta": "Intervenções com tecnologia (computador, tablet, robô) melhoram habilidades sociais e comportamento.",
+          "selo": "promissor",
+          "nova": true
+        },
+        {
+          "id": "seguranca",
+          "pergunta": "As intervenções precoces são livres de efeitos negativos.",
+          "selo": "insuficiente",
+          "nova": true
+        }
+      ],
+      "estudos": [
+        {
+          "id": "cochrane-reichow-2018-eibi",
+          "titulo": "Early intensive behavioral intervention (EIBI) for young children with autism spectrum disorders (ASD)",
+          "ano": 2018,
+          "situacao": "passou a lido no texto completo"
+        },
+        {
+          "id": "cochrane-oono-2013-parent-mediated",
+          "titulo": "Parent-mediated early intervention for young children with autism spectrum disorders (ASD)",
+          "ano": 2013,
+          "situacao": "passou a lido no texto completo"
+        },
+        {
+          "id": "pickles-2016-pact",
+          "titulo": "Parent-mediated social communication therapy for young children with autism (PACT): long-term follow-up of a randomised controlled trial",
+          "ano": 2016,
+          "situacao": "passou a lido no texto completo"
+        }
+      ]
+    },
+    {
+      "id": "73bd417",
+      "data": "2026-12-02",
+      "titulo": "Registra leitura da meta-análise sobre horas de intervenção e nova afirmação",
+      "perguntas": [
+        {
+          "id": "eibi-desenvolvimento",
+          "pergunta": "A intervenção comportamental intensiva (ABA, mais de 24 h por semana) melhora comportamento adaptativo, QI e linguagem, comparada ao atendimento habitual.",
+          "selo": "promissor",
+          "partes": [
+            "resposta atualizada",
+            "estudo acrescentado"
+          ]
+        },
+        {
+          "id": "mais-horas",
+          "pergunta": "Quanto mais horas de intervenção, melhores os resultados.",
+          "selo": "insuficiente",
+          "nova": true
+        }
+      ],
+      "estudos": [
+        {
+          "id": "sandbank-intensidade-horas",
+          "titulo": "Determining associations between intervention amount and outcomes for young autistic children",
+          "ano": 2024,
+          "situacao": "passou a lido no texto completo"
+        },
+        {
+          "id": "cochrane-reichow-2018-eibi",
+          "titulo": "Early intensive behavioral intervention (EIBI) for young children with autism spectrum disorders (ASD)",
+          "ano": 2018,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "rogers-2021-intensidade-ecr",
+          "titulo": "A Multisite Randomized Controlled Trial Comparing the Effects of Intervention Intensity and Intervention Style on Outcomes for Young Children With Autism",
+          "ano": 2021,
+          "situacao": "novo no catálogo"
+        }
+      ]
+    },
+    {
+      "id": "a55b593",
+      "data": "2026-12-02",
+      "titulo": "Registra leitura do ensaio de 2021 sobre intensidade e estilo de intervenção",
+      "perguntas": [
+        {
+          "id": "mais-horas",
+          "pergunta": "Quanto mais horas de intervenção, melhores os resultados.",
+          "selo": "insuficiente",
+          "partes": [
+            "resposta atualizada",
+            "estudo acrescentado"
+          ]
+        },
+        {
+          "id": "estilo-denver-tentativas",
+          "pergunta": "Um dos estilos, modelo Denver (naturalista) ou ensino por tentativas discretas (ABA estruturada), traz mais resultado que o outro.",
+          "selo": "insuficiente",
+          "nova": true
+        }
+      ],
+      "estudos": [
+        {
+          "id": "sandbank-intensidade-horas",
+          "titulo": "Determining associations between intervention amount and outcomes for young autistic children",
+          "ano": 2024,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "rogers-2021-intensidade-ecr",
+          "titulo": "A Multisite Randomized Controlled Trial Comparing the Effects of Intervention Intensity and Intervention Style on Outcomes for Young Children With Autism",
+          "ano": 2021,
+          "situacao": "passou a lido no texto completo"
+        }
+      ]
+    },
+    {
+      "id": "42fc9b6",
+      "data": "2026-12-02",
+      "titulo": "Registra leitura do ensaio de comunicação em crianças que falam pouco",
+      "perguntas": [
+        {
+          "id": "aparelho-de-fala",
+          "pergunta": "Para crianças que falam pouco, incluir desde o início um aparelho que fala (como um tablet com voz) numa intervenção naturalista de comunicação aumenta a comunicação espontânea.",
+          "selo": "promissor",
+          "nova": true
+        }
+      ],
+      "estudos": [
+        {
+          "id": "kasari-jasper-ecrs",
+          "titulo": "Communication interventions for minimally verbal children with autism: a sequential multiple assignment randomized trial",
+          "ano": 2014,
+          "situacao": "passou a lido no texto completo"
+        }
+      ]
+    },
+    {
+      "id": "030110e",
+      "data": "2026-12-02",
+      "titulo": "Adiciona leituras sobre comunicação alternativa em crianças com pouca fala",
+      "perguntas": [
+        {
+          "id": "aparelho-de-fala",
+          "pergunta": "Para crianças que falam pouco, incluir desde o início um aparelho que fala (como um tablet com voz) numa intervenção naturalista de comunicação aumenta a comunicação espontânea.",
+          "selo": "promissor",
+          "partes": [
+            "resposta atualizada",
+            "estudo acrescentado"
+          ]
+        },
+        {
+          "id": "figuras-comunicacao",
+          "pergunta": "Ensinar comunicação por troca de figuras (PECS) aumenta o uso das figuras e as iniciativas de comunicação.",
+          "selo": "promissor",
+          "nova": true
+        },
+        {
+          "id": "figuras-fala",
+          "pergunta": "Ensinar comunicação por troca de figuras (PECS) faz a criança falar mais.",
+          "selo": "insuficiente",
+          "nova": true
+        },
+        {
+          "id": "comunicacao-minimamente-verbais",
+          "pergunta": "Já existe uma intervenção de comunicação com eficácia bem comprovada para crianças com autismo que falam pouco.",
+          "selo": "insuficiente",
+          "nova": true
+        }
+      ],
+      "estudos": [
+        {
+          "id": "brignell-2018-cochrane-minimamente-verbais",
+          "titulo": "Communication interventions for autism spectrum disorder in minimally verbal children",
+          "ano": 2018,
+          "situacao": "novo, lido no texto completo"
+        },
+        {
+          "id": "pope-2025-ndbi-comunicacao-alternativa",
+          "titulo": "The Effect of Naturalistic Developmental Behavioral Interventions and Aided AAC on the Language Development of Children on the Autism Spectrum with Minimal Speech: A Systematic Review and Meta-analysis",
+          "ano": 2025,
+          "situacao": "novo, lido no texto completo"
+        },
+        {
+          "id": "yoder-stone-2006-fala",
+          "titulo": "A randomized comparison of the effect of two prelinguistic communication interventions on the acquisition of spoken communication in preschoolers with ASD",
+          "ano": 2006,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "yoder-stone-2006-atencao",
+          "titulo": "Randomized comparison of two communication interventions for preschoolers with autism spectrum disorders",
+          "ano": 2006,
+          "situacao": "novo no catálogo"
+        }
+      ]
+    },
+    {
+      "id": "ce1bda2",
+      "data": "2026-12-02",
+      "titulo": "Cria pesquisador com avaliação por método e reavalia as 18 afirmações",
+      "perguntas": [
+        {
+          "id": "naturalistas-comunicacao",
+          "pergunta": "Intervenções naturalistas (como o modelo Denver e o JASPER) melhoram a comunicação social de crianças pequenas.",
+          "selo": "promissor",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "naturalistas-caracteristicas",
+          "pergunta": "Intervenções naturalistas reduzem um pouco a pontuação em testes que medem características do autismo.",
+          "selo": "promissor",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "pais-interacao",
+          "pergunta": "Treinar os pais muda a forma de interagir: eles passam a acompanhar mais o foco da criança e há mais atenção compartilhada.",
+          "selo": "promissor",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "pais-linguagem",
+          "pergunta": "Intervenções aplicadas pelos pais melhoram a linguagem da criança.",
+          "selo": "insuficiente",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "pact-longo-prazo",
+          "pergunta": "Uma terapia específica mediada por pais (PACT) deixa efeito nas características do autismo anos depois.",
+          "selo": "promissor",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "pais-estresse",
+          "pergunta": "Intervenções em que os pais participam reduzem o estresse deles.",
+          "selo": "insuficiente",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "eibi-desenvolvimento",
+          "pergunta": "A intervenção comportamental intensiva (ABA, mais de 24 h por semana) melhora comportamento adaptativo, QI e linguagem, comparada ao atendimento habitual.",
+          "selo": "promissor",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "eibi-sintomas",
+          "pergunta": "A intervenção comportamental intensiva reduz a gravidade das características do autismo e os comportamentos problema.",
+          "selo": "insuficiente",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "comportamentais-socioemocional",
+          "pergunta": "Intervenções comportamentais, principalmente as focadas em um objetivo, melhoram o comportamento socioemocional ou desafiador.",
+          "selo": "insuficiente",
+          "selo_antes": "promissor",
+          "motivo": "Reavaliação com método formal: certeza muito baixa passa a ser \"Sem evidência suficiente\".",
+          "partes": [
+            "resposta atualizada"
+          ]
+        },
+        {
+          "id": "aparelho-de-fala",
+          "pergunta": "Para crianças que falam pouco, incluir desde o início um aparelho que fala (como um tablet com voz) numa intervenção naturalista de comunicação aumenta a comunicação espontânea.",
+          "selo": "promissor",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "figuras-comunicacao",
+          "pergunta": "Ensinar comunicação por troca de figuras (PECS) aumenta o uso das figuras e as iniciativas de comunicação.",
+          "selo": "insuficiente",
+          "selo_antes": "promissor",
+          "motivo": "Reavaliação com método formal: certeza muito baixa passa a ser \"Sem evidência suficiente\".",
+          "partes": [
+            "resposta atualizada"
+          ]
+        },
+        {
+          "id": "figuras-fala",
+          "pergunta": "Ensinar comunicação por troca de figuras (PECS) faz a criança falar mais.",
+          "selo": "insuficiente",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "comunicacao-minimamente-verbais",
+          "pergunta": "Já existe uma intervenção de comunicação com eficácia bem comprovada para crianças com autismo que falam pouco.",
+          "selo": "insuficiente",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "mais-horas",
+          "pergunta": "Quanto mais horas de intervenção, melhores os resultados.",
+          "selo": "insuficiente",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "estilo-denver-tentativas",
+          "pergunta": "Um dos estilos, modelo Denver (naturalista) ou ensino por tentativas discretas (ABA estruturada), traz mais resultado que o outro.",
+          "selo": "insuficiente",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "outras-abordagens",
+          "pergunta": "Integração sensorial, musicoterapia, terapia com animais ou TEACCH melhoram o desenvolvimento de crianças pequenas.",
+          "selo": "insuficiente",
+          "partes": [
+            "reavaliada"
+          ]
+        },
+        {
+          "id": "tecnologia",
+          "pergunta": "Intervenções com tecnologia (computador, tablet, robô) melhoram habilidades sociais e comportamento.",
+          "selo": "insuficiente",
+          "selo_antes": "promissor",
+          "motivo": "Reavaliação com método formal: certeza muito baixa passa a ser \"Sem evidência suficiente\".",
+          "partes": [
+            "resposta atualizada"
+          ]
+        },
+        {
+          "id": "seguranca",
+          "pergunta": "As intervenções precoces são livres de efeitos negativos.",
+          "selo": "insuficiente",
+          "partes": [
+            "reavaliada"
+          ]
+        }
+      ],
+      "estudos": []
+    },
+    {
+      "id": "62448b5",
+      "data": "2026-12-02",
+      "titulo": "Transforma as afirmações em perguntas com resposta até agora",
+      "perguntas": [
+        {
+          "id": "naturalistas-comunicacao",
+          "pergunta": "Intervenções naturalistas (como o modelo Denver e o JASPER) melhoram a comunicação social de crianças pequenas?",
+          "selo": "promissor",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "naturalistas-caracteristicas",
+          "pergunta": "Intervenções naturalistas reduzem a pontuação em testes que medem características do autismo?",
+          "selo": "promissor",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "pais-interacao",
+          "pergunta": "Treinar os pais muda a forma como eles interagem com a criança e aumenta a atenção compartilhada?",
+          "selo": "promissor",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "pais-linguagem",
+          "pergunta": "Intervenções aplicadas pelos pais melhoram a linguagem da criança?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "pact-longo-prazo",
+          "pergunta": "A terapia mediada por pais PACT ainda tem efeito nas características do autismo anos depois?",
+          "selo": "promissor",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "pais-estresse",
+          "pergunta": "Intervenções em que os pais participam reduzem o estresse deles?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "eibi-desenvolvimento",
+          "pergunta": "A intervenção comportamental intensiva (ABA, mais de 24 h por semana) melhora comportamento adaptativo, QI e linguagem mais do que o atendimento habitual?",
+          "selo": "promissor",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "eibi-sintomas",
+          "pergunta": "A intervenção comportamental intensiva reduz a gravidade das características do autismo e os comportamentos problema?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "comportamentais-socioemocional",
+          "pergunta": "Intervenções comportamentais, principalmente as focadas em um objetivo, melhoram o comportamento socioemocional ou desafiador?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "aparelho-de-fala",
+          "pergunta": "Para crianças que falam pouco, incluir desde o início um aparelho que fala (como um tablet com voz) numa intervenção naturalista aumenta a comunicação espontânea?",
+          "selo": "promissor",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "figuras-comunicacao",
+          "pergunta": "Ensinar comunicação por troca de figuras (PECS) aumenta o uso das figuras e as iniciativas de comunicação?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "figuras-fala",
+          "pergunta": "Ensinar comunicação por troca de figuras (PECS) faz a criança falar mais?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "comunicacao-minimamente-verbais",
+          "pergunta": "Já se sabe qual intervenção de comunicação funciona para crianças com autismo que falam pouco?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "mais-horas",
+          "pergunta": "Mais horas de intervenção trazem melhores resultados?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "estilo-denver-tentativas",
+          "pergunta": "Entre o modelo Denver (naturalista) e o ensino por tentativas discretas (ABA estruturada), um traz mais resultado que o outro?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "outras-abordagens",
+          "pergunta": "Integração sensorial, musicoterapia, terapia com animais ou TEACCH melhoram o desenvolvimento de crianças pequenas?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "tecnologia",
+          "pergunta": "Intervenções com tecnologia (computador, tablet, robô) melhoram habilidades sociais e comportamento?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        },
+        {
+          "id": "seguranca",
+          "pergunta": "Dá para afirmar que as intervenções precoces não têm efeitos negativos?",
+          "selo": "insuficiente",
+          "partes": [
+            "pergunta reescrita"
+          ]
+        }
+      ],
+      "estudos": []
+    },
+    {
+      "id": "ffa2fc1",
+      "data": "2026-12-02",
+      "titulo": "Revisão sobre musicoterapia entra na pergunta sobre outras abordagens",
+      "perguntas": [
+        {
+          "id": "outras-abordagens",
+          "pergunta": "Integração sensorial, musicoterapia, terapia com animais ou TEACCH melhoram o desenvolvimento de crianças pequenas?",
+          "selo": "insuficiente",
+          "partes": [
+            "resposta atualizada",
+            "estudo acrescentado"
+          ]
+        }
+      ],
+      "estudos": [
+        {
+          "id": "lu-2026-42920630",
+          "titulo": "Music therapy and music-based support for autistic children: a neurodiversity-informed systematic review and meta-analysis",
+          "ano": 2026,
+          "situacao": "novo, lido no texto completo"
+        }
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@ from pathlib import Path
 ROBO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROBO))
 from aplicar import aplicar, id_fonte  # noqa: E402
+from publicacoes import acrescentar, entrada  # noqa: E402
 from pubmed import ler_artigos  # noqa: E402
 
 CATALOGO = ROBO.parent / 'catalogo'
@@ -57,6 +58,16 @@ class Aplicar(unittest.TestCase):
             self.assertEqual(mudancas, [])
             self.assertEqual(len(recusadas), 1)
             self.assertEqual((self.af, self.fo), copia)
+
+    def test_historico_publico(self):
+        antes = copy.deepcopy((self.af, self.fo))
+        self.assertIsNone(entrada(antes, (self.af, self.fo), '2026-12-09', 't', 'id'))
+        self.avaliacao()
+        e = entrada(antes, (self.af, self.fo), '2026-12-09', 'Rodada', 'id')
+        self.assertEqual((e['perguntas'][0]['id'], e['perguntas'][0]['selo']), ('mais-horas', 'promissor'))
+        self.assertIn('selo_antes', e['perguntas'][0])
+        self.assertEqual(e['estudos'][0]['situacao'], 'novo, lido no texto completo')
+        self.assertEqual(len(acrescentar({'publicacoes': [{'id': 'velha'}]}, e)['publicacoes']), 2)
 
 
 if __name__ == '__main__':

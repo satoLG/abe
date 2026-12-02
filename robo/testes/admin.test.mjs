@@ -86,3 +86,20 @@ test('rejeitar exige comentário, grava e fecha', async () => {
   assert.match(g.chamadas.find(x => x.metodo === 'POST').corpo.body, /^<!-- abe:rejeicao -->\nO número/);
   assert.equal(g.chamadas.find(x => x.metodo === 'PATCH').corpo.state, 'closed');
 });
+
+test('recusa proposta que reescreve o histórico público', async () => {
+  const arquivosExtras = [{ filename: 'catalogo/publicacoes.json', status: 'modified' }];
+  const antiga = { id: 'x', titulo: 'Publicação antiga' };
+  const g = usar({ arquivosExtras, historico: { antes: [antiga], depois: [{ ...antiga, titulo: 'Reescrita' }] } });
+  const c = await entrar();
+  const d = await (await ver(c)).json();
+  assert.deepEqual(d.abertas[0].problemas, ['histórico de publicações antigo foi alterado']);
+  assert.equal((await enviar({ acao: 'aprovar', numero: 7, versao: g.HEAD }, c)).status, 409);
+});
+
+test('aceita publicação acrescentada ao histórico', async () => {
+  const arquivosExtras = [{ filename: 'catalogo/publicacoes.json', status: 'modified' }];
+  usar({ arquivosExtras, historico: { antes: [{ id: 'x' }], depois: [{ id: 'x' }, { id: 'y' }] } });
+  const d = await (await ver(await entrar())).json();
+  assert.deepEqual(d.abertas[0].problemas, []);
+});

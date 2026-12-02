@@ -68,9 +68,11 @@ async function detalhar(cfg, pr) {
   if (arquivos.length >= 300) problemas.push('Proposta grande demais para conferir por aqui.');
   try {
     const origem = c.merge_base_commit.sha;
+    const historico = arquivos.find(a => a.filename === 'catalogo/publicacoes.json');
     const ler = async ref => ({
       afirmacoes: await arquivo(cfg, 'catalogo/afirmacoes.json', ref),
       fontes: await arquivo(cfg, 'catalogo/fontes.json', ref),
+      publicacoes: historico && !(ref === origem && historico.status === 'added') ? await arquivo(cfg, historico.filename, ref) : undefined,
     });
     const resultados = arquivos.filter(a => /^robo\/avaliacoes\/.*\/resultado\.json$/.test(a.filename) && a.status !== 'removed').slice(0, 10);
     const [antes, depois, ...avs] = await Promise.all([ler(origem), ler(pr.head.sha), ...resultados.map(a => arquivo(cfg, a.filename, pr.head.sha))]);

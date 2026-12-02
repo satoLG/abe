@@ -20,6 +20,7 @@ from pathlib import Path
 
 import pubmed
 from aplicar import aplicar, id_fonte, nome_modelo, texto
+from publicacoes import acrescentar, entrada
 
 ROBO = Path(__file__).resolve().parent
 REPO = ROBO.parent
@@ -143,6 +144,12 @@ def propor(titulo, corpo, afirmacoes, fontes, pasta, ensaio, correcoes=None):
     try:
         (destino / 'catalogo').mkdir(parents=True, exist_ok=True)
         (destino / 'robo' / 'propostas').mkdir(parents=True, exist_ok=True)
+        # o histórico público entra na própria proposta: só vai ao ar se ela for aprovada
+        antes = ler(REPO / 'catalogo' / 'afirmacoes.json'), ler(REPO / 'catalogo' / 'fontes.json')
+        arquivo = REPO / 'catalogo' / 'publicacoes.json'
+        historico = ler(arquivo) if arquivo.exists() else {'publicacoes': []}
+        acrescentar(historico, entrada(antes, (afirmacoes, fontes), date.today().isoformat(), titulo, carimbo))
+        gravar(destino / 'catalogo' / 'publicacoes.json', historico)
         gravar(destino / 'catalogo' / 'afirmacoes.json', afirmacoes)
         gravar(destino / 'catalogo' / 'fontes.json', fontes)
         (destino / 'robo' / 'propostas' / f'{carimbo}.md').write_text(corpo, encoding='utf-8')

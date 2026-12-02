@@ -6,9 +6,13 @@ const ler = c => JSON.parse(readFileSync(new URL(c, RAIZ), 'utf8'));
 const HEAD = 'a'.repeat(40);
 const ORIGEM = 'b'.repeat(40);
 
-export function criarGitHub({ arquivosExtras = [], alterar } = {}) {
+export function criarGitHub({ arquivosExtras = [], alterar, historico } = {}) {
   const antes = { 'catalogo/afirmacoes.json': ler('catalogo/afirmacoes.json'), 'catalogo/fontes.json': ler('catalogo/fontes.json') };
   const depois = structuredClone(antes);
+  if (historico) {
+    antes['catalogo/publicacoes.json'] = { publicacoes: historico.antes };
+    depois['catalogo/publicacoes.json'] = { publicacoes: historico.depois };
+  }
   const alvo = depois['catalogo/afirmacoes.json'].afirmacoes.find(a => a.id === 'pais-linguagem');
   const fonte = { ...depois['catalogo/fontes.json'].fontes.find(f => f.status_verificacao === 'texto_lido'), id: 'fonte-de-teste', titulo: 'Estudo inventado só para teste <img src=x onerror=alert(1)>' };
   depois['catalogo/fontes.json'].fontes.push(fonte);
