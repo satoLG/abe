@@ -4,24 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Autismo &amp; Ciência — catálogo de evidências</title>
+<title>Catálogo de fontes | Autismo &amp; Ciência</title>
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600&display=swap">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+<a class="pular escondido" href="#titulo">Pular para o conteúdo</a>
+<header class="topo"><div>
+  <a class="marca" href="./">Autismo &amp; Ciência</a>
+  <nav aria-label="Principal"><ul>
+    <li><a href="entender.html">Entender o autismo</a></li>
+    <li><a href="./" aria-current="page">Catálogo de fontes</a></li>
+  </ul></nav>
+</div></header>
 <main>
-  <h1>Autismo &amp; Ciência</h1>
-  <nav><a href="entender.html">Entender o autismo</a><a href="./" aria-current="page">Catálogo de fontes</a></nav>
-  <div class="mut">Catálogo de estudos, diretrizes e políticas sobre cuidados no autismo.</div>
+  <div class="abertura">
+    <h1 id="titulo" tabindex="-1">Catálogo de fontes</h1>
+    <p class="linha-fina">Estudos, diretrizes e políticas sobre cuidados no autismo.</p>
+  </div>
   <div class="aviso"><strong>Em construção.</strong> Veja em cada fonte o quanto foi lido: as marcadas como "não verificado" vieram só de resultados de busca. Isto não é orientação clínica: converse com a equipe que acompanha a pessoa.</div>
   <p class="mut">Níveis (descrevem o desenho do estudo, não a certeza do achado): A revisão sistemática ou diretriz · B ensaio clínico ou coorte · C observacional, vigilância ou consenso · D opinião · N/A política pública.</p>
-  <div class="filtros">
-    <input id="q" type="search" placeholder="Buscar (ex.: pais, ESDM, SUS)" aria-label="Buscar">
-    <select id="nivel" aria-label="Nível de evidência"><option value="">Todos os níveis</option></select>
-    <select id="tema" aria-label="Tema"><option value="">Todos os temas</option></select>
-  </div>
-  <div id="conta" class="mut" aria-live="polite">Carregando…</div>
+  <search class="filtros">
+    <div><label for="q">Buscar</label><input id="q" type="search" placeholder="Ex.: pais, ESDM, SUS"></div>
+    <div><label for="nivel">Nível de evidência</label><select id="nivel"><option value="">Todos os níveis</option></select></div>
+    <div><label for="tema">Tema</label><select id="tema"><option value="">Todos os temas</option></select></div>
+  </search>
+  <p id="conta" class="mut" role="status">Carregando…</p>
   <div id="lista"></div>
 </main>
+<footer class="rodape"><div>Conteúdo informativo, em revisão. Não substitui avaliação nem acompanhamento profissional.</div></footer>
 <script>
 const $ = id => document.getElementById(id);
 const norm = s => String(s).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
@@ -30,17 +44,18 @@ const rotulo = t => t.replace(/_/g, ' ');
 let fontes = [];
 
 function card(f) {
-  const a = el('article');
+  const a = el('article', '', 'fonte');
   const h = el('h2');
   if (/^https:\/\//.test(f.url || '')) {
     const link = el('a', f.titulo); link.href = f.url; link.target = '_blank'; link.rel = 'noopener noreferrer'; h.append(link);
   } else h.textContent = f.titulo;
-  const meta = el('div', [f.autores, f.ano, f.veiculo].filter(Boolean).join(' · '), 'mut');
-  const tags = el('p');
-  tags.append(el('span', 'Nível ' + f.nivel_evidencia, 'tag nivel'),
-    el('span', 'idade: ' + f.faixa_etaria, 'tag'),
-    el('span', ({texto_lido: 'texto lido', resumo_lido: 'resumo lido', pagina_lida: 'página lida'})[f.status_verificacao] || 'não verificado', 'tag'),
-    ...f.temas.map(t => el('span', rotulo(t), 'tag')));
+  const meta = el('p', [f.autores, f.ano, f.veiculo].filter(Boolean).join(' · '), 'mut');
+  const tags = el('ul', '', 'etiquetas');
+  tags.setAttribute('role', 'list');
+  tags.append(el('li', 'Nível ' + f.nivel_evidencia, 'nivel'),
+    el('li', 'idade: ' + f.faixa_etaria),
+    el('li', ({texto_lido: 'texto lido', resumo_lido: 'resumo lido', pagina_lida: 'página lida'})[f.status_verificacao] || 'não verificado'),
+    ...f.temas.map(t => el('li', rotulo(t))));
   a.append(h, meta, tags, el('p', f.achados_via_busca));
   if (f.limitacoes_conhecidas) a.append(el('p', 'Limitações: ' + f.limitacoes_conhecidas, 'mut'));
   return a;
