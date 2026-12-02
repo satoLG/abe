@@ -1,4 +1,4 @@
-# Autismo & Ciência — mapa de evidências + agente RAG
+# ABE — Autismo Baseado em Evidências
 
 Projeto para reunir, classificar e explicar o que a ciência atual sabe sobre cuidados em autismo, por faixa etária, em linguagem útil para pais, professores e cuidadores. Ponto de partida: intervenção precoce (0–5 anos).
 
@@ -22,6 +22,7 @@ Projeto para reunir, classificar e explicar o que a ciência atual sabe sobre cu
 
 ## Estrutura
 - `index.html` — site estático que lê o catálogo (sem build, sem banco)
+- `metodo.html` — critérios de certeza das afirmações
 - `catalogo/SCHEMA.md` — campos e níveis de evidência
 - `catalogo/fontes.json` — fontes semente
 - `PROXIMOS-PASSOS.md` — verificação, lacunas, fases seguintes
