@@ -1,5 +1,5 @@
 {
-  "versao": "0.7",
+  "versao": "0.8",
   "atualizado_em": "2026-12-02",
   "afirmacoes": [
     {
@@ -480,11 +480,12 @@
       "texto": "Integração sensorial, musicoterapia, terapia com animais ou TEACCH melhoram o desenvolvimento de crianças pequenas?",
       "selo": "insuficiente",
       "idade": "menores de 8 anos",
-      "porque": "Não houve ensaios randomizados suficientes para calcular efeito.",
-      "numeros": "Nenhuma estimativa possível.",
-      "ressalva": "Vale só para o que essa meta-análise reuniu até 2021.",
+      "porque": "Para três das quatro abordagens, a revisão maior não encontrou estudos suficientes. Para música, os estudos são frágeis e os ganhos aparecem sobretudo em medidas pouco confiáveis.",
+      "numeros": "Musicoterapia: comunicação social 0,64 (margem de erro de 0,25 a 1,03; 10 estudos); linguagem 0,32 (de 0,10 a 0,54; 11 estudos), mas 0,19 (de -0,17 a 0,55) nos estudos mais confiáveis. Comportamento adaptativo e qualidade de vida: sem efeito significativo (3 estudos cada). Animais, integração sensorial e TEACCH: estudos insuficientes para calcular.",
+      "ressalva": "Faltar evidência não é o mesmo que não funcionar. Ainda não se sabe, e a música pode ajudar algumas crianças, mas isso não está provado nos estudos.",
       "fontes": [
-        "sandbank-2023-bmj-project-aim"
+        "sandbank-2023-bmj-project-aim",
+        "lu-2026-42920630"
       ],
       "avaliado_em": "2026-12-02",
       "avaliacao": {
@@ -493,7 +494,7 @@
         "modelo": "Claude Sonnet 5.5",
         "certeza": "muito_baixa",
         "direcao": "inconclusiva",
-        "trechos_conferidos": 3
+        "trechos_conferidos": 11
       },
       "historico": [
         {

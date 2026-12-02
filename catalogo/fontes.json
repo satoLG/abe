@@ -1,5 +1,5 @@
 {
-  "versao": "0.8",
+  "versao": "0.9",
   "criado_em": "2026-12-01",
   "aviso": "Ver status_verificacao de cada entrada: identificado_via_busca, pagina_lida, resumo_lido ou texto_lido.",
   "fontes": [
@@ -1067,6 +1067,31 @@
       "verificar": [
         "ler texto completo"
       ]
+    },
+    {
+      "id": "lu-2026-42920630",
+      "titulo": "Music therapy and music-based support for autistic children: a neurodiversity-informed systematic review and meta-analysis",
+      "autores": "Lu S, Feng H, Wang Z",
+      "ano": 2026,
+      "veiculo": "Front Psychiatry",
+      "tipo": "revisao_sistematica",
+      "nivel_evidencia": "A",
+      "temas": [
+        "intervencao_precoce"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13690717/",
+      "doi": "10.3389/fpsyt.2026.1806096",
+      "pmid": "42920630",
+      "acesso": "aberto",
+      "status_verificacao": "texto_lido",
+      "achados_via_busca": "Revisão de 33 estudos (1.880 crianças e jovens autistas com menos de 18 anos) sobre musicoterapia. Comunicação social melhorou em média (0,64; margem de erro de 0,25 a 1,03), linguagem melhorou pouco (0,32), mas comportamento adaptativo e qualidade de vida não tiveram efeito significativo.",
+      "limitacoes_conhecidas": "Sem registro prévio; só 1 de 28 ensaios com baixo risco de viés e os 5 estudos sem sorteio com risco sério. Idades até 18 anos, sem análise por idade. Na camada mais confiável a linguagem não foi significativa. O efeito grande em escalas de autismo vem de estudos sem cegamento e de medidas que os próprios autores dizem não representar bem bem-estar. Trata só de musicoterapia.",
+      "verificar": [
+        "conferência por especialista"
+      ],
+      "lido_em": "2026-12-02"
     }
   ]
 }

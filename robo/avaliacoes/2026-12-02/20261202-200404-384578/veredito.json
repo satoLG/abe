@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pais-interacao",
+    "selo": "promissor",
+    "valido": true,
+    "trechos": 12,
+    "trechos_nao_encontrados": [],
+    "certeza": "baixa",
+    "direcao": "favoravel",
+    "discordancia": false
+  },
+  {
+    "id": "pais-linguagem",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 8,
+    "trechos_nao_encontrados": [],
+    "certeza": "baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  },
+  {
+    "id": "pais-estresse",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 6,
+    "trechos_nao_encontrados": [],
+    "certeza": "baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  },
+  {
+    "id": "outras-abordagens",
+    "selo": "insuficiente",
+    "valido": true,
+    "trechos": 11,
+    "trechos_nao_encontrados": [],
+    "certeza": "muito_baixa",
+    "direcao": "inconclusiva",
+    "discordancia": false
+  }
+]
