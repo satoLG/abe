@@ -1,12 +1,12 @@
 {
-  "versao": "0.6",
+  "versao": "0.7",
   "atualizado_em": "2026-12-02",
   "afirmacoes": [
     {
       "id": "naturalistas-comunicacao",
       "tema": "Brincadeira e rotina (naturalistas)",
       "curta": "Naturalistas e comunicação social",
-      "texto": "Intervenções naturalistas (como o modelo Denver e o JASPER) melhoram a comunicação social de crianças pequenas.",
+      "texto": "Intervenções naturalistas (como o modelo Denver e o JASPER) melhoram a comunicação social de crianças pequenas?",
       "selo": "promissor",
       "idade": "menores de 8 anos",
       "porque": "Vários ensaios randomizados apontam ganho pequeno, mas ele perde força quando se exclui quem avaliou sabendo o grupo da criança.",
@@ -23,13 +23,20 @@
         "certeza": "baixa",
         "direcao": "favoravel",
         "trechos_conferidos": 5
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Intervenções naturalistas (como o modelo Denver e o JASPER) melhoram a comunicação social de crianças pequenas.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "naturalistas-caracteristicas",
       "tema": "Brincadeira e rotina (naturalistas)",
       "curta": "Naturalistas e características do autismo",
-      "texto": "Intervenções naturalistas reduzem um pouco a pontuação em testes que medem características do autismo.",
+      "texto": "Intervenções naturalistas reduzem a pontuação em testes que medem características do autismo?",
       "selo": "promissor",
       "idade": "menores de 8 anos",
       "porque": "Foi o único efeito que resistiu ao filtro mais rigoroso, mas é pequeno, com margem de erro que quase encosta em zero e vem de uma única meta-análise.",
@@ -46,13 +53,20 @@
         "certeza": "baixa",
         "direcao": "favoravel",
         "trechos_conferidos": 4
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Intervenções naturalistas reduzem um pouco a pontuação em testes que medem características do autismo.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "pais-interacao",
       "tema": "Quando os pais aplicam",
       "curta": "Pais e interação com a criança",
-      "texto": "Treinar os pais muda a forma de interagir: eles passam a acompanhar mais o foco da criança e há mais atenção compartilhada.",
+      "texto": "Treinar os pais muda a forma como eles interagem com a criança e aumenta a atenção compartilhada?",
       "selo": "promissor",
       "idade": "1 a 6 anos",
       "porque": "Resultado consistente em ensaios randomizados, mas a certeza foi classificada como baixa, com poucos estudos.",
@@ -71,13 +85,20 @@
         "certeza": "baixa",
         "direcao": "favoravel",
         "trechos_conferidos": 9
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Treinar os pais muda a forma de interagir: eles passam a acompanhar mais o foco da criança e há mais atenção compartilhada.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "pais-linguagem",
       "tema": "Quando os pais aplicam",
       "curta": "Pais e linguagem",
-      "texto": "Intervenções aplicadas pelos pais melhoram a linguagem da criança.",
+      "texto": "Intervenções aplicadas pelos pais melhoram a linguagem da criança?",
       "selo": "insuficiente",
       "idade": "1 a 6 anos",
       "porque": "Resultados inconclusivos: avaliações diretas não mostram diferença demonstrada; só parte dos relatos dos pais mostra ganho.",
@@ -95,13 +116,20 @@
         "certeza": "baixa",
         "direcao": "inconclusiva",
         "trechos_conferidos": 7
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Intervenções aplicadas pelos pais melhoram a linguagem da criança.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "pact-longo-prazo",
       "tema": "Quando os pais aplicam",
       "curta": "PACT e efeito no longo prazo",
-      "texto": "Uma terapia específica mediada por pais (PACT) deixa efeito nas características do autismo anos depois.",
+      "texto": "A terapia mediada por pais PACT ainda tem efeito nas características do autismo anos depois?",
       "selo": "promissor",
       "idade": "início aos 2 a 4 anos",
       "porque": "Ensaio grande para a área, com avaliador cego e acompanhamento longo, mas é um estudo só e ainda precisa ser repetido.",
@@ -119,13 +147,20 @@
         "certeza": "baixa",
         "direcao": "favoravel",
         "trechos_conferidos": 9
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Uma terapia específica mediada por pais (PACT) deixa efeito nas características do autismo anos depois.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "pais-estresse",
       "tema": "Quando os pais aplicam",
       "curta": "Pais e estresse da família",
-      "texto": "Intervenções em que os pais participam reduzem o estresse deles.",
+      "texto": "Intervenções em que os pais participam reduzem o estresse deles?",
       "selo": "insuficiente",
       "idade": "até 6 anos",
       "porque": "Pouquíssimos dados, sem diferença demonstrada.",
@@ -143,13 +178,20 @@
         "certeza": "baixa",
         "direcao": "inconclusiva",
         "trechos_conferidos": 6
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Intervenções em que os pais participam reduzem o estresse deles.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "eibi-desenvolvimento",
       "tema": "Intervenção comportamental (inclui ABA)",
       "curta": "ABA intensiva e desenvolvimento",
-      "texto": "A intervenção comportamental intensiva (ABA, mais de 24 h por semana) melhora comportamento adaptativo, QI e linguagem, comparada ao atendimento habitual.",
+      "texto": "A intervenção comportamental intensiva (ABA, mais de 24 h por semana) melhora comportamento adaptativo, QI e linguagem mais do que o atendimento habitual?",
       "selo": "promissor",
       "idade": "menores de 6 anos",
       "porque": "Resultados favoráveis, mas a certeza é baixa: só 1 dos 5 estudos é randomizado, amostras pequenas e alto risco de viés.",
@@ -167,13 +209,20 @@
         "certeza": "baixa",
         "direcao": "favoravel",
         "trechos_conferidos": 11
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "A intervenção comportamental intensiva (ABA, mais de 24 h por semana) melhora comportamento adaptativo, QI e linguagem, comparada ao atendimento habitual.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "eibi-sintomas",
       "tema": "Intervenção comportamental (inclui ABA)",
       "curta": "ABA intensiva, sintomas e comportamento",
-      "texto": "A intervenção comportamental intensiva reduz a gravidade das características do autismo e os comportamentos problema.",
+      "texto": "A intervenção comportamental intensiva reduz a gravidade das características do autismo e os comportamentos problema?",
       "selo": "insuficiente",
       "idade": "menores de 6 anos",
       "porque": "Dois estudos pequenos, certeza muito baixa, sem diferença demonstrada.",
@@ -190,13 +239,20 @@
         "certeza": "muito_baixa",
         "direcao": "inconclusiva",
         "trechos_conferidos": 4
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "A intervenção comportamental intensiva reduz a gravidade das características do autismo e os comportamentos problema.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "comportamentais-socioemocional",
       "tema": "Intervenção comportamental (inclui ABA)",
       "curta": "Intervenções comportamentais e comportamento",
-      "texto": "Intervenções comportamentais, principalmente as focadas em um objetivo, melhoram o comportamento socioemocional ou desafiador.",
+      "texto": "Intervenções comportamentais, principalmente as focadas em um objetivo, melhoram o comportamento socioemocional ou desafiador?",
       "selo": "insuficiente",
       "idade": "menores de 8 anos",
       "porque": "O efeito vem de relatos de pais e professores que sabiam do tratamento, varia muito entre estudos e não pôde ser estimado sem esses relatos. A certeza é muito baixa.",
@@ -220,6 +276,11 @@
           "de": "promissor",
           "para": "insuficiente",
           "motivo": "Reavaliação com método formal: certeza muito baixa passa a ser \"Sem evidência suficiente\"."
+        },
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Intervenções comportamentais, principalmente as focadas em um objetivo, melhoram o comportamento socioemocional ou desafiador.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
         }
       ]
     },
@@ -227,7 +288,7 @@
       "id": "aparelho-de-fala",
       "tema": "Crianças que falam pouco",
       "curta": "Aparelho que fala desde o início",
-      "texto": "Para crianças que falam pouco, incluir desde o início um aparelho que fala (como um tablet com voz) numa intervenção naturalista de comunicação aumenta a comunicação espontânea.",
+      "texto": "Para crianças que falam pouco, incluir desde o início um aparelho que fala (como um tablet com voz) numa intervenção naturalista aumenta a comunicação espontânea?",
       "selo": "promissor",
       "idade": "5 a 8 anos",
       "porque": "Um ensaio randomizado com avaliação cega achou vantagem clara ao fim do tratamento. É um estudo só, menor que o planejado, e a vantagem no resultado principal diminuiu três meses depois. Uma revisão de 2025 aponta na mesma direção, mas apoiada em estudos pequenos, e a diferença não foi significativa na análise de moderação.",
@@ -245,13 +306,20 @@
         "certeza": "baixa",
         "direcao": "favoravel",
         "trechos_conferidos": 19
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Para crianças que falam pouco, incluir desde o início um aparelho que fala (como um tablet com voz) numa intervenção naturalista de comunicação aumenta a comunicação espontânea.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "figuras-comunicacao",
       "tema": "Crianças que falam pouco",
       "curta": "Figuras (PECS) e iniciativas",
-      "texto": "Ensinar comunicação por troca de figuras (PECS) aumenta o uso das figuras e as iniciativas de comunicação.",
+      "texto": "Ensinar comunicação por troca de figuras (PECS) aumenta o uso das figuras e as iniciativas de comunicação?",
       "selo": "insuficiente",
       "idade": "4 a 11 anos no ensaio principal",
       "porque": "Há ganho logo após o ensino em um único ensaio, com avaliadores que sabiam o grupo. A certeza é muito baixa e o ganho não se manteve cerca de 10 meses depois.",
@@ -275,6 +343,11 @@
           "de": "promissor",
           "para": "insuficiente",
           "motivo": "Reavaliação com método formal: certeza muito baixa passa a ser \"Sem evidência suficiente\"."
+        },
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Ensinar comunicação por troca de figuras (PECS) aumenta o uso das figuras e as iniciativas de comunicação.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
         }
       ]
     },
@@ -282,7 +355,7 @@
       "id": "figuras-fala",
       "tema": "Crianças que falam pouco",
       "curta": "Figuras (PECS) e fala",
-      "texto": "Ensinar comunicação por troca de figuras (PECS) faz a criança falar mais.",
+      "texto": "Ensinar comunicação por troca de figuras (PECS) faz a criança falar mais?",
       "selo": "insuficiente",
       "idade": "pré-escolar a 11 anos",
       "porque": "Os resultados variam: o ensaio com controle não achou mudança na fala; em comparações entre métodos com pré-escolares, uma achou vantagem do PECS e outra não achou diferença.",
@@ -300,13 +373,20 @@
         "certeza": "muito_baixa",
         "direcao": "inconclusiva",
         "trechos_conferidos": 12
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Ensinar comunicação por troca de figuras (PECS) faz a criança falar mais.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "comunicacao-minimamente-verbais",
       "tema": "Crianças que falam pouco",
       "curta": "O que está comprovado para quem fala pouco",
-      "texto": "Já existe uma intervenção de comunicação com eficácia bem comprovada para crianças com autismo que falam pouco.",
+      "texto": "Já se sabe qual intervenção de comunicação funciona para crianças com autismo que falam pouco?",
       "selo": "insuficiente",
       "idade": "até 12 anos",
       "porque": "A revisão Cochrane encontrou só dois ensaios com grupo controle, de certeza muito baixa. Há outros ensaios comparando métodos, vários com resultados positivos.",
@@ -323,13 +403,20 @@
         "certeza": "muito_baixa",
         "direcao": "inconclusiva",
         "trechos_conferidos": 7
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Já existe uma intervenção de comunicação com eficácia bem comprovada para crianças com autismo que falam pouco.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "mais-horas",
       "tema": "Horas e estilo de terapia",
       "curta": "Mais horas, mais resultado?",
-      "texto": "Quanto mais horas de intervenção, melhores os resultados.",
+      "texto": "Mais horas de intervenção trazem melhores resultados?",
       "selo": "insuficiente",
       "idade": "até 8 anos (média de 4 anos)",
       "porque": "A maior análise lida não encontrou relação consistente entre quantidade e efeito, e o ensaio desenhado para a pergunta não achou diferença geral entre 15 e 25 horas. O ensaio é pequeno para descartar diferenças, e análises com estudos mais fracos apontam o contrário.",
@@ -347,13 +434,20 @@
         "certeza": "baixa",
         "direcao": "inconclusiva",
         "trechos_conferidos": 13
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Quanto mais horas de intervenção, melhores os resultados.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "estilo-denver-tentativas",
       "tema": "Horas e estilo de terapia",
       "curta": "Um estilo é melhor que o outro?",
-      "texto": "Um dos estilos, modelo Denver (naturalista) ou ensino por tentativas discretas (ABA estruturada), traz mais resultado que o outro.",
+      "texto": "Entre o modelo Denver (naturalista) e o ensino por tentativas discretas (ABA estruturada), um traz mais resultado que o outro?",
       "selo": "insuficiente",
       "idade": "12 a 30 meses na entrada",
       "porque": "O ensaio lido que comparou os dois diretamente não achou diferença geral. É um estudo só, e os dois estilos acabaram incorporando elementos um do outro.",
@@ -370,13 +464,20 @@
         "certeza": "baixa",
         "direcao": "inconclusiva",
         "trechos_conferidos": 5
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Um dos estilos, modelo Denver (naturalista) ou ensino por tentativas discretas (ABA estruturada), traz mais resultado que o outro.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "outras-abordagens",
       "tema": "Outras abordagens e segurança",
       "curta": "Sensorial, música, animais e TEACCH",
-      "texto": "Integração sensorial, musicoterapia, terapia com animais ou TEACCH melhoram o desenvolvimento de crianças pequenas.",
+      "texto": "Integração sensorial, musicoterapia, terapia com animais ou TEACCH melhoram o desenvolvimento de crianças pequenas?",
       "selo": "insuficiente",
       "idade": "menores de 8 anos",
       "porque": "Não houve ensaios randomizados suficientes para calcular efeito.",
@@ -393,13 +494,20 @@
         "certeza": "muito_baixa",
         "direcao": "inconclusiva",
         "trechos_conferidos": 3
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Integração sensorial, musicoterapia, terapia com animais ou TEACCH melhoram o desenvolvimento de crianças pequenas.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     },
     {
       "id": "tecnologia",
       "tema": "Outras abordagens e segurança",
       "curta": "Intervenções com tecnologia",
-      "texto": "Intervenções com tecnologia (computador, tablet, robô) melhoram habilidades sociais e comportamento.",
+      "texto": "Intervenções com tecnologia (computador, tablet, robô) melhoram habilidades sociais e comportamento?",
       "selo": "insuficiente",
       "idade": "menores de 8 anos",
       "porque": "Os efeitos deixam de ser conclusivos sem os relatos de pais e professores, as tecnologias são muito diferentes entre si e a certeza é muito baixa.",
@@ -423,6 +531,11 @@
           "de": "promissor",
           "para": "insuficiente",
           "motivo": "Reavaliação com método formal: certeza muito baixa passa a ser \"Sem evidência suficiente\"."
+        },
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "Intervenções com tecnologia (computador, tablet, robô) melhoram habilidades sociais e comportamento.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
         }
       ]
     },
@@ -430,7 +543,7 @@
       "id": "seguranca",
       "tema": "Outras abordagens e segurança",
       "curta": "Segurança das intervenções",
-      "texto": "As intervenções precoces são livres de efeitos negativos.",
+      "texto": "Dá para afirmar que as intervenções precoces não têm efeitos negativos?",
       "selo": "insuficiente",
       "idade": "menores de 8 anos",
       "porque": "Quase ninguém mede isso direito. \"Nenhum efeito adverso relatado\" não é o mesmo que \"foi verificado e não houve\".",
@@ -449,7 +562,14 @@
         "certeza": "baixa",
         "direcao": "contra",
         "trechos_conferidos": 8
-      }
+      },
+      "historico": [
+        {
+          "data": "2026-12-02",
+          "texto_anterior": "As intervenções precoces são livres de efeitos negativos.",
+          "motivo": "Título passou a ser pergunta para não ser lido como fato."
+        }
+      ]
     }
   ]
 }

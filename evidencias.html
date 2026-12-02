@@ -45,7 +45,7 @@
 <main>
   <div class="abertura">
     <h1 id="titulo" tabindex="-1">O que tem evidência</h1>
-    <p class="linha-fina">Síntese sobre intervenções na infância, afirmação por afirmação.</p>
+    <p class="linha-fina">Perguntas sobre intervenções na infância, e até onde os estudos respondem.</p>
   </div>
   <div class="aviso"><p><strong id="cobertura">Síntese parcial.</strong> Os selos foram atribuídos por um assistente de IA seguindo <a href="metodo.html">estes critérios</a> e ainda não passaram por revisão de especialista. Os números são médias de grupos e não preveem o que vai acontecer com uma criança. Converse com a equipe que a acompanha.</p></div>
   <p class="mut">Como ler os números: quando não há unidade, é o tamanho do efeito padronizado. Em regra geral, perto de 0,2 é pequeno, 0,5 médio e 0,8 grande. O sinal indica a direção na escala usada.</p>
@@ -55,6 +55,14 @@
 <footer class="rodape"><div>Conteúdo informativo, em revisão. Não substitui avaliação nem acompanhamento profissional.</div></footer>
 <script type="module">
 import { el, medalha, NOMES } from './selos.js';
+const RESPOSTAS = {
+  consolidado: 'Sim, com boa certeza.',
+  promissor: 'Os estudos sugerem que sim, com pouca certeza.',
+  debate: 'Há bons estudos em lados opostos.',
+  consenso: 'Especialistas dizem que sim, mas faltam estudos fortes.',
+  insuficiente: 'Ainda não dá para saber.',
+  contra: 'Bons estudos indicam que não.',
+};
 const $ = id => document.getElementById(id);
 try {
   const [a, f] = await Promise.all(['catalogo/afirmacoes.json', 'catalogo/fontes.json']
@@ -62,7 +70,7 @@ try {
   const fontes = new Map(f.fontes.map(x => [x.id, x]));
   const usadas = new Set(a.afirmacoes.flatMap(x => x.fontes));
   $('cobertura').textContent = `Síntese parcial: baseada em ${usadas.size} das ${f.fontes.length} fontes do catálogo, as que foram lidas no texto completo.`;
-  $('conta').textContent = `${a.afirmacoes.length} afirmações avaliadas. Atualizado em ${a.atualizado_em.split('-').reverse().join('/')}.`;
+  $('conta').textContent = `${a.afirmacoes.length} perguntas avaliadas. Atualizado em ${a.atualizado_em.split('-').reverse().join('/')}.`;
   for (const [tema, itens] of Map.groupBy ? Map.groupBy(a.afirmacoes, x => x.tema) : agrupar(a.afirmacoes)) {
     const sec = el('section', '', 'grupo');
     sec.append(el('h2', tema), ...itens.map(x => item(x, fontes)));
@@ -98,8 +106,11 @@ function item(x, fontes) {
     const v = x.avaliacao;
     det.append(el('p', `Certeza (GRADE): ${v.certeza.replace('_', ' ')} · avaliado por ${v.modelo} em ${data(v.data)} · ${v.trechos_conferidos} trechos conferidos no texto`, 'mut'));
   }
-  art.append(medalha(x.selo), selo, el('h3', x.texto), el('p', x.porque), el('p', 'Idade estudada: ' + x.idade, 'mut'));
-  for (const m of x.historico ?? []) art.append(el('p', `Selo mudou em ${data(m.data)}: era "${NOMES[m.de]}". ${m.motivo}`, 'mut'));
+  art.append(medalha(x.selo), selo, el('h3', x.texto), el('p', 'Resposta até agora: ' + RESPOSTAS[x.selo], 'resposta'), el('p', x.porque), el('p', 'Idade estudada: ' + x.idade, 'mut'));
+  for (const m of x.historico ?? []) {
+    if (m.de) art.append(el('p', `Selo mudou em ${data(m.data)}: era "${NOMES[m.de]}". ${m.motivo}`, 'mut'));
+    else det.append(el('p', `Título mudou em ${data(m.data)}. Antes: "${m.texto_anterior}" ${m.motivo}`, 'mut'));
+  }
   art.append(det);
   return art;
 }

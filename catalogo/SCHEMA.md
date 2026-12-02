@@ -32,4 +32,4 @@ O nível descreve o **desenho**, não a verdade do achado. Revisões com baixa c
 Se `status_verificacao` ≠ `texto_lido`, o agente só pode afirmar o que está em `achados_via_busca` e deve sinalizar "resumo ainda não verificado no texto completo".
 
 ## Afirmações (`afirmacoes.json`)
-Cada item: `id`, `tema`, `curta`, `texto`, `selo` (`consolidado`, `promissor`, `debate`, `consenso`, `insuficiente`, `contra`), `idade`, `porque`, `numeros`, `ressalva`, `fontes` (ids de `fontes.json`) e `avaliado_em`. Selo só com fonte `texto_lido`.
+Cada item: `id`, `tema`, `curta`, `texto`, `selo` (`consolidado`, `promissor`, `debate`, `consenso`, `insuficiente`, `contra`), `idade`, `porque`, `numeros`, `ressalva`, `fontes` (ids de `fontes.json`) e `avaliado_em`. `texto` é sempre uma pergunta de sim ou não, e o selo mede o apoio à resposta "sim". Opcional: `historico`, com mudança de selo (`data`, `de`, `para`, `motivo`) ou de pergunta (`data`, `texto_anterior`, `motivo`). Selo só com fonte `texto_lido`.
