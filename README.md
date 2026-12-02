@@ -25,3 +25,6 @@ Projeto para reunir, classificar e explicar o que a ciência atual sabe sobre cu
 - `catalogo/SCHEMA.md` — campos e níveis de evidência
 - `catalogo/fontes.json` — fontes semente
 - `PROXIMOS-PASSOS.md` — verificação, lacunas, fases seguintes
+
+## Créditos
+- Botão sol/lua adaptado de [argyleink/gui-challenges](https://github.com/argyleink/gui-challenges/tree/main/theme-switch), licença Apache-2.0 (SVG e animação modificados).
