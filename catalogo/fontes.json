@@ -1,5 +1,5 @@
 {
-  "versao": "0.5",
+  "versao": "0.6",
   "criado_em": "2026-12-01",
   "aviso": "Ver status_verificacao de cada entrada: identificado_via_busca, pagina_lida, resumo_lido ou texto_lido.",
   "fontes": [
@@ -107,7 +107,7 @@
       "acesso": "aberto",
       "status_verificacao": "texto_lido",
       "achados_via_busca": "Meta-regressão com 144 estudos e 9.038 crianças (idade média 49 meses): horas por dia, duração e total de horas não mostraram associação positiva significativa com os efeitos em intervenções comportamentais, naturalistas, desenvolvimentais ou com tecnologia. Única associação significativa: duração maior com efeito menor em tecnologia, que os autores pedem para ler com cautela. Os autores concluem que não há evidência robusta de que intensificar aumente o benefício, e que isso não significa deixar a criança sem apoio.",
-      "limitacoes_conhecidas": "Não prova que a associação seja nula. Compara estudos diferentes entre si, não a mesma criança com mais ou menos horas; menos de dois terços dos estudos permitiram calcular horas diárias ou totais; horas de pais e de terapeutas somadas como iguais; mesma equipe e mesma base de estudos do Project AIM, portanto não é confirmação independente. Outras meta-análises, apoiadas em estudos quase experimentais, sugerem ganho com mais horas em intervenção comportamental (citadas pelo artigo, não lidas aqui).",
+      "limitacoes_conhecidas": "Não prova que a associação seja nula. Compara estudos diferentes entre si, não a mesma criança com mais ou menos horas; menos de dois terços dos estudos permitiram calcular horas diárias ou totais; horas de pais e de terapeutas somadas como iguais; mesma equipe e mesma base de estudos do Project AIM, portanto não é confirmação independente. Outras meta-análises, apoiadas em estudos quase experimentais, sugerem ganho com mais horas em intervenção comportamental (citadas pelo artigo, não lidas aqui). O artigo descreve o ensaio de 2021 como 2 anos de tratamento; o próprio ensaio relata 12 meses de tratamento e acompanhamento até 24 meses.",
       "verificar": [
         "material suplementar e figuras (não lidos)",
         "meta-análises que chegam a conclusão diferente"
@@ -939,18 +939,21 @@
         "esdm",
         "intervencao_precoce"
       ],
-      "faixa_etaria": "1-3",
+      "faixa_etaria": "1-2,5 (12 a 30 meses na entrada)",
       "idioma": "en",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057785/",
       "doi": "10.1016/j.jaac.2020.06.013",
       "pmid": "32853704",
       "acesso": "aberto",
-      "status_verificacao": "identificado_via_busca",
-      "achados_via_busca": "Conforme citado na meta-análise de 2024: ensaio randomizado que comparou 15 e 25 horas semanais, em intervenção comportamental intensiva ou modelo Denver, por 2 anos, sem diferença média significativa nos desfechos; cerca de 20 participantes por grupo.",
-      "limitacoes_conhecidas": "Ainda não lido; informação de segunda mão.",
+      "status_verificacao": "texto_lido",
+      "achados_via_busca": "Ensaio randomizado em 3 universidades dos EUA, avaliadores cegos: 87 crianças (idade média 23 meses) em ensino por tentativas discretas (EIBI) ou modelo Denver (ESDM), com 15 ou 25 horas semanais individuais programadas por 12 meses (entregues em média 12,4 e 20,8), orientação aos cuidadores duas vezes por mês e acompanhamento até 24 meses. Todos os grupos melhoraram. Nem o estilo nem a intensidade tiveram efeito geral em gravidade dos sintomas, linguagem expressiva, linguagem receptiva ou desenvolvimento não verbal. A gravidade inicial modificou o efeito da intensidade só na gravidade dos sintomas, de forma que variou entre os centros; em um deles 25 horas foi melhor.",
+      "limitacoes_conhecidas": "87 crianças, abaixo das 108 previstas no cálculo de poder; sem grupo sem intervenção, então a melhora não pode ser atribuída à terapia; excluídas crianças com quociente de desenvolvimento abaixo de 35, convulsões, prematuridade ou condições genéticas; os dois estilos incorporaram elementos um do outro conforme a gravidade; parte das medidas compostas vem de cuidadores, que sabiam do grupo; autores incluem desenvolvedor do ESDM e autor de manual de EIBI. Os autores dizem que o resultado não mostra que 12 a 15 horas bastam.",
       "verificar": [
-        "ler texto completo"
-      ]
+        "suplementos e figuras (não lidos)",
+        "comentário publicado na mesma edição (JAACAP 60(6):680-682, não lido)",
+        "replicações"
+      ],
+      "lido_em": "2026-12-02"
     }
   ]
 }
