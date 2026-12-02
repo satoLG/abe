@@ -5,33 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Autismo &amp; Ciência — catálogo de evidências</title>
-<style>
-  :root { --bg:#f7f7f5; --card:#fff; --fg:#1d2321; --mut:#5d6763; --line:#dfe3e0; --acc:#1f6f5c; --warn:#fff4d6; --warnfg:#5c4400; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#141816; --card:#1d2320; --fg:#e8ecea; --mut:#9ca8a3; --line:#2e3733; --acc:#6fcdb4; --warn:#3a2f0e; --warnfg:#f4dc93; }
-  }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui, sans-serif; }
-  main { max-width:820px; margin:0 auto; padding:32px 16px 64px; }
-  h1 { margin:0 0 4px; font-size:1.7rem; }
-  h2 { margin:0 0 4px; font-size:1.05rem; line-height:1.35; }
-  a { color:var(--acc); }
-  .mut { color:var(--mut); font-size:.9rem; }
-  .aviso { background:var(--warn); color:var(--warnfg); border-radius:8px; padding:12px 14px; margin:20px 0; }
-  .filtros { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
-  input, select { font:inherit; padding:9px 11px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--fg); }
-  input { flex:1 1 240px; }
-  article { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-top:12px; }
-  .tag { display:inline-block; border:1px solid var(--line); border-radius:99px; padding:1px 9px; margin:0 4px 4px 0; font-size:.78rem; color:var(--mut); }
-  .nivel { border-color:var(--acc); color:var(--acc); font-weight:600; }
-  article p { margin:8px 0 0; }
-</style>
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <main>
   <h1>Autismo &amp; Ciência</h1>
+  <nav><a href="entender.html">Entender o autismo</a><a href="./" aria-current="page">Catálogo de fontes</a></nav>
   <div class="mut">Catálogo de estudos, diretrizes e políticas sobre cuidados no autismo.</div>
-  <div class="aviso"><strong>Em construção.</strong> Os resumos vieram de resultados de busca e ainda não foram conferidos nos textos completos. Isto não é orientação clínica: converse com a equipe que acompanha a pessoa.</div>
+  <div class="aviso"><strong>Em construção.</strong> Veja em cada fonte o quanto foi lido: as marcadas como "não verificado" vieram só de resultados de busca. Isto não é orientação clínica: converse com a equipe que acompanha a pessoa.</div>
   <p class="mut">Níveis (descrevem o desenho do estudo, não a certeza do achado): A revisão sistemática ou diretriz · B ensaio clínico ou coorte · C observacional, vigilância ou consenso · D opinião · N/A política pública.</p>
   <div class="filtros">
     <input id="q" type="search" placeholder="Buscar (ex.: pais, ESDM, SUS)" aria-label="Buscar">
@@ -58,7 +39,7 @@ function card(f) {
   const tags = el('p');
   tags.append(el('span', 'Nível ' + f.nivel_evidencia, 'tag nivel'),
     el('span', 'idade: ' + f.faixa_etaria, 'tag'),
-    el('span', f.status_verificacao === 'texto_lido' ? 'texto lido' : 'não verificado', 'tag'),
+    el('span', ({texto_lido: 'texto lido', resumo_lido: 'resumo lido', pagina_lida: 'página lida'})[f.status_verificacao] || 'não verificado', 'tag'),
     ...f.temas.map(t => el('span', rotulo(t), 'tag')));
   a.append(h, meta, tags, el('p', f.achados_via_busca));
   if (f.limitacoes_conhecidas) a.append(el('p', 'Limitações: ' + f.limitacoes_conhecidas, 'mut'));

@@ -1,7 +1,7 @@
 {
-  "versao": "0.1",
+  "versao": "0.2",
   "criado_em": "2026-12-01",
-  "aviso": "Entradas identificadas via busca web (snippets/resumos). Nenhuma foi lida integralmente ainda. Ver status_verificacao.",
+  "aviso": "Ver status_verificacao de cada entrada: identificado_via_busca, pagina_lida, resumo_lido ou texto_lido.",
   "fontes": [
     {
       "id": "nice-cg170",
@@ -11,7 +11,12 @@
       "veiculo": "NICE guideline (atualizada 2021)",
       "tipo": "diretriz",
       "nivel_evidencia": "A",
-      "temas": ["intervencao_precoce", "manejo", "comorbidades", "familias"],
+      "temas": [
+        "intervencao_precoce",
+        "manejo",
+        "comorbidades",
+        "familias"
+      ],
       "faixa_etaria": "0-18",
       "idioma": "en",
       "url": "https://www.nice.org.uk/guidance/cg170",
@@ -21,7 +26,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Cobre nascimento até 19 anos; princípios de cuidado, famílias, intervenções para características centrais, comportamento desafiador, intervenções que não devem ser usadas, transição. NICE indicou em jul/2024 plano de atualizar recomendações sobre intervenções psicossociais.",
       "limitacoes_conhecidas": "Pode estar em atualização; checar status atual na página.",
-      "verificar": ["status da atualização psicossocial", "lista de 'não usar'"]
+      "verificar": [
+        "status da atualização psicossocial",
+        "lista de 'não usar'"
+      ]
     },
     {
       "id": "sandbank-2023-bmj-project-aim",
@@ -31,7 +39,11 @@
       "veiculo": "BMJ 383:e076733",
       "tipo": "meta_analise",
       "nivel_evidencia": "A",
-      "temas": ["intervencao_precoce", "qualidade_evidencia", "controversia"],
+      "temas": [
+        "intervencao_precoce",
+        "qualidade_evidencia",
+        "controversia"
+      ],
       "faixa_etaria": "0-8",
       "idioma": "en",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10644209",
@@ -41,7 +53,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Base de evidência quase dobrou em 4 anos. Entre ECRs, efeitos em características diagnósticas; resumos divergem sobre efeitos em cognição/linguagem/comunicação social (verificar). Muitos ECRs com risco de viés (placebo-by-proxy, detecção). Eventos adversos pouco monitorados. Autores enfatizam que isso não significa que intervenções sejam ineficazes.",
       "limitacoes_conhecidas": "Viés de publicação; cobre categorias principais de intervenção.",
-      "verificar": ["tamanhos de efeito e certeza GRADE por categoria", "resultado exato por desfecho nos ECRs"]
+      "verificar": [
+        "tamanhos de efeito e certeza GRADE por categoria",
+        "resultado exato por desfecho nos ECRs"
+      ]
     },
     {
       "id": "sandbank-2020-psych-bull-project-aim",
@@ -51,7 +66,11 @@
       "veiculo": "Psychological Bulletin 146(1):1-29",
       "tipo": "meta_analise",
       "nivel_evidencia": "A",
-      "temas": ["intervencao_precoce", "abordagem_naturalista", "controversia"],
+      "temas": [
+        "intervencao_precoce",
+        "abordagem_naturalista",
+        "controversia"
+      ],
       "faixa_etaria": "0-8",
       "idioma": "en",
       "url": "https://pubmed.ncbi.nlm.nih.gov/31763860/",
@@ -61,7 +80,9 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Limitando a ECRs, efeitos positivos aparecem para intervenções do tipo desenvolvimental e NDBI.",
       "limitacoes_conhecidas": "Substituída em parte pela atualização de 2023.",
-      "verificar": ["números por tipo de intervenção"]
+      "verificar": [
+        "números por tipo de intervenção"
+      ]
     },
     {
       "id": "sandbank-intensidade-horas",
@@ -71,7 +92,11 @@
       "veiculo": "não confirmado",
       "tipo": "meta_analise",
       "nivel_evidencia": "A",
-      "temas": ["intervencao_precoce", "intensidade", "controversia"],
+      "temas": [
+        "intervencao_precoce",
+        "intensidade",
+        "controversia"
+      ],
       "faixa_etaria": "0-8",
       "idioma": "en",
       "url": "https://njms.rutgers.edu/autismcenter/rcrc/documents/2024/Relevant%20Articles/Determining%20Associations%20Between%20Intervention%20Amount%20and%20Outcomes%20for%20Young%20Autistic%20Children.pdf",
@@ -81,7 +106,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Autores concluíram que os achados não sustentam que efeitos aumentem com mais horas semanais.",
       "limitacoes_conhecidas": "Ano e periódico não confirmados.",
-      "verificar": ["ano, periódico, DOI", "definição de 'intensidade' e limites do achado"]
+      "verificar": [
+        "ano, periódico, DOI",
+        "definição de 'intensidade' e limites do achado"
+      ]
     },
     {
       "id": "ncaep-2020-ebp",
@@ -91,7 +119,11 @@
       "veiculo": "NCAEP report; JADD doi 10.1007/s10803-020-04844-2",
       "tipo": "revisao_sistematica",
       "nivel_evidencia": "A",
-      "temas": ["praticas_baseadas_em_evidencia", "educacao", "todas_idades"],
+      "temas": [
+        "praticas_baseadas_em_evidencia",
+        "educacao",
+        "todas_idades"
+      ],
       "faixa_etaria": "0-22",
       "idioma": "en",
       "url": "https://ncaep.fpg.unc.edu/wp-content/uploads/EBP-Report-2020.pdf",
@@ -101,7 +133,11 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "972 artigos (1990-2017); 28 práticas focadas baseadas em evidência; 10 intervenções manualizadas. Recurso prático: AFIRM.",
       "limitacoes_conhecidas": "Critério de 'evidência' do NCAEP é baseado em número/qualidade de estudos de desenho único e grupo; difere de abordagens GRADE.",
-      "verificar": ["lista das 28 práticas", "lista das 10 manualizadas", "cobertura temporal (até 2017)"]
+      "verificar": [
+        "lista das 28 práticas",
+        "lista das 10 manualizadas",
+        "cobertura temporal (até 2017)"
+      ]
     },
     {
       "id": "cochrane-reichow-2018-eibi",
@@ -111,7 +147,11 @@
       "veiculo": "Cochrane Database Syst Rev CD009260",
       "tipo": "revisao_sistematica",
       "nivel_evidencia": "A",
-      "temas": ["aba", "intervencao_precoce", "controversia"],
+      "temas": [
+        "aba",
+        "intervencao_precoce",
+        "controversia"
+      ],
       "faixa_etaria": "0-6",
       "idioma": "en",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29742275/",
@@ -121,7 +161,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "5 estudos, apenas 1 ECR. Evidência fraca de benefício em comportamento adaptativo, QI e linguagem expressiva após ~2 anos; sem evidência de efeito em gravidade de sintomas; qualidade muito baixa.",
       "limitacoes_conhecidas": "Poucos estudos pequenos e de desenho subótimo.",
-      "verificar": ["número de participantes", "texto da conclusão dos autores"]
+      "verificar": [
+        "número de participantes",
+        "texto da conclusão dos autores"
+      ]
     },
     {
       "id": "cochrane-oono-2013-parent-mediated",
@@ -131,7 +174,10 @@
       "veiculo": "Cochrane Database Syst Rev CD009774",
       "tipo": "revisao_sistematica",
       "nivel_evidencia": "A",
-      "temas": ["treino_de_pais", "intervencao_precoce"],
+      "temas": [
+        "treino_de_pais",
+        "intervencao_precoce"
+      ],
       "faixa_etaria": "0-6",
       "idioma": "en",
       "url": "https://www.cochrane.org/evidence/CD009774_early-intervention-delivered-parents-young-children-autism-spectrum-disorders",
@@ -141,7 +187,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Só ECRs. Pouca evidência de ganhos em desfechos primários; alguma evidência em interação pais-criança e em compreensão de linguagem/redução de gravidade; efeito em estresse parental inconclusivo.",
       "limitacoes_conhecidas": "Revisão de 2013; há ECRs mais novos que não entram.",
-      "verificar": ["existe atualização?", "ECRs posteriores a 2013"]
+      "verificar": [
+        "existe atualização?",
+        "ECRs posteriores a 2013"
+      ]
     },
     {
       "id": "lancet-commission-2022",
@@ -151,7 +200,12 @@
       "veiculo": "The Lancet 399(10321):271-334",
       "tipo": "diretriz",
       "nivel_evidencia": "C",
-      "temas": ["cuidado_escalonado", "prioridades_pesquisa", "autismo_profundo", "controversia"],
+      "temas": [
+        "cuidado_escalonado",
+        "prioridades_pesquisa",
+        "autismo_profundo",
+        "controversia"
+      ],
       "faixa_etaria": "todas",
       "idioma": "en",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10388786",
@@ -161,7 +215,11 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Cuidado escalonado e personalizado; propõe 'profound autism' como termo administrativo (não subtipo diagnóstico); prioriza pesquisa clínica aplicada. Pesquisadores autistas criticaram a falta de citação de trabalhos sobre prioridades de pesquisa da comunidade autista.",
       "limitacoes_conhecidas": "Atribuição de autoria diverge entre resultados de busca; checar lista de autores.",
-      "verificar": ["autores corretos", "recomendações por faixa etária", "debate sobre 'profound autism'"]
+      "verificar": [
+        "autores corretos",
+        "recomendações por faixa etária",
+        "debate sobre 'profound autism'"
+      ]
     },
     {
       "id": "zwaigenbaum-2015-under3",
@@ -171,7 +229,10 @@
       "veiculo": "Pediatrics 136(Suppl 1):S60-S81",
       "tipo": "diretriz",
       "nivel_evidencia": "A",
-      "temas": ["intervencao_precoce", "pais"],
+      "temas": [
+        "intervencao_precoce",
+        "pais"
+      ],
       "faixa_etaria": "0-3",
       "idioma": "en",
       "url": "https://pubmed.ncbi.nlm.nih.gov/26430170/",
@@ -181,7 +242,9 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Revisão de literatura até dez/2013; identificou modelos abrangentes e direcionados com benefícios; seguimento de 8-12 semanas até 2 anos; papel central dos pais.",
       "limitacoes_conhecidas": "Literatura até 2013; anterior aos ECRs recentes.",
-      "verificar": ["lista de recomendações"]
+      "verificar": [
+        "lista de recomendações"
+      ]
     },
     {
       "id": "pickles-2016-pact",
@@ -191,7 +254,11 @@
       "veiculo": "The Lancet 388(10059):2501-09",
       "tipo": "ensaio_clinico",
       "nivel_evidencia": "B",
-      "temas": ["treino_de_pais", "intervencao_precoce", "seguimento_longo"],
+      "temas": [
+        "treino_de_pais",
+        "intervencao_precoce",
+        "seguimento_longo"
+      ],
       "faixa_etaria": "2-4 (seguimento até ~10)",
       "idioma": "en",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27793431/",
@@ -201,7 +268,9 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "121/152 reavaliados (~80%). Redução geral de gravidade de sintomas ao longo do estudo e seguimento (ES 0,55); ADOS no seguimento isolado sem diferença significativa; sem diferença em linguagem; melhor comunicação com os pais.",
       "limitacoes_conhecidas": "Foco em autismo grave em crianças pequenas; resultados podem diferir em quadros mais leves.",
-      "verificar": ["tabelas de desfechos secundários"]
+      "verificar": [
+        "tabelas de desfechos secundários"
+      ]
     },
     {
       "id": "dawson-2010-esdm",
@@ -211,7 +280,11 @@
       "veiculo": "Pediatrics",
       "tipo": "ensaio_clinico",
       "nivel_evidencia": "B",
-      "temas": ["esdm", "abordagem_desenvolvimental", "intervencao_precoce"],
+      "temas": [
+        "esdm",
+        "abordagem_desenvolvimental",
+        "intervencao_precoce"
+      ],
       "faixa_etaria": "1-4",
       "idioma": "en",
       "url": "https://pubmed.ncbi.nlm.nih.gov/19948568/",
@@ -221,7 +294,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Primeiro ECR do ESDM; melhora em cognição e comportamento adaptativo e redução de gravidade do diagnóstico; ~15 h/sem por terapeuta + ~16 h/sem por pais ao longo de 2 anos.",
       "limitacoes_conhecidas": "Amostra pequena (24 no grupo ESDM); resultados parcialmente replicados.",
-      "verificar": ["tamanho da amostra total", "limitações apontadas por revisões posteriores"]
+      "verificar": [
+        "tamanho da amostra total",
+        "limitações apontadas por revisões posteriores"
+      ]
     },
     {
       "id": "rogers-2019-esdm-multisite",
@@ -231,7 +307,10 @@
       "veiculo": "JAACAP",
       "tipo": "ensaio_clinico",
       "nivel_evidencia": "B",
-      "temas": ["esdm", "intervencao_precoce"],
+      "temas": [
+        "esdm",
+        "intervencao_precoce"
+      ],
       "faixa_etaria": "1-3",
       "idioma": "en",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7942523",
@@ -241,7 +320,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "118 crianças de 14-24 meses; ESDM vs. intervenção comunitária por 27 meses; replicação parcial dos achados de linguagem de Dawson 2010.",
       "limitacoes_conhecidas": "Replicação parcial, não total.",
-      "verificar": ["título exato e PMC correto (o link PMC7942523 veio de busca, pode ser outro artigo ESDM)", "desfechos por domínio"]
+      "verificar": [
+        "título exato e PMC correto (o link PMC7942523 veio de busca, pode ser outro artigo ESDM)",
+        "desfechos por domínio"
+      ]
     },
     {
       "id": "aap-2020-hyman",
@@ -251,7 +333,12 @@
       "veiculo": "Pediatrics 145(1):e20193447",
       "tipo": "diretriz",
       "nivel_evidencia": "A",
-      "temas": ["diagnostico", "triagem", "comorbidades", "manejo"],
+      "temas": [
+        "diagnostico",
+        "triagem",
+        "comorbidades",
+        "manejo"
+      ],
       "faixa_etaria": "0-18",
       "idioma": "en",
       "url": "https://pubmed.ncbi.nlm.nih.gov/31843864/",
@@ -261,7 +348,9 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Triagem específica para autismo aos 18 e 24 meses; atenção a TDAH, ansiedade, seletividade alimentar e sono; relatório AAP expira em 5 anos se não reafirmado.",
       "limitacoes_conhecidas": "Pode estar vencido/atualizado em 2025; verificar.",
-      "verificar": ["status de reafirmação ou revisão"]
+      "verificar": [
+        "status de reafirmação ou revisão"
+      ]
     },
     {
       "id": "cdc-addm-2022-mmwr",
@@ -271,7 +360,10 @@
       "veiculo": "MMWR Surveillance Summaries 74(2)",
       "tipo": "vigilancia",
       "nivel_evidencia": "C",
-      "temas": ["epidemiologia", "diagnostico_precoce"],
+      "temas": [
+        "epidemiologia",
+        "diagnostico_precoce"
+      ],
       "faixa_etaria": "4-8",
       "idioma": "en",
       "url": "https://www.cdc.gov/mmwr/volumes/74/ss/ss7402a1.htm",
@@ -281,7 +373,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "~1 em 31 crianças de 8 anos (3,2%) em 2022 nos 16 sites; mediana de idade do primeiro diagnóstico 47 meses; identificação até 48 meses ~1,7x maior para nascidos em 2018 vs 2014; meninos ~3,4x.",
       "limitacoes_conhecidas": "Rede ADDM não é amostra nacionalmente representativa; dados dos EUA.",
-      "verificar": ["números exatos no texto", "não extrapolar para o Brasil"]
+      "verificar": [
+        "números exatos no texto",
+        "não extrapolar para o Brasil"
+      ]
     },
     {
       "id": "landa-2022-estabilidade-diagnostica",
@@ -291,7 +386,11 @@
       "veiculo": "Frontiers in Psychiatry (doi 10.3389/fpsyt.2022.805686)",
       "tipo": "coorte",
       "nivel_evidencia": "B",
-      "temas": ["prognostico", "diagnostico", "trajetorias"],
+      "temas": [
+        "prognostico",
+        "diagnostico",
+        "trajetorias"
+      ],
       "faixa_etaria": "1-9",
       "idioma": "en",
       "url": "https://www.frontiersin.org/articles/10.3389/fpsyt.2022.805686/full",
@@ -301,7 +400,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Estabilidade do diagnóstico 63% -> 68% entre dois pontos; ~10% receberam o primeiro diagnóstico aos 5 ou 9 anos.",
       "limitacoes_conhecidas": "Coorte de irmãos/alta probabilidade; título exato não confirmado.",
-      "verificar": ["título exato", "o que 'estabilidade' mede"]
+      "verificar": [
+        "título exato",
+        "o que 'estabilidade' mede"
+      ]
     },
     {
       "id": "kasari-jasper-ecrs",
@@ -311,7 +413,11 @@
       "veiculo": "vários",
       "tipo": "ensaio_clinico",
       "nivel_evidencia": "B",
-      "temas": ["comunicacao", "minimamente_verbal", "abordagem_naturalista"],
+      "temas": [
+        "comunicacao",
+        "minimamente_verbal",
+        "abordagem_naturalista"
+      ],
       "faixa_etaria": "3-8",
       "idioma": "en",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4030683",
@@ -321,7 +427,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Crianças minimamente verbais em idade escolar podem ter ganhos rápidos de fala espontânea com JASPER+EMT (±dispositivo de fala). Em AIM-ASD (194 crianças, 5-8 anos), sem diferença em fala aos 16 semanas entre começar por DTT ou por JASP-EMT. ECR pré-escolar DTT vs JASPER com resultado de fala favorável ao DTT no seguimento (a confirmar).",
       "limitacoes_conhecidas": "Resultados mistos; dependem de idade e desenho.",
-      "verificar": ["separar cada ECR em entrada própria", "confirmar resultado pré-escolar DTT vs JASPER"]
+      "verificar": [
+        "separar cada ECR em entrada própria",
+        "confirmar resultado pré-escolar DTT vs JASPER"
+      ]
     },
     {
       "id": "aba-evidencia-fraca-2023-2025",
@@ -331,7 +440,11 @@
       "veiculo": "BMC Psychiatry 2023; s13034-025-00997-z (2025)",
       "tipo": "meta_analise",
       "nivel_evidencia": "A",
-      "temas": ["aba", "controversia", "qualidade_evidencia"],
+      "temas": [
+        "aba",
+        "controversia",
+        "qualidade_evidencia"
+      ],
       "faixa_etaria": "0-18",
       "idioma": "en",
       "url": "https://link.springer.com/article/10.1186/s13034-025-00997-z",
@@ -341,7 +454,11 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Revisão de 2025 relata achados inconsistentes, alto risco de viés na maioria dos estudos e qualidade de evidência baixa a muito baixa. Meta-análise de 2023 aponta baixa qualidade metodológica de vários estudos de ABA abrangente.",
       "limitacoes_conhecidas": "Detalhes não verificados.",
-      "verificar": ["autores/títulos exatos das duas revisões", "efeitos estimados", "critérios de inclusão"]
+      "verificar": [
+        "autores/títulos exatos das duas revisões",
+        "efeitos estimados",
+        "critérios de inclusão"
+      ]
     },
     {
       "id": "travers-tincani-2025-defesa-aba",
@@ -351,7 +468,11 @@
       "veiculo": "Perspectives on Behavior Science",
       "tipo": "comentario",
       "nivel_evidencia": "D",
-      "temas": ["aba", "controversia", "etica"],
+      "temas": [
+        "aba",
+        "controversia",
+        "etica"
+      ],
       "faixa_etaria": "todas",
       "idioma": "en",
       "url": null,
@@ -361,7 +482,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Argumenta que críticas à ABA se baseiam em mitos e que a literatura mostra que a ABA apoia autonomia e bem-estar; reconhece que valores de receptores e comunidades orientam metas.",
       "limitacoes_conhecidas": "Opinião de autores da própria área.",
-      "verificar": ["URL/DOI", "buscar crítica autista/neurodiversidade revisada por pares para equilibrar"]
+      "verificar": [
+        "URL/DOI",
+        "buscar crítica autista/neurodiversidade revisada por pares para equilibrar"
+      ]
     },
     {
       "id": "australia-guideline-2023-diagnostico",
@@ -371,7 +495,11 @@
       "veiculo": "Autism CRC / aprovada pelo NHMRC em 8/dez/2023",
       "tipo": "diretriz",
       "nivel_evidencia": "A",
-      "temas": ["diagnostico", "neuroafirmativo", "avaliacao_de_necessidades"],
+      "temas": [
+        "diagnostico",
+        "neuroafirmativo",
+        "avaliacao_de_necessidades"
+      ],
       "faixa_etaria": "todas",
       "idioma": "en",
       "url": "https://www.autismcrc.com.au/national-guideline",
@@ -381,7 +509,9 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "66 recomendações; grupo de desenvolvimento incluiu autistas e familiares; enfatiza abordagem baseada em forças, culturalmente sensível e neuroafirmativa; avaliação de necessidades + encaminhamento.",
       "limitacoes_conhecidas": "PDFs não abertos; acesso a avaliação oportuna segue limitado, segundo a própria diretriz.",
-      "verificar": ["recomendações para 0-5 anos"]
+      "verificar": [
+        "recomendações para 0-5 anos"
+      ]
     },
     {
       "id": "ms-2014-diretrizes-reabilitacao",
@@ -391,7 +521,11 @@
       "veiculo": "Série A. Normas e Manuais Técnicos",
       "tipo": "politica_publica",
       "nivel_evidencia": "N/A",
-      "temas": ["politica_br", "sus", "reabilitacao"],
+      "temas": [
+        "politica_br",
+        "sus",
+        "reabilitacao"
+      ],
       "faixa_etaria": "todas",
       "idioma": "pt",
       "url": "https://portaldeboaspraticas.iff.fiocruz.br/biblioteca/diretrizes-de-atencao-a-reabilitacao-da-pessoa-com-transtornos-do-espectro",
@@ -401,7 +535,9 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Orientações às equipes multiprofissionais do SUS (Rede de Cuidados à Pessoa com Deficiência). Estudo no SciELO (Fractal) indica diferenças de orientação teórica em relação à Linha de Cuidado de 2015.",
       "limitacoes_conhecidas": "Possivelmente superada por documentos de 2025/2026.",
-      "verificar": ["status vigente"]
+      "verificar": [
+        "status vigente"
+      ]
     },
     {
       "id": "ms-2015-linha-de-cuidado",
@@ -411,7 +547,11 @@
       "veiculo": "Biblioteca Virtual em Saúde",
       "tipo": "politica_publica",
       "nivel_evidencia": "N/A",
-      "temas": ["politica_br", "sus", "raps"],
+      "temas": [
+        "politica_br",
+        "sus",
+        "raps"
+      ],
       "faixa_etaria": "todas",
       "idioma": "pt",
       "url": "https://bvsms.saude.gov.br/bvs/publicacoes/linha_cuidado_atencao_pessoas_transtorno.pdf",
@@ -421,7 +561,10 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Voltada a gestores e profissionais da RAPS para ampliar acesso e qualidade do cuidado.",
       "limitacoes_conhecidas": "Possivelmente superada pela nova linha de cuidado lançada em set/2025.",
-      "verificar": ["status vigente", "comparar com versão 2025"]
+      "verificar": [
+        "status vigente",
+        "comparar com versão 2025"
+      ]
     },
     {
       "id": "ms-2025-2026-nova-linha-consulta",
@@ -431,7 +574,11 @@
       "veiculo": "gov.br/saude",
       "tipo": "politica_publica",
       "nivel_evidencia": "N/A",
-      "temas": ["politica_br", "sus", "ciclo_de_vida"],
+      "temas": [
+        "politica_br",
+        "sus",
+        "ciclo_de_vida"
+      ],
       "faixa_etaria": "todas",
       "idioma": "pt",
       "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/consultas-publicas/2026/consulta-publica-revisao-e-atualizacao-do-guia-de-cuidado-integral-as-pessoas-com-tea",
@@ -441,7 +588,336 @@
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Agência Brasil reportou lançamento de nova linha de cuidado em 18/set/2025; consulta pública em 2026 para atualizar o guia, ampliando a abordagem ao ciclo de vida e a articulação na RAS.",
       "limitacoes_conhecidas": "Estado atual da consulta (aberta/encerrada/publicada) não verificado.",
-      "verificar": ["estado atual", "conteúdo para 0-5 anos"]
+      "verificar": [
+        "estado atual",
+        "conteúdo para 0-5 anos"
+      ]
+    },
+    {
+      "id": "who-ficha-2025",
+      "titulo": "Autism (fact sheet)",
+      "autores": "OMS",
+      "ano": 2025,
+      "veiculo": "who.int",
+      "tipo": "politica_publica",
+      "nivel_evidencia": "N/A",
+      "temas": [
+        "beaba"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders",
+      "doi": null,
+      "pmid": null,
+      "acesso": "aberto",
+      "status_verificacao": "pagina_lida",
+      "achados_via_busca": "Definição, características, condições associadas, fatores de risco, vacinas, prevalência (1 em 127, 2021), intervenções e direitos.",
+      "limitacoes_conhecidas": "Texto de divulgação, não revisão sistemática.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "cdc-diagnostico-2025",
+      "titulo": "Clinical Testing and Diagnosis for ASD",
+      "autores": "CDC",
+      "ano": 2025,
+      "veiculo": "cdc.gov",
+      "tipo": "politica_publica",
+      "nivel_evidencia": "N/A",
+      "temas": [
+        "beaba",
+        "diagnostico"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://www.cdc.gov/autism/hcp/diagnosis/index.html",
+      "doi": null,
+      "pmid": null,
+      "acesso": "aberto",
+      "status_verificacao": "pagina_lida",
+      "achados_via_busca": "Reproduz critérios do DSM-5, três níveis de suporte, especificadores e nota sobre Asperger.",
+      "limitacoes_conhecidas": "Reprodução do DSM-5 pelo CDC.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "cdc-sinais-2024",
+      "titulo": "Signs and Symptoms of ASD",
+      "autores": "CDC",
+      "ano": 2024,
+      "veiculo": "cdc.gov",
+      "tipo": "politica_publica",
+      "nivel_evidencia": "N/A",
+      "temas": [
+        "beaba",
+        "diagnostico"
+      ],
+      "faixa_etaria": "0-5",
+      "idioma": "en",
+      "url": "https://www.cdc.gov/autism/signs-symptoms/index.html",
+      "doi": null,
+      "pmid": null,
+      "acesso": "aberto",
+      "status_verificacao": "pagina_lida",
+      "achados_via_busca": "Exemplos de sinais por idade e condições relacionadas.",
+      "limitacoes_conhecidas": "Exemplos, não critério diagnóstico.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "nimh-tea-2024",
+      "titulo": "Autism Spectrum Disorder",
+      "autores": "NIMH",
+      "ano": 2024,
+      "veiculo": "nimh.nih.gov",
+      "tipo": "politica_publica",
+      "nivel_evidencia": "N/A",
+      "temas": [
+        "beaba"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd",
+      "doi": null,
+      "pmid": null,
+      "acesso": "aberto",
+      "status_verificacao": "pagina_lida",
+      "achados_via_busca": "Definição geral; sintomas costumam aparecer nos dois primeiros anos.",
+      "limitacoes_conhecidas": "Página geral.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "bai-2019-herdabilidade",
+      "titulo": "Association of Genetic and Environmental Factors With Autism in a 5-Country Cohort",
+      "autores": "Bai et al.",
+      "ano": 2019,
+      "veiculo": "JAMA Psychiatry",
+      "tipo": "coorte",
+      "nivel_evidencia": "B",
+      "temas": [
+        "beaba",
+        "causas",
+        "genetica"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://doi.org/10.1001/jamapsychiatry.2019.1411",
+      "doi": "10.1001/jamapsychiatry.2019.1411",
+      "pmid": "31314057",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "2.001.631 pessoas, 22.156 com TEA; herdabilidade mediana 80,8% (países: 50,9% a 86,8%).",
+      "limitacoes_conhecidas": "Resumo não lista limitações.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "satterstrom-2020-exoma",
+      "titulo": "Large-Scale Exome Sequencing Study Implicates Both Developmental and Functional Changes in the Neurobiology of Autism",
+      "autores": "Satterstrom et al.",
+      "ano": 2020,
+      "veiculo": "Cell",
+      "tipo": "coorte",
+      "nivel_evidencia": "B",
+      "temas": [
+        "beaba",
+        "causas",
+        "genetica"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://doi.org/10.1016/j.cell.2019.12.036",
+      "doi": "10.1016/j.cell.2019.12.036",
+      "pmid": "31981491",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "35.584 amostras (11.986 com TEA); 102 genes de risco (FDR <= 0,1).",
+      "limitacoes_conhecidas": "Resumo não lista limitações.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "ahlqvist-2024-paracetamol",
+      "titulo": "Acetaminophen Use During Pregnancy and Children's Risk of Autism, ADHD, and Intellectual Disability",
+      "autores": "Ahlqvist et al.",
+      "ano": 2024,
+      "veiculo": "JAMA",
+      "tipo": "coorte",
+      "nivel_evidencia": "B",
+      "temas": [
+        "beaba",
+        "causas"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://doi.org/10.1001/jama.2024.3172",
+      "doi": "10.1001/jama.2024.3172",
+      "pmid": "38592388",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "2.480.797 crianças; autismo HR 1,05 sem controle de irmãos e 0,98 (0,93-1,04) com controle.",
+      "limitacoes_conhecidas": "Observacional.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "who-gacvs-2025",
+      "titulo": "WHO expert group's new analysis reaffirms there is no link between vaccines and autism",
+      "autores": "OMS / GACVS",
+      "ano": 2025,
+      "veiculo": "who.int",
+      "tipo": "politica_publica",
+      "nivel_evidencia": "N/A",
+      "temas": [
+        "beaba",
+        "vacinas"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://www.who.int/news/item/11-12-2025-who-expert-group-s-new-analysis-reaffirms-there-is-no-link-between-vaccines-and-autism",
+      "doi": null,
+      "pmid": null,
+      "acesso": "aberto",
+      "status_verificacao": "pagina_lida",
+      "achados_via_busca": "31 estudos primários (2010 a ago/2025); sem relação causal.",
+      "limitacoes_conhecidas": "Comunicado; análise completa não lida.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "cdc-vacinas-2026",
+      "titulo": "Autism and Vaccines",
+      "autores": "CDC",
+      "ano": 2026,
+      "veiculo": "cdc.gov",
+      "tipo": "politica_publica",
+      "nivel_evidencia": "N/A",
+      "temas": [
+        "beaba",
+        "vacinas",
+        "controversia"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://www.cdc.gov/vaccine-safety/about/autism.html",
+      "doi": null,
+      "pmid": null,
+      "acesso": "aberto",
+      "status_verificacao": "pagina_lida",
+      "achados_via_busca": "Afirma que \"vacinas não causam autismo\" não é baseado em evidência; anuncia avaliação do HHS.",
+      "limitacoes_conhecidas": "Conflita com a posição da OMS.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "hviid-2019-mmr",
+      "titulo": "Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study",
+      "autores": "Hviid et al.",
+      "ano": 2019,
+      "veiculo": "Annals of Internal Medicine",
+      "tipo": "coorte",
+      "nivel_evidencia": "B",
+      "temas": [
+        "beaba",
+        "vacinas"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://doi.org/10.7326/M18-2101",
+      "doi": "10.7326/M18-2101",
+      "pmid": "30831578",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "657.461 crianças; HR 0,93 (0,85-1,02).",
+      "limitacoes_conhecidas": "Sem revisão de prontuários individuais.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "taylor-2014-vacinas",
+      "titulo": "Vaccines are not associated with autism: an evidence-based meta-analysis",
+      "autores": "Taylor et al.",
+      "ano": 2014,
+      "veiculo": "Vaccine",
+      "tipo": "meta_analise",
+      "nivel_evidencia": "C",
+      "temas": [
+        "beaba",
+        "vacinas"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://doi.org/10.1016/j.vaccine.2014.04.085",
+      "doi": "10.1016/j.vaccine.2014.04.085",
+      "pmid": "24814559",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "Coortes (1.256.407) e caso-controle (9.920) sem associação entre vacinação e autismo.",
+      "limitacoes_conhecidas": "Estudos observacionais; busca até abril de 2014.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "cdc-dados-2025",
+      "titulo": "Data and Statistics on ASD",
+      "autores": "CDC",
+      "ano": 2025,
+      "veiculo": "cdc.gov",
+      "tipo": "vigilancia",
+      "nivel_evidencia": "C",
+      "temas": [
+        "beaba",
+        "epidemiologia"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://www.cdc.gov/autism/data-research/index.html",
+      "doi": null,
+      "pmid": null,
+      "acesso": "aberto",
+      "status_verificacao": "pagina_lida",
+      "achados_via_busca": "1 em 31 crianças de 8 anos (ADDM 2022, 16 locais).",
+      "limitacoes_conhecidas": "Dados dos EUA, rede não representativa.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "loomes-2017-proporcao-sexo",
+      "titulo": "What Is the Male-to-Female Ratio in Autism Spectrum Disorder? A Systematic Review and Meta-Analysis",
+      "autores": "Loomes, Hull, Mandy",
+      "ano": 2017,
+      "veiculo": "JAACAP",
+      "tipo": "meta_analise",
+      "nivel_evidencia": "C",
+      "temas": [
+        "beaba",
+        "epidemiologia"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://doi.org/10.1016/j.jaac.2017.03.013",
+      "doi": "10.1016/j.jaac.2017.03.013",
+      "pmid": "28545751",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "54 estudos; razão 4,2 geral e 3,32 nos de alta qualidade.",
+      "limitacoes_conhecidas": "Alta heterogeneidade (I2 90,9%).",
+      "verificar": [
+        "ler texto completo"
+      ]
     }
   ]
 }
