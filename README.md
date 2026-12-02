@@ -14,15 +14,17 @@ Projeto para reunir, classificar e explicar o que a ciência atual sabe sobre cu
 ## Fases
 | Fase | Entrega | Estado |
 |---|---|---|
-| 1 | Catálogo de fontes + esquema | **iniciado** (`catalogo/fontes.json`, 22 entradas semente) |
-| 2 | Verificação: ler texto/abstract completo de cada fonte, preencher resumo e limitações | pendente |
+| 1 | Catálogo de fontes + esquema | **iniciado** (`catalogo/fontes.json`, 35 entradas) |
+| 2 | Verificação: ler texto completo de cada fonte, preencher resumo e limitações | em andamento (4 lidas) |
 | 3 | Manual em camadas (pais / professores / profissionais) sobre o catálogo | pendente |
 | 4 | Ingestão (Europe PMC / PubMed OA) + RAG + agente com citações | pendente |
 | 5 | Evals: perguntas com gabarito, medir alucinação, citação correta, recusa | pendente |
 
 ## Estrutura
 - `index.html` — site estático que lê o catálogo (sem build, sem banco)
+- `evidencias.html` — síntese por afirmação, com selo (lê `catalogo/afirmacoes.json`)
 - `metodo.html` — critérios de certeza das afirmações
+- `selos.svg`, `selos.js` — medalhas dos selos
 - `catalogo/SCHEMA.md` — campos e níveis de evidência
 - `catalogo/fontes.json` — fontes semente
 - `PROXIMOS-PASSOS.md` — verificação, lacunas, fases seguintes

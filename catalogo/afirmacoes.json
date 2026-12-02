@@ -1,0 +1,193 @@
+{
+  "versao": "0.1",
+  "atualizado_em": "2026-12-02",
+  "afirmacoes": [
+    {
+      "id": "naturalistas-comunicacao",
+      "tema": "Brincadeira e rotina (naturalistas)",
+      "curta": "Naturalistas e comunicação social",
+      "texto": "Intervenções naturalistas (como o modelo Denver e o JASPER) melhoram a comunicação social de crianças pequenas.",
+      "selo": "promissor",
+      "idade": "menores de 8 anos",
+      "porque": "Vários ensaios randomizados apontam ganho pequeno, mas ele perde força quando se exclui quem avaliou sabendo o grupo da criança.",
+      "numeros": "Todos os ensaios: 0,35. Sem relato de pais e professores: 0,36. Só com baixo risco de viés de detecção: 0,11, sem diferença demonstrada.",
+      "ressalva": "É média de grupos. Não diz qual programa específico é melhor nem quantas horas.",
+      "fontes": [
+        "sandbank-2023-bmj-project-aim"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "naturalistas-caracteristicas",
+      "tema": "Brincadeira e rotina (naturalistas)",
+      "curta": "Naturalistas e características do autismo",
+      "texto": "Intervenções naturalistas reduzem um pouco a pontuação em testes que medem características do autismo.",
+      "selo": "promissor",
+      "idade": "menores de 8 anos",
+      "porque": "Foi o único efeito que resistiu ao filtro mais rigoroso, mas é pequeno, com margem de erro que quase encosta em zero e vem de uma única meta-análise.",
+      "numeros": "Com baixo risco de viés de detecção: 0,30 (IC 95% 0,03 a 0,57).",
+      "ressalva": "Os próprios autores questionam se \"pontuar menos\" é objetivo desejável: o teste também capta traços neutros ou positivos.",
+      "fontes": [
+        "sandbank-2023-bmj-project-aim"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "pais-interacao",
+      "tema": "Quando os pais aplicam",
+      "curta": "Pais e interação com a criança",
+      "texto": "Treinar os pais muda a forma de interagir: eles passam a acompanhar mais o foco da criança e há mais atenção compartilhada.",
+      "selo": "promissor",
+      "idade": "1 a 6 anos",
+      "porque": "Resultado consistente em ensaios randomizados, mas a certeza foi classificada como baixa, com poucos estudos.",
+      "numeros": "Sincronia dos pais: 0,90. Atenção compartilhada: 0,41. No PACT, a vantagem em sincronia desapareceu anos depois.",
+      "ressalva": "É o efeito mais próximo do que foi treinado. Não garante ganho geral no desenvolvimento.",
+      "fontes": [
+        "cochrane-oono-2013-parent-mediated",
+        "pickles-2016-pact",
+        "sandbank-2023-bmj-project-aim"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "pais-linguagem",
+      "tema": "Quando os pais aplicam",
+      "curta": "Pais e linguagem",
+      "texto": "Intervenções aplicadas pelos pais melhoram a linguagem da criança.",
+      "selo": "insuficiente",
+      "idade": "1 a 6 anos",
+      "porque": "Resultados inconclusivos: avaliações diretas não mostram diferença demonstrada; só parte dos relatos dos pais mostra ganho.",
+      "numeros": "Avaliação direta, expressão: 0,14; compreensão: 0,29 (ambas sem diferença demonstrada). PACT, 6 anos depois: 0,15, sem diferença.",
+      "ressalva": "Não significa que não ajuda: os estudos não conseguem responder.",
+      "fontes": [
+        "cochrane-oono-2013-parent-mediated",
+        "pickles-2016-pact"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "pact-longo-prazo",
+      "tema": "Quando os pais aplicam",
+      "curta": "PACT e efeito no longo prazo",
+      "texto": "Uma terapia específica mediada por pais (PACT) deixa efeito nas características do autismo anos depois.",
+      "selo": "promissor",
+      "idade": "início aos 2 a 4 anos",
+      "porque": "Ensaio grande para a área, com avaliador cego e acompanhamento longo, mas é um estudo só e ainda precisa ser repetido.",
+      "numeros": "No conjunto do período: 0,55 (IC 95% 0,14 a 0,91). Só no ponto final, cerca de 10 anos de idade: não conclusivo.",
+      "ressalva": "Estudou autismo \"nuclear\" no Reino Unido; não mostrou ganho de linguagem.",
+      "fontes": [
+        "pickles-2016-pact",
+        "cochrane-oono-2013-parent-mediated"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "pais-estresse",
+      "tema": "Quando os pais aplicam",
+      "curta": "Pais e estresse da família",
+      "texto": "Intervenções em que os pais participam reduzem o estresse deles.",
+      "selo": "insuficiente",
+      "idade": "até 6 anos",
+      "porque": "Pouquíssimos dados, sem diferença demonstrada.",
+      "numeros": "2 estudos, 55 crianças: -0,17.",
+      "ressalva": "Os revisores pedem que o estresse dos pais seja acompanhado durante a intervenção.",
+      "fontes": [
+        "cochrane-oono-2013-parent-mediated",
+        "cochrane-reichow-2018-eibi"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "eibi-desenvolvimento",
+      "tema": "Intervenção comportamental (inclui ABA)",
+      "curta": "ABA intensiva e desenvolvimento",
+      "texto": "A intervenção comportamental intensiva (ABA, mais de 24 h por semana) melhora comportamento adaptativo, QI e linguagem, comparada ao atendimento habitual.",
+      "selo": "promissor",
+      "idade": "menores de 6 anos",
+      "porque": "Resultados favoráveis, mas a certeza é baixa: só 1 dos 5 estudos é randomizado, amostras pequenas e alto risco de viés.",
+      "numeros": "Adaptativo: +9,6 pontos. QI: +15,4. Linguagem expressiva: 0,51; receptiva: 0,55. 219 crianças.",
+      "ressalva": "Não compara com outras intervenções ativas, como as naturalistas. Não diz que 24 h é melhor que menos horas.",
+      "fontes": [
+        "cochrane-reichow-2018-eibi"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "eibi-sintomas",
+      "tema": "Intervenção comportamental (inclui ABA)",
+      "curta": "ABA intensiva, sintomas e comportamento",
+      "texto": "A intervenção comportamental intensiva reduz a gravidade das características do autismo e os comportamentos problema.",
+      "selo": "insuficiente",
+      "idade": "menores de 6 anos",
+      "porque": "Dois estudos pequenos, certeza muito baixa, sem diferença demonstrada.",
+      "numeros": "Sintomas: -0,34 (81 crianças). Comportamento problema: -0,58 (67 crianças). As duas margens de erro incluem zero.",
+      "ressalva": "Não significa que não funciona; os dados não permitem concluir.",
+      "fontes": [
+        "cochrane-reichow-2018-eibi"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "comportamentais-socioemocional",
+      "tema": "Intervenção comportamental (inclui ABA)",
+      "curta": "Intervenções comportamentais e comportamento",
+      "texto": "Intervenções comportamentais, principalmente as focadas em um objetivo, melhoram o comportamento socioemocional ou desafiador.",
+      "selo": "promissor",
+      "idade": "menores de 8 anos",
+      "porque": "Há efeito em ensaios randomizados, puxado sobretudo por relatos de pais e professores que sabiam do tratamento.",
+      "numeros": "Todos os ensaios: 0,58 (IC 95% 0,11 a 1,06). Não foi possível estimar sem esses relatos.",
+      "ressalva": "Não responde sobre ABA intensiva e abrangente: quase não houve ensaio novo desse tipo.",
+      "fontes": [
+        "sandbank-2023-bmj-project-aim"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "outras-abordagens",
+      "tema": "Outras abordagens e segurança",
+      "curta": "Sensorial, música, animais e TEACCH",
+      "texto": "Integração sensorial, musicoterapia, terapia com animais ou TEACCH melhoram o desenvolvimento de crianças pequenas.",
+      "selo": "insuficiente",
+      "idade": "menores de 8 anos",
+      "porque": "Não houve ensaios randomizados suficientes para calcular efeito.",
+      "numeros": "Nenhuma estimativa possível.",
+      "ressalva": "Vale só para o que essa meta-análise reuniu até 2021.",
+      "fontes": [
+        "sandbank-2023-bmj-project-aim"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "tecnologia",
+      "tema": "Outras abordagens e segurança",
+      "curta": "Intervenções com tecnologia",
+      "texto": "Intervenções com tecnologia (computador, tablet, robô) melhoram habilidades sociais e comportamento.",
+      "selo": "promissor",
+      "idade": "menores de 8 anos",
+      "porque": "Efeitos aparecem em ensaios randomizados, mas deixam de ser conclusivos sem os relatos de pais e professores.",
+      "numeros": "Comunicação social: 0,33. Socioemocional: 0,57.",
+      "ressalva": "Ganhos em habilidades bem específicas.",
+      "fontes": [
+        "sandbank-2023-bmj-project-aim"
+      ],
+      "avaliado_em": "2026-12-02"
+    },
+    {
+      "id": "seguranca",
+      "tema": "Outras abordagens e segurança",
+      "curta": "Segurança das intervenções",
+      "texto": "As intervenções precoces são livres de efeitos negativos.",
+      "selo": "insuficiente",
+      "idade": "menores de 8 anos",
+      "porque": "Quase ninguém mede isso direito. \"Nenhum efeito adverso relatado\" não é o mesmo que \"foi verificado e não houve\".",
+      "numeros": "Só 10% dos relatos da meta-análise mencionam eventos adversos.",
+      "ressalva": "Observe sofrimento da criança e da família e converse com a equipe.",
+      "fontes": [
+        "sandbank-2023-bmj-project-aim",
+        "cochrane-reichow-2018-eibi",
+        "cochrane-oono-2013-parent-mediated"
+      ],
+      "avaliado_em": "2026-12-02"
+    }
+  ]
+}

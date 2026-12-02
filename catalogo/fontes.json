@@ -1,5 +1,5 @@
 {
-  "versao": "0.3",
+  "versao": "0.4",
   "criado_em": "2026-12-01",
   "aviso": "Ver status_verificacao de cada entrada: identificado_via_busca, pagina_lida, resumo_lido ou texto_lido.",
   "fontes": [
@@ -154,17 +154,18 @@
       ],
       "faixa_etaria": "0-6",
       "idioma": "en",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/29742275/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6494600/",
       "doi": null,
       "pmid": "29742275",
       "acesso": "aberto",
-      "status_verificacao": "identificado_via_busca",
-      "achados_via_busca": "5 estudos, apenas 1 ECR. Evidência fraca de benefício em comportamento adaptativo, QI e linguagem expressiva após ~2 anos; sem evidência de efeito em gravidade de sintomas; qualidade muito baixa.",
-      "limitacoes_conhecidas": "Poucos estudos pequenos e de desenho subótimo.",
+      "status_verificacao": "texto_lido",
+      "achados_via_busca": "Intervenção comportamental intensiva precoce (EIBI, baseada em ABA, mais de 24 h semanais por 2 a 3 anos) comparada ao atendimento habitual. 5 estudos (1 randomizado, 4 não randomizados), 219 crianças de 30 a 42 meses no início. Ganhos em comportamento adaptativo (+9,6 pontos), QI (+15,4), linguagem expressiva (0,51) e receptiva (0,55), com certeza baixa (GRADE). Gravidade dos sintomas e comportamento problema: sem diferença demonstrada, certeza muito baixa. Nenhum efeito adverso relatado nos estudos.",
+      "limitacoes_conhecidas": "Quase tudo não randomizado, em 4 estudos a preferência dos pais entrou na formação dos grupos e em 3 os grupos já diferiam no início; amostras pequenas; alto risco de viés de detecção em todos; sem dados de qualidade de vida. A seção de discussão cita \"evidência fraca\" para gravidade dos sintomas, mas os resultados não mostram diferença. Busca até agosto de 2017.",
       "verificar": [
-        "número de participantes",
-        "texto da conclusão dos autores"
-      ]
+        "apêndices e características detalhadas dos estudos (não lidos)",
+        "existe atualização posterior?"
+      ],
+      "lido_em": "2026-12-02"
     },
     {
       "id": "cochrane-oono-2013-parent-mediated",
@@ -184,13 +185,14 @@
       "doi": "10.1002/14651858.CD009774.pub2",
       "pmid": "23633377",
       "acesso": "aberto",
-      "status_verificacao": "identificado_via_busca",
-      "achados_via_busca": "Só ECRs. Pouca evidência de ganhos em desfechos primários; alguma evidência em interação pais-criança e em compreensão de linguagem/redução de gravidade; efeito em estresse parental inconclusivo.",
-      "limitacoes_conhecidas": "Revisão de 2013; há ECRs mais novos que não entram.",
+      "status_verificacao": "texto_lido",
+      "achados_via_busca": "17 ensaios randomizados, 919 crianças de 17 meses a 6 anos. Melhora clara na interação: sincronia dos pais (0,90) e atenção compartilhada (0,41). Menor gravidade das características do autismo (-0,30; 6 estudos, 316 crianças). Linguagem avaliada diretamente, comunicação adaptativa, comportamento adaptativo e estresse dos pais: sem diferença demonstrada. Compreensão de vocabulário relatada pelos pais melhorou. Certeza baixa (GRADE).",
+      "limitacoes_conhecidas": "Busca até agosto de 2012; intervenções e medidas muito diferentes entre si; só um estudo com baixo risco de viés em todos os domínios; a discussão é mais otimista sobre linguagem do que os números permitem.",
       "verificar": [
-        "existe atualização?",
-        "ECRs posteriores a 2013"
-      ]
+        "apêndices e características detalhadas dos estudos (não lidos)",
+        "revisão mais recente sobre intervenção mediada por pais"
+      ],
+      "lido_em": "2026-12-02"
     },
     {
       "id": "lancet-commission-2022",
@@ -261,16 +263,18 @@
       ],
       "faixa_etaria": "2-4 (seguimento até ~10)",
       "idioma": "en",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/27793431/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5121131/",
       "doi": "10.1016/S0140-6736(16)31229-6",
       "pmid": "27793431",
       "acesso": "aberto",
-      "status_verificacao": "identificado_via_busca",
-      "achados_via_busca": "121/152 reavaliados (~80%). Redução geral de gravidade de sintomas ao longo do estudo e seguimento (ES 0,55); ADOS no seguimento isolado sem diferença significativa; sem diferença em linguagem; melhor comunicação com os pais.",
-      "limitacoes_conhecidas": "Foco em autismo grave em crianças pequenas; resultados podem diferir em quadros mais leves.",
+      "status_verificacao": "texto_lido",
+      "achados_via_busca": "Ensaio randomizado com 152 crianças de 2 a 4 anos com autismo \"nuclear\". Terapia mediada pelos pais (12 sessões de 2 h em 6 meses, depois apoio mensal por 6 meses, mais 20 a 30 min diários em casa). Reavaliação de 121 (80%) cerca de 6 anos após o fim. Sintomas (ADOS, avaliador cego): menor gravidade no conjunto do período (0,55; IC 95% 0,14 a 0,91); só no seguimento a diferença não foi conclusiva (0,70; -0,05 a 1,47). Linguagem sem diferença. Iniciativas de comunicação da criança melhores no conjunto do período. Sincronia dos pais igualou-se à do grupo controle no seguimento.",
+      "limitacoes_conhecidas": "Um único ensaio, no Reino Unido; só autismo \"nuclear\", excluídas crianças com idade não verbal até 12 meses; relatos dos pais não cegos; grupos acompanhados diferiam em escolaridade dos pais (ajustado na análise).",
       "verificar": [
-        "tabelas de desfechos secundários"
-      ]
+        "apêndice (não lido)",
+        "replicações independentes"
+      ],
+      "lido_em": "2026-12-02"
     },
     {
       "id": "dawson-2010-esdm",

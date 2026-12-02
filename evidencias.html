@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>O que tem evidência | ABE</title>
+<meta name="color-scheme" content="light dark">
+<script>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}</script>
+<script src="tema.js" type="module"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular escondido" href="#titulo">Pular para o conteúdo</a>
+<header class="topo"><div>
+  <a class="marca" href="./"><img src="icone.svg" alt="" width="40" height="40"><span><b>ABE</b> <small>Autismo Baseado em Evidências</small></span></a>
+  <nav aria-label="Principal"><ul>
+    <li><a href="entender.html">Entender o autismo</a></li>
+    <li><a href="evidencias.html" aria-current="page">O que tem evidência</a></li>
+    <li><a href="./">Catálogo de fontes</a></li>
+    <li><a href="metodo.html">Como classificamos</a></li>
+  </ul></nav>
+  <button type="button" class="tema">
+    <span class="escondido para-escuro">Mudar para tema escuro</span>
+    <span class="escondido para-claro">Mudar para tema claro</span>
+    <svg aria-hidden="true" viewBox="0 0 24 24">
+      <mask class="lua" id="mascara-lua">
+        <rect x="0" y="0" width="100%" height="100%" fill="white"/>
+        <circle cx="24" cy="10" r="6" fill="black"/>
+      </mask>
+      <circle class="sol" cx="12" cy="12" r="6" mask="url(#mascara-lua)"/>
+      <g class="raios">
+        <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+        <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+      </g>
+    </svg>
+  </button>
+</div></header>
+<main>
+  <div class="abertura">
+    <h1 id="titulo" tabindex="-1">O que tem evidência</h1>
+    <p class="linha-fina">Síntese sobre intervenções na infância, afirmação por afirmação.</p>
+  </div>
+  <div class="aviso"><p><strong id="cobertura">Síntese parcial.</strong> Os selos foram atribuídos por um assistente de IA seguindo <a href="metodo.html">estes critérios</a> e ainda não passaram por revisão de especialista. Os números são médias de grupos e não preveem o que vai acontecer com uma criança. Converse com a equipe que a acompanha.</p></div>
+  <p class="mut">Como ler os números: quando não há unidade, é o tamanho do efeito padronizado. Em regra geral, perto de 0,2 é pequeno, 0,5 médio e 0,8 grande. O sinal indica a direção na escala usada.</p>
+  <p id="conta" class="mut" role="status">Carregando…</p>
+  <div id="lista"></div>
+</main>
+<footer class="rodape"><div>Conteúdo informativo, em revisão. Não substitui avaliação nem acompanhamento profissional.</div></footer>
+<script type="module">
+import { el, medalha, NOMES } from './selos.js';
+const $ = id => document.getElementById(id);
+try {
+  const [a, f] = await Promise.all(['catalogo/afirmacoes.json', 'catalogo/fontes.json']
+    .map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
+  const fontes = new Map(f.fontes.map(x => [x.id, x]));
+  const usadas = new Set(a.afirmacoes.flatMap(x => x.fontes));
+  $('cobertura').textContent = `Síntese parcial: baseada em ${usadas.size} das ${f.fontes.length} fontes do catálogo, as que foram lidas no texto completo.`;
+  $('conta').textContent = `${a.afirmacoes.length} afirmações avaliadas. Atualizado em ${a.atualizado_em.split('-').reverse().join('/')}.`;
+  for (const [tema, itens] of Map.groupBy ? Map.groupBy(a.afirmacoes, x => x.tema) : agrupar(a.afirmacoes)) {
+    const sec = el('section', '', 'grupo');
+    sec.append(el('h2', tema), ...itens.map(x => item(x, fontes)));
+    $('lista').append(sec);
+  }
+  if (location.hash) location.replace(location.hash);
+} catch {
+  $('conta').textContent = 'Não foi possível carregar a síntese.';
+}
+function agrupar(lista) {
+  const m = new Map();
+  for (const x of lista) m.set(x.tema, [...(m.get(x.tema) ?? []), x]);
+  return m;
+}
+function item(x, fontes) {
+  const art = el('article', '', 'afirmacao selo-' + x.selo);
+  art.id = x.id;
+  const selo = el('p', NOMES[x.selo], 'selo-nome');
+  const det = el('details');
+  const ul = el('ul');
+  for (const id of x.fontes) {
+    const li = el('li');
+    const link = el('a', fontes.get(id)?.titulo ?? id);
+    link.href = './#' + id;
+    li.append(link, ` (${fontes.get(id)?.ano ?? 's/d'})`);
+    ul.append(li);
+  }
+  det.append(el('summary', 'Números, ressalvas e fontes'), el('p', x.numeros), el('p', 'O que isto não diz: ' + x.ressalva), ul);
+  art.append(medalha(x.selo), selo, el('h3', x.texto), el('p', x.porque), el('p', 'Idade estudada: ' + x.idade, 'mut'), det);
+  return art;
+}
+</script>
+</body>
+</html>
