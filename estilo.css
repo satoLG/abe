@@ -40,6 +40,28 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+
+/* Barra de rolagem: fina, sem trilho, na cor do tema (guias de barra de rolagem, Modern Web Guidance) */
+:root { --barra: var(--suave); }
+@supports (color: color-mix(in srgb, red 50%, blue)) {
+  :root { --barra: color-mix(in srgb, var(--suave) 75%, var(--papel)); }
+}
+@media (prefers-contrast: more) { :root { --barra: var(--tinta); } }
+:root { scrollbar-color: var(--barra) transparent; }
+* { scrollbar-width: thin; }
+/* Com mouse, onde o navegador permite desenhar a barra: só a pastilha, sem setas nem fundo.
+   As propriedades padrão voltam a "auto" porque, se definidas, desligam os pseudo-elementos. */
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  @supports selector(::-webkit-scrollbar) {
+    :root { scrollbar-color: auto; }
+    * { scrollbar-width: auto; }
+    ::-webkit-scrollbar { inline-size: 12px; block-size: 12px; background: transparent; }
+    ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+    ::-webkit-scrollbar-button { display: none; }
+    ::-webkit-scrollbar-thumb { min-block-size: 3rem; background-color: var(--barra); background-clip: content-box; border: 3px solid transparent; border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover, ::-webkit-scrollbar-thumb:active { background-color: var(--marca); border-width: 2px; }
+  }
+}
 body {
   margin: 0;
   background: var(--papel);
