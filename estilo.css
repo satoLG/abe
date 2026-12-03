@@ -373,48 +373,64 @@ dialog h1 { font-size: 1.4rem; }
 .atalhos span { display: block; color: var(--suave); font-size: 0.95rem; }
 .atalhos a:hover strong { text-decoration: underline; }
 
-/* Ilustração do menino lendo (feita para o ABE). Fundo em degradê da cor do papel, para se misturar ao site. */
-.heroi { margin: 0 auto 1rem; max-inline-size: min(25rem, 88vw); }
+/* Ilustração do menino lendo, em estilo guache (feita para o ABE).
+   Textura por filtros SVG nos grupos parados; o que se mexe usa filtro leve ou nenhum, para não pesar no celular. */
+.heroi { position: relative; margin: 0 auto 1rem; max-inline-size: min(26rem, 90vw); will-change: transform; }
+/* duas camadas: a pintura parada é desenhada uma vez; só a camada de cima (olhos, página, colar) se mexe */
+.leitor { will-change: transform; }
+.leitor-vivo { position: absolute; inset: 0; }
 .leitor { display: block; inline-size: 100%; block-size: auto; overflow: visible; }
 .leitor * { transform-box: fill-box; transform-origin: center; }
 .leitor {
-  --pele: #f2c6a0; --pele-sombra: #e2a982; --contorno: #3d2c22; --cabelo: #4a3122; --camiseta: #e07a4f;
-  --calca: #2f5f8f; --tenis: #d7392f; --pagina: #fffaf0; --capa: #8a3d1f; --peca: #2566b8;
+  --pele: #eab892; --pele-sombra: #cf8e6b; --cabelo: #5a3a28; --cabelo-luz: #85593c;
+  --camiseta: #d0704a; --camiseta-sombra: #a9543a; --calca: #5f819f; --calca-sombra: #47667f;
+  --tenis: #b94c34; --capa: #2f6a68; --pagina: #f6ecd6; --dobra: #e2d2b0; --peca: #3d6fb0;
+  --aguada: #ead6b2;
 }
-.halo-cor { stop-color: var(--papel-2); }
-.sombra { fill: var(--tinta); opacity: 0.08; }
-.leitor :is(.pele, .camiseta, .calca, .capa, .pagina, .cabelo, .tenis ellipse, .peca path) { stroke: var(--contorno); stroke-width: 3; stroke-linejoin: round; }
+@supports (color: light-dark(white, black)) { .leitor { --aguada: light-dark(#ead6b2, #3a2f24); } }
+.aguada-1 { fill: var(--papel-2); }
+.aguada-2 { fill: var(--aguada); opacity: 0.85; }
+.chao { fill: var(--tinta); opacity: 0.1; }
 .pele { fill: var(--pele); }
+.pele-sombra { fill: var(--pele-sombra); }
+.pele-sombra.suave { opacity: 0.45; }
+.orelha { fill: var(--pele-sombra); opacity: 0.6; }
+.bochecha { fill: #e7836f; opacity: 0.45; }
 .cabelo { fill: var(--cabelo); }
-.topete { fill: none; stroke: var(--cabelo); stroke-width: 5; stroke-linecap: round; }
+.mecha { fill: none; stroke: var(--cabelo-luz); stroke-width: 4; stroke-linecap: round; }
+.topete { fill: none; stroke: var(--cabelo); stroke-width: 6; stroke-linecap: round; }
+.sobrancelha { fill: none; stroke: var(--cabelo); stroke-width: 3.5; stroke-linecap: round; }
+.boca { fill: none; stroke: #8c4a3c; stroke-width: 3.2; stroke-linecap: round; }
+.olhos ellipse { fill: #3a2a22; }
+.brilho-olho { fill: #fff8ec; }
 .camiseta { fill: var(--camiseta); }
-.calca { fill: var(--calca); }
-.calca-dobra { fill: none; stroke: var(--contorno); stroke-width: 2; opacity: 0.35; stroke-linecap: round; }
-.tenis ellipse { fill: var(--tenis); }
-.sola { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; opacity: 0.8; }
+.camiseta-sombra { fill: var(--camiseta-sombra); }
 .braco { fill: none; stroke: var(--camiseta); stroke-width: 20; stroke-linecap: round; }
-.cordao { fill: none; stroke: var(--contorno); stroke-width: 2.2; stroke-linecap: round; }
-.peca path { fill: var(--peca); stroke-width: 2.2; }
-.olhos ellipse { fill: var(--contorno); }
-.brilho-olho { fill: #fff; }
-.sobrancelha, .boca { fill: none; stroke: var(--contorno); stroke-width: 3; stroke-linecap: round; }
-.bochecha { fill: #f08f7f; opacity: 0.55; }
+.calca { fill: var(--calca); }
+.calca-sombra { fill: var(--calca-sombra); }
+.tenis { fill: var(--tenis); }
+.tenis-luz { fill: #e0876b; opacity: 0.8; }
+.cordao { fill: none; stroke: #6b4a32; stroke-width: 2.2; stroke-linecap: round; }
+.peca path { fill: var(--peca); }
+.peca .peca-luz { fill: none; stroke: #8fb4e3; stroke-width: 2; stroke-linecap: round; }
 .capa { fill: var(--capa); }
-.pagina { fill: var(--pagina); stroke-width: 2.5; }
-.linhas { fill: none; stroke: #cdbfa3; stroke-width: 2; stroke-linecap: round; }
-.lombada { stroke: var(--contorno); stroke-width: 2.5; }
-.mao { stroke-width: 2.5; }
-.ideia { fill: var(--marca); opacity: 0; }
-text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 18px; }
-.i2, .i4 { fill: var(--selo-promissor); }
+.pagina { fill: var(--pagina); }
+.dobra { fill: var(--dobra); opacity: 0.8; }
+.linhas { fill: none; stroke: #c4b08c; stroke-width: 2.2; stroke-linecap: round; }
+.ideia { fill: #e0a83a; opacity: 0; }
+text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 18px; fill: var(--marca); }
+.i2 { fill: #6fa3c9; }
+.i4 { fill: #d9705a; }
+.grao-papel { mix-blend-mode: multiply; opacity: 0.35; pointer-events: none; }
+@media (prefers-color-scheme: dark) { :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .grao-papel { mix-blend-mode: soft-light; opacity: 0.5; } }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .grao-papel { mix-blend-mode: soft-light; opacity: 0.5; }
 
-/* Entrada: a ilustração surge com uma mola; depois o livro e o colar, um de cada vez. */
-@keyframes surgir { from { scale: 0.6; } to { scale: 1; } }
+/* Entrada: a pintura se espalha a partir do livro, com uma mola leve; depois livro e colar. */
+@keyframes pintar { from { clip-path: circle(0% at 50% 72%); } to { clip-path: circle(75% at 50% 55%); } }
+@keyframes surgir { from { scale: 0.92; } to { scale: 1; } }
 @keyframes aparecer { from { opacity: 0; } to { opacity: 1; } }
 @keyframes saltar { from { scale: 0.3; opacity: 0; } 40% { opacity: 1; } to { scale: 1; opacity: 1; } }
-/* vida depois da entrada */
 @keyframes piscar { 0%, 92%, 100% { scale: 1 1; } 95% { scale: 1 0.1; } }
-@keyframes balancar-cabeca { 0%, 100% { rotate: -2deg; } 50% { rotate: 2.5deg; } }
 @keyframes balancar-peca { 0%, 100% { rotate: -7deg; } 50% { rotate: 7deg; } }
 @keyframes virar-pagina { 0%, 62% { scale: 1 1; opacity: 1; } 78% { scale: -1 1; opacity: 1; } 84%, 100% { scale: -1 1; opacity: 0; } }
 @keyframes subir-ideia { 0% { opacity: 0; translate: 0 0; scale: 0.4; } 20% { opacity: 1; scale: 1; } 100% { opacity: 0; translate: var(--dx, 0) -70px; scale: 0.8; rotate: var(--giro, 0deg); } }
@@ -422,21 +438,19 @@ text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-siz
 .heroi { animation: aparecer 0.5s ease-out both; }
 @media (prefers-reduced-motion: no-preference) {
   .heroi {
-    --mola: linear(0, 0.016 0.5%, 0.06 1%, 0.226 2%, 1.116 5.4%, 1.375 6.6%, 1.527 7.7%, 1.565 8.2%, 1.585 8.8%, 1.581 9.3%, 1.559 9.8%, 1.458 10.9%, 0.937 14.3%, 0.784 15.5%, 0.693 16.6%, 0.67 17.1%, 0.657 17.7%, 0.671 18.7%, 0.729 19.8%, 1.042 23.3%, 1.13 24.5%, 1.182 25.6%, 1.201 26.7%, 1.192 27.7%, 1.156 28.8%, 0.977 32.2%, 0.925 33.4%, 0.894 34.5%, 0.882 35.6%, 0.887 36.6%, 0.907 37.7%, 1.045 42.4%, 1.069 44.5%, 1.059 46.3%, 0.979 50.9%, 0.96 53.4%, 0.966 55.3%, 1.013 59.9%, 1.024 62.3%, 0.986 71.2%, 1.008 79.9%, 0.995 88.9%, 1);
-    animation: aparecer 0.45s ease-out both, surgir 1.6s ease-out both;
-    animation-timing-function: ease-out, var(--mola);
+    --mola: linear(0, 0.226 2%, 1.116 5.4%, 1.527 7.7%, 1.585 8.8%, 1.458 10.9%, 0.937 14.3%, 0.693 16.6%, 0.657 17.7%, 0.729 19.8%, 1.042 23.3%, 1.182 25.6%, 1.201 26.7%, 1.156 28.8%, 0.977 32.2%, 0.894 34.5%, 0.887 36.6%, 1.045 42.4%, 1.069 44.5%, 0.979 50.9%, 0.96 53.4%, 1.013 59.9%, 1.024 62.3%, 0.986 71.2%, 1.008 79.9%, 1);
+    animation: pintar 1.3s cubic-bezier(0.22, 0.8, 0.3, 1) both, surgir 1.8s ease-out both;
+    animation-timing-function: cubic-bezier(0.22, 0.8, 0.3, 1), var(--mola);
   }
-  .livro { animation: saltar 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 0.35s both; }
-  .peca { transform-origin: top; animation: saltar 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.6s both, balancar-peca 3.2s ease-in-out 1.2s infinite; }
-  .cabeca { transform-origin: 50% 92%; animation: balancar-cabeca 5s ease-in-out 1s infinite; }
-  .olhos { animation: piscar 4.5s ease-in-out 1.6s infinite; }
-  .pagina-vira { transform-origin: left center; animation: virar-pagina 6s ease-in-out 2s infinite; }
+  .peca { transform-origin: top; animation: saltar 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.8s both, balancar-peca 3.4s ease-in-out 1.4s infinite; }
+  .olhos { animation: piscar 4.5s ease-in-out 1.8s infinite; }
+  .pagina-vira { transform-origin: left center; animation: virar-pagina 6s ease-in-out 2.2s infinite; }
   .ideia { animation: subir-ideia 4.2s ease-out infinite; }
-  .i1 { --dx: -18px; --giro: -30deg; animation-delay: 1.4s; }
-  .i2 { --dx: 16px; --giro: 40deg; animation-delay: 2.3s; }
-  .i3 { --dx: -4px; animation-delay: 3.1s; }
-  .i4 { --dx: 10px; animation-delay: 4s; }
-  .i5 { --dx: -12px; animation-delay: 4.8s; }
+  .i1 { --dx: -18px; --giro: -30deg; animation-delay: 1.6s; }
+  .i2 { --dx: 16px; --giro: 40deg; animation-delay: 2.5s; }
+  .i3 { --dx: -4px; animation-delay: 3.3s; }
+  .i4 { --dx: 10px; animation-delay: 4.2s; }
+  .i5 { --dx: -12px; animation-delay: 5s; }
 }
 @media (prefers-reduced-motion: reduce) { .i3 { opacity: 0.8; } }
 @media (forced-colors: active) { .leitor { forced-color-adjust: none; } }

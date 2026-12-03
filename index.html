@@ -58,68 +58,111 @@
 <main class="home">
   <figure class="heroi">
     <svg class="leitor" viewBox="0 0 360 330" role="img" aria-labelledby="leitor-desc">
-      <title id="leitor-desc">Ilustração: um menino com um colar de peça de quebra-cabeça, sentado, lendo um livro.</title>
+      <title id="leitor-desc">Ilustração em estilo de pintura: um menino com um colar de peça de quebra-cabeça, sentado, lendo um livro.</title>
       <defs>
-        <radialGradient id="halo" cx="50%" cy="52%" r="50%">
-          <stop class="halo-cor" offset="0" stop-opacity="1"/>
-          <stop class="halo-cor" offset="0.6" stop-opacity="0.75"/>
-          <stop class="halo-cor" offset="1" stop-opacity="0"/>
+        <!-- Guache: borda tremida de pincel, pigmento irregular e borda seca. Aplicado em grupos parados. -->
+        <filter id="guache" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="ondas"/>
+          <feDisplacementMap in="SourceGraphic" in2="ondas" scale="5" xChannelSelector="R" yChannelSelector="G" result="forma"/>
+          <feTurbulence type="fractalNoise" baseFrequency="0.018 0.07" numOctaves="3" seed="9" result="manchas"/>
+          <feColorMatrix in="manchas" type="matrix" values="0.45 0 0 0 0.7  0.45 0 0 0 0.7  0.45 0 0 0 0.7  0 0 0 0 1" result="tom"/>
+          <feBlend in="forma" in2="tom" mode="multiply" result="mistura"/>
+          <feComposite in="mistura" in2="forma" operator="in" result="pintado"/>
+          <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="1" seed="2" result="grao"/>
+          <feColorMatrix in="grao" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 7 -2.8" result="falhas"/>
+          <feComposite in="pintado" in2="falhas" operator="in" result="seco"/>
+          <feMorphology in="pintado" operator="erode" radius="1.4" result="miolo"/>
+          <feMerge><feMergeNode in="seco"/><feMergeNode in="miolo"/></feMerge>
+        </filter>
+        <!-- versão leve, para o que se mexe -->
+        <filter id="guache-leve" x="-15%" y="-15%" width="130%" height="130%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="7" result="ondas"/>
+          <feDisplacementMap in="SourceGraphic" in2="ondas" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+        <!-- aguada do fundo: borda bem solta -->
+        <filter id="aguada" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="21" result="ondas"/>
+          <feDisplacementMap in="SourceGraphic" in2="ondas" scale="26" xChannelSelector="R" yChannelSelector="G" result="forma"/>
+          <feTurbulence type="fractalNoise" baseFrequency="0.01 0.04" numOctaves="3" seed="5" result="manchas"/>
+          <feColorMatrix in="manchas" type="matrix" values="0.4 0 0 0 0.75  0.4 0 0 0 0.75  0.4 0 0 0 0.75  0 0 0 0 1" result="tom"/>
+          <feBlend in="forma" in2="tom" mode="multiply" result="mistura"/>
+          <feComposite in="mistura" in2="forma" operator="in"/>
+        </filter>
+        <!-- grão do papel -->
+        <filter id="papel" x="0" y="0" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="13"/>
+          <feColorMatrix type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.28  0 0 0 0 0.2  0 0 0 -1.6 1.25"/>
+        </filter>
+        <radialGradient id="esmaecer-cor" cx="50%" cy="55%" r="50%">
+          <stop offset="0.55" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
         </radialGradient>
+        <mask id="esmaecer"><rect width="360" height="330" fill="url(#esmaecer-cor)"/></mask>
       </defs>
-      <circle cx="180" cy="178" r="172" fill="url(#halo)"/>
-      <ellipse class="sombra" cx="180" cy="304" rx="118" ry="11"/>
 
-      <g class="menino">
-        <!-- pernas cruzadas e tênis -->
+      <!-- fundo em aguada, na cor do papel do site -->
+      <g class="fundo" filter="url(#aguada)">
+        <path class="aguada-1" d="M58 192C48 112 118 58 190 60c80 2 132 58 124 136-6 66-62 106-136 106-74 0-112-44-120-110Z"/>
+        <path class="aguada-2" d="M104 150c12-52 86-70 136-48 48 20 54 92 14 124-38 30-114 24-140-14-12-18-14-42-10-62Z"/>
+        <ellipse class="chao" cx="180" cy="300" rx="122" ry="13"/>
+      </g>
+
+      <g class="corpo" filter="url(#guache)">
         <path class="calca" d="M86 282c8-30 56-40 94-34 38-6 86 4 94 34 2 14-8 22-22 22H108c-14 0-24-8-22-22Z"/>
-        <path class="calca-dobra" d="M180 250c-10 18-12 34-10 52M180 250c10 18 12 34 10 52"/>
-        <g class="tenis"><ellipse cx="98" cy="294" rx="24" ry="12"/><ellipse cx="262" cy="294" rx="24" ry="12"/></g>
-        <path class="sola" d="M76 298c12 8 32 8 44 2M240 300c12 6 32 6 44-2"/>
-
-        <!-- corpo, braços -->
+        <path class="calca-sombra" d="M106 296c22-10 52-14 74-10 22-4 52 0 74 10-8 6-18 8-30 8H136c-12 0-22-2-30-8Z"/>
+        <ellipse class="tenis" cx="98" cy="294" rx="24" ry="12"/><ellipse class="tenis" cx="262" cy="294" rx="24" ry="12"/>
+        <ellipse class="tenis-luz" cx="92" cy="289" rx="10" ry="4"/><ellipse class="tenis-luz" cx="268" cy="289" rx="10" ry="4"/>
         <path class="camiseta" d="M128 262c-6-48 10-80 52-84 42 4 58 36 52 84Z"/>
+        <path class="camiseta-sombra" d="M128 262c-4-34 4-60 26-74-12 20-14 48-10 74Z"/>
+        <path class="camiseta-sombra" d="M162 181c8 10 28 10 36 0-4 8-12 12-18 12s-14-4-18-12Z"/>
         <path class="braco" d="M140 200c-16 14-24 34-22 52"/>
         <path class="braco" d="M220 200c16 14 24 34 22 52"/>
+      </g>
 
-        <!-- colar com a peça -->
-        <g class="colar">
-          <path class="cordao" d="M156 184c6 20 14 28 24 30 10-2 18-10 24-30"/>
-          <g class="peca">
-            <path d="M166 209h9a5 5 0 1 1 10 0h9v9a5 5 0 1 0 0 10v9h-28Z"/>
-          </g>
-        </g>
+      <g class="rosto" filter="url(#guache)">
+        <rect class="pele" x="170" y="158" width="20" height="24" rx="8"/>
+        <path class="pele-sombra" d="M170 166h20v8c-6 4-14 4-20 0Z"/>
+        <circle class="pele" cx="127" cy="124" r="11"/><circle class="pele" cx="233" cy="124" r="11"/>
+        <circle class="orelha" cx="128" cy="125" r="5"/><circle class="orelha" cx="232" cy="125" r="5"/>
+        <circle class="pele" cx="180" cy="118" r="54"/>
+        <path class="pele-sombra suave" d="M220 92c18 22 16 56-6 74 12-24 14-50 6-74Z"/>
+        <ellipse class="bochecha" cx="146" cy="145" rx="11" ry="7"/><ellipse class="bochecha" cx="214" cy="145" rx="11" ry="7"/>
+        <path class="cabelo" d="M126 118c-6-44 20-64 54-64 36 0 60 20 54 64-6-16-18-26-36-28 4 8 0 14-8 16-2-10-10-16-22-16-16 0-30 10-42 28Z"/>
+        <path class="mecha" d="M146 78c14-10 34-12 50-6M208 76c8 4 14 10 18 18"/>
+        <path class="topete" d="M176 56c-6-12 2-22 14-20-6 6-4 12 4 16"/>
+        <path class="sobrancelha" d="M152 116q9-5 18-1M190 115q9-4 18 1"/>
+        <path class="boca" d="M171 150q9 9 18 0"/>
+      </g>
 
-        <!-- cabeça -->
-        <g class="cabeca">
-          <rect class="pele" x="170" y="160" width="20" height="22" rx="8"/>
-          <circle class="pele" cx="127" cy="124" r="11"/>
-          <circle class="pele" cx="233" cy="124" r="11"/>
-          <circle class="pele" cx="180" cy="118" r="54"/>
-          <path class="cabelo" d="M126 118c-6-44 20-64 54-64 36 0 60 20 54 64-6-16-18-26-36-28 4 8 0 14-8 16-2-10-10-16-22-16-16 0-30 10-42 28Z"/>
-          <path class="topete" d="M176 56c-6-12 2-22 14-20-6 6-4 12 4 16"/>
-          <g class="olhos">
-            <ellipse cx="161" cy="132" rx="5.5" ry="5"/><ellipse cx="199" cy="132" rx="5.5" ry="5"/>
-            <circle class="brilho-olho" cx="163" cy="130.5" r="1.6"/><circle class="brilho-olho" cx="201" cy="130.5" r="1.6"/>
-          </g>
-          <path class="sobrancelha" d="M152 116q9-5 18-1M190 115q9-4 18 1"/>
-          <ellipse class="bochecha" cx="146" cy="144" rx="9.5" ry="5.5"/><ellipse class="bochecha" cx="214" cy="144" rx="9.5" ry="5.5"/>
-          <path class="boca" d="M171 150q9 9 18 0"/>
-        </g>
 
-        <!-- livro aberto -->
-        <g class="livro">
+      <g class="livro">
+        <g filter="url(#guache)">
           <path class="capa" d="M180 238c-20-12-46-16-70-12v52c24-4 50 0 70 12 20-12 46-16 70-12v-52c-24-4-50 0-70 12Z"/>
           <path class="pagina" d="M180 236c-18-10-40-13-62-10v46c22-3 44 0 62 10Z"/>
           <path class="pagina" d="M180 236c18-10 40-13 62-10v46c-22-3-44 0-62 10Z"/>
-          <path class="linhas" d="M128 238c14-1 26 1 40 6M128 248c14-1 26 1 40 6M128 258c14-1 26 1 40 6M192 244c14-5 26-7 40-6M192 254c14-5 26-7 40-6M192 264c14-5 26-7 40-6"/>
-          <path class="pagina pagina-vira" d="M180 236c18-10 40-13 62-10v46c-22-3-44 0-62 10Z"/>
-          <path class="lombada" d="M180 236v46"/>
+          <path class="dobra" d="M180 236c-6-3-12-5-18-6v46c6 1 12 3 18 6Z"/>
+          <path class="dobra" d="M180 236c6-3 12-5 18-6v46c-6 1-12 3-18 6Z"/>
+          <path class="linhas" d="M128 238c14-1 26 1 34 4M128 248c14-1 26 1 34 4M128 258c14-1 24 1 30 3M198 242c12-4 24-5 34-4M198 252c12-4 24-5 34-4M200 262c10-3 20-4 30-3"/>
         </g>
-        <circle class="pele mao" cx="114" cy="254" r="11"/>
-        <circle class="pele mao" cx="246" cy="254" r="11"/>
       </g>
 
-      <!-- o que sai do livro -->
+      <rect class="grao-papel" width="360" height="330" filter="url(#papel)" mask="url(#esmaecer)"/>
+    </svg>
+    <svg class="leitor leitor-vivo" viewBox="0 0 360 330" aria-hidden="true">
+      <g class="olhos">
+        <ellipse cx="161" cy="132" rx="5.5" ry="5"/><ellipse cx="199" cy="132" rx="5.5" ry="5"/>
+        <circle class="brilho-olho" cx="163" cy="130.5" r="1.6"/><circle class="brilho-olho" cx="201" cy="130.5" r="1.6"/>
+      </g>
+      <path class="cordao" filter="url(#guache-leve)" d="M156 184c6 20 14 28 24 30 10-2 18-10 24-30"/>
+      <g class="peca" filter="url(#guache-leve)">
+        <path d="M166 209h9a5 5 0 1 1 10 0h9v9a5 5 0 1 0 0 10v9h-28Z"/>
+        <path class="peca-luz" d="M170 213h6v6"/>
+      </g>
+      <g class="livro-vivo">
+        <path class="pagina pagina-vira" filter="url(#guache-leve)" d="M180 236c18-10 40-13 62-10v46c-22-3-44 0-62 10Z"/>
+      </g>
+      <g class="maos" filter="url(#guache)">
+        <circle class="pele" cx="114" cy="254" r="11"/><circle class="pele" cx="246" cy="254" r="11"/>
+      </g>
       <g class="ideias">
         <path class="ideia i1" d="M150 212l2.2 5 5 2.2-5 2.2-2.2 5-2.2-5-5-2.2 5-2.2Z"/>
         <path class="ideia i2" d="M212 206l1.8 4 4 1.8-4 1.8-1.8 4-1.8-4-4-1.8 4-1.8Z"/>
@@ -127,6 +170,7 @@
         <path class="ideia i4" d="M196 214c-3-4-9-2-8 3 1 4 8 8 8 8s7-4 8-8c1-5-5-7-8-3Z"/>
         <text class="ideia i5" x="132" y="220">b</text>
       </g>
+
     </svg>
   </figure>
 
