@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Catálogo de fontes | ABE</title>
+<title>ABE | Autismo Baseado em Evidências</title>
+<meta name="description" content="O que os estudos dizem sobre cuidados no autismo, em linguagem simples e com a fonte de cada frase.">
 <meta name="color-scheme" content="light dark">
 <script>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}</script>
 <script src="tema.js" type="module"></script>
@@ -17,17 +18,24 @@
 </head>
 <body>
 <a class="pular escondido" href="#titulo">Pular para o conteúdo</a>
-<header class="topo"><div>
-  <a class="marca" href="./"><img src="icone.svg" alt="" width="40" height="40"><span class="nome"><span><b>ABE</b> <small>Autismo Baseado em Evidências</small></span></span></a>
-  <nav aria-label="Principal"><ul>
-    <li><a href="entender.html">Entender o autismo</a></li>
-    <li><a href="evidencias.html">O que tem evidência</a></li>
-    <li><a href="./" aria-current="page">Catálogo de fontes</a></li>
-    <li><a href="metodo.html">Como classificamos</a></li>
-  </ul></nav>
-  <a class="historico" href="historico.html">
+<header class="topo"><div class="topo-linha">
+  <a class="marca" href="./"><img src="icone.svg" alt="" width="36" height="36"><span class="nome"><span><b>ABE</b> <small>Autismo Baseado em Evidências</small></span></span></a>
+  <nav class="navegacao" aria-label="Principal">
+    <button class="icone-botao menu-botao" type="button" popovertarget="menu" aria-controls="menu">
+      <span class="escondido">Menu</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><line class="l1" x1="4" y1="7" x2="20" y2="7"/><line class="l2" x1="4" y1="12" x2="20" y2="12"/><line class="l3" x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <ul id="menu" class="menu" popover="auto">
+      <li><a href="./" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v11h4.5v-6h4v6h4.5V9"/></svg>Início</a></li>
+      <li><a href="entender.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2.5 5h6a3.5 3.5 0 0 1 3.5 3.5V20a2.5 2.5 0 0 0-2.5-2.5h-7z"/><path d="M21.5 5h-6A3.5 3.5 0 0 0 12 8.5V20a2.5 2.5 0 0 1 2.5-2.5h7z"/></svg>Entender o autismo</a></li>
+      <li><a href="evidencias.html"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L15 7.2"/><path d="M8.3 13.8 7 21.5l5-2.8 5 2.8-1.3-7.7"/></svg>O que tem evidência</a></li>
+      <li><a href="catalogo.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.5 6h12M8.5 12h12M8.5 18h12"/><path d="M3.8 6h.01M3.8 12h.01M3.8 18h.01" stroke-width="2.8"/></svg>Catálogo de fontes</a></li>
+      <li><a href="metodo.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3.5v17M7.5 20.5h9M4.5 7h15"/><path d="m4.5 7-2.8 6.5a2.9 2.9 0 0 0 5.6 0zM19.5 7l-2.8 6.5a2.9 2.9 0 0 0 5.6 0z"/></svg>Como classificamos</a></li>
+    </ul>
+  </nav>
+  <a class="icone-botao historico" href="historico.html">
     <span class="escondido">O que mudou no site</span>
-    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 3.8v4.4h4.4M12 7.5V12l3.2 2"/></svg>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6L3.5 8.5"/><path d="M3.5 3.5v5h5"/><path d="M12 7.5V12l3 2"/></svg>
   </a>
   <button type="button" class="tema">
     <span class="escondido para-escuro">Mudar para tema escuro</span>
@@ -47,85 +55,123 @@
     </svg>
   </button>
 </div></header>
-<main>
-  <div class="abertura">
-    <h1 id="titulo" tabindex="-1">Catálogo de fontes</h1>
-    <p class="linha-fina">Estudos, diretrizes e políticas sobre cuidados no autismo.</p>
+<main class="home">
+  <figure class="heroi">
+    <svg class="leitor" viewBox="0 0 360 330" role="img" aria-labelledby="leitor-desc">
+      <title id="leitor-desc">Ilustração: um menino com um colar de peça de quebra-cabeça, sentado, lendo um livro.</title>
+      <defs>
+        <radialGradient id="halo" cx="50%" cy="52%" r="50%">
+          <stop class="halo-cor" offset="0" stop-opacity="1"/>
+          <stop class="halo-cor" offset="0.6" stop-opacity="0.75"/>
+          <stop class="halo-cor" offset="1" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <circle cx="180" cy="178" r="172" fill="url(#halo)"/>
+      <ellipse class="sombra" cx="180" cy="304" rx="118" ry="11"/>
+
+      <g class="menino">
+        <!-- pernas cruzadas e tênis -->
+        <path class="calca" d="M86 282c8-30 56-40 94-34 38-6 86 4 94 34 2 14-8 22-22 22H108c-14 0-24-8-22-22Z"/>
+        <path class="calca-dobra" d="M180 250c-10 18-12 34-10 52M180 250c10 18 12 34 10 52"/>
+        <g class="tenis"><ellipse cx="98" cy="294" rx="24" ry="12"/><ellipse cx="262" cy="294" rx="24" ry="12"/></g>
+        <path class="sola" d="M76 298c12 8 32 8 44 2M240 300c12 6 32 6 44-2"/>
+
+        <!-- corpo, braços -->
+        <path class="camiseta" d="M128 262c-6-48 10-80 52-84 42 4 58 36 52 84Z"/>
+        <path class="braco" d="M140 200c-16 14-24 34-22 52"/>
+        <path class="braco" d="M220 200c16 14 24 34 22 52"/>
+
+        <!-- colar com a peça -->
+        <g class="colar">
+          <path class="cordao" d="M156 184c6 20 14 28 24 30 10-2 18-10 24-30"/>
+          <g class="peca">
+            <path d="M166 209h9a5 5 0 1 1 10 0h9v9a5 5 0 1 0 0 10v9h-28Z"/>
+          </g>
+        </g>
+
+        <!-- cabeça -->
+        <g class="cabeca">
+          <rect class="pele" x="170" y="160" width="20" height="22" rx="8"/>
+          <circle class="pele" cx="127" cy="124" r="11"/>
+          <circle class="pele" cx="233" cy="124" r="11"/>
+          <circle class="pele" cx="180" cy="118" r="54"/>
+          <path class="cabelo" d="M126 118c-6-44 20-64 54-64 36 0 60 20 54 64-6-16-18-26-36-28 4 8 0 14-8 16-2-10-10-16-22-16-16 0-30 10-42 28Z"/>
+          <path class="topete" d="M176 56c-6-12 2-22 14-20-6 6-4 12 4 16"/>
+          <g class="olhos">
+            <ellipse cx="161" cy="132" rx="5.5" ry="5"/><ellipse cx="199" cy="132" rx="5.5" ry="5"/>
+            <circle class="brilho-olho" cx="163" cy="130.5" r="1.6"/><circle class="brilho-olho" cx="201" cy="130.5" r="1.6"/>
+          </g>
+          <path class="sobrancelha" d="M152 116q9-5 18-1M190 115q9-4 18 1"/>
+          <ellipse class="bochecha" cx="146" cy="144" rx="9.5" ry="5.5"/><ellipse class="bochecha" cx="214" cy="144" rx="9.5" ry="5.5"/>
+          <path class="boca" d="M171 150q9 9 18 0"/>
+        </g>
+
+        <!-- livro aberto -->
+        <g class="livro">
+          <path class="capa" d="M180 238c-20-12-46-16-70-12v52c24-4 50 0 70 12 20-12 46-16 70-12v-52c-24-4-50 0-70 12Z"/>
+          <path class="pagina" d="M180 236c-18-10-40-13-62-10v46c22-3 44 0 62 10Z"/>
+          <path class="pagina" d="M180 236c18-10 40-13 62-10v46c-22-3-44 0-62 10Z"/>
+          <path class="linhas" d="M128 238c14-1 26 1 40 6M128 248c14-1 26 1 40 6M128 258c14-1 26 1 40 6M192 244c14-5 26-7 40-6M192 254c14-5 26-7 40-6M192 264c14-5 26-7 40-6"/>
+          <path class="pagina pagina-vira" d="M180 236c18-10 40-13 62-10v46c-22-3-44 0-62 10Z"/>
+          <path class="lombada" d="M180 236v46"/>
+        </g>
+        <circle class="pele mao" cx="114" cy="254" r="11"/>
+        <circle class="pele mao" cx="246" cy="254" r="11"/>
+      </g>
+
+      <!-- o que sai do livro -->
+      <g class="ideias">
+        <path class="ideia i1" d="M150 212l2.2 5 5 2.2-5 2.2-2.2 5-2.2-5-5-2.2 5-2.2Z"/>
+        <path class="ideia i2" d="M212 206l1.8 4 4 1.8-4 1.8-1.8 4-1.8-4-4-1.8 4-1.8Z"/>
+        <text class="ideia i3" x="174" y="214">A</text>
+        <path class="ideia i4" d="M196 214c-3-4-9-2-8 3 1 4 8 8 8 8s7-4 8-8c1-5-5-7-8-3Z"/>
+        <text class="ideia i5" x="132" y="220">b</text>
+      </g>
+    </svg>
+  </figure>
+
+  <div class="abertura home-abertura">
+    <h1 id="titulo" tabindex="-1">Autismo Baseado em Evidências</h1>
+    <p class="linha-fina">O que os estudos dizem sobre cuidados no autismo, em linguagem simples e com a fonte de cada frase.</p>
   </div>
-  <div class="aviso"><strong>Em construção.</strong> Veja em cada fonte o quanto foi lido: as marcadas como "só visto em busca" ainda não foram conferidas na fonte. Isto não é orientação clínica: converse com a equipe que acompanha a pessoa.</div>
-  <p class="mut">Níveis (descrevem o desenho do estudo, não a certeza do achado): A revisão sistemática ou diretriz · B ensaio clínico ou coorte · C observacional, vigilância ou consenso · D opinião · N/A política pública.</p>
-  <search class="filtros">
-    <div><label for="q">Buscar</label><input id="q" type="search" placeholder="Ex.: pais, ESDM, SUS"></div>
-    <div><label for="nivel">Nível de evidência</label><select id="nivel"><option value="">Todos os níveis</option></select></div>
-    <div><label for="tema">Tema</label><select id="tema"><option value="">Todos os temas</option></select></div>
-  </search>
-  <p id="conta" class="mut" role="status">Carregando…</p>
-  <div id="lista"></div>
+
+  <section class="historia" aria-labelledby="por-que">
+    <h2 id="por-que">Por que o ABE existe</h2>
+    <p>Sou pai de um menino autista. Quando o autismo entrou na nossa vida, chegou junto uma avalanche de informação: terapias, promessas, opiniões fortes para todos os lados. Eu não sou da área da saúde, e queria entender uma coisa simples: o que a ciência já sabe, e com quanta certeza.</p>
+    <p>O ABE é o caderno dessa busca, aberto para quem estiver no mesmo caminho: pais, professores e cuidadores. Não vende nada e não substitui a equipe que acompanha cada criança.</p>
+  </section>
+
+  <section aria-labelledby="como">
+    <h2 id="como">Como funciona</h2>
+    <ol class="passos">
+      <li><strong>Lemos o estudo inteiro.</strong> Quando dá, o texto completo, não só o resumo. Cada fonte mostra o quanto foi lida.</li>
+      <li><strong>Damos um selo de certeza.</strong> Cada pergunta recebe um selo, de "consolidado" a "sem evidência suficiente", seguindo <a href="metodo.html">critérios públicos</a>.</li>
+      <li><strong>Atualizamos com cuidado.</strong> Um pesquisador automático procura estudos novos toda semana, mas nada entra sem revisão de uma pessoa. Tudo fica registrado em <a href="historico.html">O que mudou</a>.</li>
+    </ol>
+    <p id="numeros" class="mut"></p>
+  </section>
+
+  <section aria-labelledby="comecar">
+    <h2 id="comecar">Por onde começar</h2>
+    <ul class="atalhos">
+      <li><a href="entender.html"><strong>Entender o autismo</strong><span>O básico, com cada afirmação ligada a uma fonte.</span></a></li>
+      <li><a href="evidencias.html"><strong>O que tem evidência</strong><span>Perguntas sobre intervenções e até onde os estudos respondem.</span></a></li>
+      <li><a href="catalogo.html"><strong>Catálogo de fontes</strong><span>Estudos, diretrizes e políticas, com filtros.</span></a></li>
+      <li><a href="metodo.html"><strong>Como classificamos</strong><span>O que cada selo quer dizer, e o que ele não diz.</span></a></li>
+    </ul>
+  </section>
+
+  <div class="aviso"><p><strong>Importante:</strong> o ABE é informativo e ainda está em revisão. Os números falam de grupos de crianças e não preveem o que vai acontecer com uma criança específica. Converse com a equipe que a acompanha.</p></div>
 </main>
 <footer class="rodape"><div>Conteúdo informativo, em revisão. Não substitui avaliação nem acompanhamento profissional.</div></footer>
 <script type="module">
-import { el, medalha, NOMES } from './selos.js';
-const $ = id => document.getElementById(id);
-const norm = s => String(s).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-const rotulo = t => t.replace(/_/g, ' ');
-let fontes = [];
-let afirmacoes = [];
-
-function card(f) {
-  const a = el('article', '', 'fonte');
-  a.id = f.id;
-  const h = el('h2');
-  if (/^https:\/\//.test(f.url || '')) {
-    const link = el('a', f.titulo); link.href = f.url; link.target = '_blank'; link.rel = 'noopener noreferrer'; h.append(link);
-  } else h.textContent = f.titulo;
-  const meta = el('p', [f.autores, f.ano, f.veiculo].filter(Boolean).join(' · '), 'mut');
-  const tags = el('ul', '', 'etiquetas');
-  tags.setAttribute('role', 'list');
-  tags.append(el('li', 'Nível ' + f.nivel_evidencia, 'nivel'),
-    el('li', 'idade: ' + f.faixa_etaria),
-    el('li', ({texto_lido: 'texto lido', resumo_lido: 'resumo lido', pagina_lida: 'página lida'})[f.status_verificacao] || 'só visto em busca'),
-    ...f.temas.map(t => el('li', rotulo(t))));
-  a.append(h, meta, tags, el('p', f.achados_via_busca));
-  if (f.limitacoes_conhecidas) a.append(el('p', 'Limitações: ' + f.limitacoes_conhecidas, 'mut'));
-  const entra = afirmacoes.filter(x => x.fontes.includes(f.id));
-  if (entra.length) {
-    const ul = el('ul', '', 'entra');
-    for (const x of entra) {
-      const li = el('li', '', 'selo-' + x.selo);
-      const link = el('a', x.curta);
-      link.href = 'evidencias.html#' + x.id;
-      li.append(medalha(x.selo), link, el('span', ' · ' + NOMES[x.selo], 'selo-nome'));
-      ul.append(li);
-    }
-    a.append(el('p', 'Entra nestas perguntas:', 'mut'), ul);
-  }
-  return a;
-}
-
-function render() {
-  const termos = norm($('q').value).split(/\s+/).filter(Boolean);
-  const nivel = $('nivel').value, tema = $('tema').value;
-  const achadas = fontes.filter(f => {
-    const texto = norm([f.titulo, f.autores, f.veiculo, f.achados_via_busca, f.temas.map(rotulo).join(' ')].join(' '));
-    return (!nivel || f.nivel_evidencia === nivel) && (!tema || f.temas.includes(tema)) && termos.every(t => texto.includes(t));
-  });
-  $('conta').textContent = achadas.length + ' de ' + fontes.length + ' fontes';
-  $('lista').replaceChildren(...achadas.map(card));
-}
-
-const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-Promise.all([json('catalogo/fontes.json'), json('catalogo/afirmacoes.json').catch(() => ({ afirmacoes: [] }))])
-  .then(([d, s]) => {
-    fontes = d.fontes;
-    afirmacoes = s.afirmacoes;
-    const opcoes = (id, valores, texto) => valores.forEach(v => { const o = el('option', texto(v)); o.value = v; $(id).append(o); });
-    opcoes('nivel', [...new Set(fontes.map(f => f.nivel_evidencia))].sort(), v => 'Nível ' + v);
-    opcoes('tema', [...new Set(fontes.flatMap(f => f.temas))].sort(), rotulo);
-    ['q', 'nivel', 'tema'].forEach(id => $(id).addEventListener('input', render));
-    render();
-    if (location.hash) location.replace(location.hash);
-  })
-  .catch(() => { $('conta').textContent = 'Não foi possível carregar o catálogo.'; });
+try {
+  const [a, f] = await Promise.all(['catalogo/afirmacoes.json', 'catalogo/fontes.json']
+    .map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
+  const lidas = f.fontes.filter(x => x.status_verificacao === 'texto_lido').length;
+  document.getElementById('numeros').textContent =
+    `Hoje: ${a.afirmacoes.length} perguntas respondidas, ${f.fontes.length} fontes no catálogo, ${lidas} lidas no texto completo.`;
+} catch { /* os números são só um complemento */ }
 </script>
 </body>
 </html>

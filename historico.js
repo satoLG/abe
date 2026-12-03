@@ -63,6 +63,6 @@ function pergunta(x) {
 
 function estudo(f) {
   const li = el('li');
-  li.append(ligacao(f.titulo, './#' + f.id), ` (${f.ano}; ${f.situacao})`);
+  li.append(ligacao(f.titulo, 'catalogo.html#' + f.id), ` (${f.ano}; ${f.situacao})`);
   return li;
 }

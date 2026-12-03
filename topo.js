@@ -1,7 +1,34 @@
-// Cabeçalho que se recolhe e botão "voltar ao topo".
-// Base: guias "shrinking-header-on-scroll" e "scroll-position-aware-elements" (Modern Web Guidance).
+// Cabeçalho (menu que vira hambúrguer quando os links não cabem, nome que se recolhe) e botão "voltar ao topo".
+// Base: guias "navbar", "shrinking-header-on-scroll" e "scroll-position-aware-elements" (Modern Web Guidance).
 
-// Sentinela invisível: quando sai da tela, a página passou daquela altura. Dispensa ouvir cada rolagem.
+const topo = document.querySelector('.topo');
+const linha = topo?.querySelector('.topo-linha');
+const menu = topo?.querySelector('#menu');
+
+// Links em linha só quando a linha inteira cabe; senão, popover. Sem script, fica sempre o popover.
+if (linha && menu) {
+  let medida = 0;
+  const medir = () => {
+    const largura = linha.clientWidth;
+    if (!topo.classList.contains('largo') && largura <= medida) return; // recolhido: só remede se cresceu
+    const aberto = menu.matches(':popover-open');
+    topo.classList.add('medindo', 'largo');
+    menu.removeAttribute('popover');
+    const cabe = linha.scrollWidth <= linha.clientWidth;
+    topo.classList.toggle('largo', cabe);
+    if (!cabe) {
+      menu.setAttribute('popover', 'auto');
+      if (aberto) menu.showPopover();
+    }
+    medida = largura;
+    requestAnimationFrame(() => topo.classList.remove('medindo'));
+  };
+  const observador = new ResizeObserver(medir);
+  observador.observe(linha);
+  document.fonts?.ready.then(medir);
+}
+
+// Sentinela invisível: quando sai da tela, a página passou daquela altura.
 function aoPassarDe(altura, avisar) {
   const marco = document.createElement('div');
   marco.className = 'marco';
@@ -11,10 +38,9 @@ function aoPassarDe(altura, avisar) {
   new IntersectionObserver(([e]) => avisar(!e.isIntersecting)).observe(marco);
 }
 
-// Onde há animação ligada à rolagem (e o movimento não está reduzido), o CSS recolhe o cabeçalho sozinho.
+// Onde há animação ligada à rolagem (e o movimento não está reduzido), o CSS recolhe o nome sozinho.
 const peloCss = CSS.supports('(animation-timeline: scroll()) and (animation-range: 0% 100%)')
   && matchMedia('(prefers-reduced-motion: no-preference)').matches;
-const topo = document.querySelector('.topo');
 if (topo && !peloCss) aoPassarDe('3rem', passou => topo.classList.toggle('rolou', passou));
 
 const subir = document.createElement('button');

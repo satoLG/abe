@@ -18,15 +18,24 @@
 </head>
 <body>
 <a class="pular escondido" href="#titulo">Pular para o conteúdo</a>
-<header class="topo"><div>
-  <a class="marca" href="./"><img src="icone.svg" alt="" width="40" height="40"><span class="nome"><span><b>ABE</b> <small>Autismo Baseado em Evidências</small></span></span></a>
-  <nav aria-label="Principal"><ul>
-    <li><a href="evidencias.html">O que tem evidência</a></li>
-    <li><a href="./">Catálogo de fontes</a></li>
-  </ul></nav>
-  <a class="historico" href="historico.html">
+<header class="topo"><div class="topo-linha">
+  <a class="marca" href="./"><img src="icone.svg" alt="" width="36" height="36"><span class="nome"><span><b>ABE</b> <small>Autismo Baseado em Evidências</small></span></span></a>
+  <nav class="navegacao" aria-label="Principal">
+    <button class="icone-botao menu-botao" type="button" popovertarget="menu" aria-controls="menu">
+      <span class="escondido">Menu</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><line class="l1" x1="4" y1="7" x2="20" y2="7"/><line class="l2" x1="4" y1="12" x2="20" y2="12"/><line class="l3" x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <ul id="menu" class="menu" popover="auto">
+      <li><a href="./"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v11h4.5v-6h4v6h4.5V9"/></svg>Início</a></li>
+      <li><a href="entender.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2.5 5h6a3.5 3.5 0 0 1 3.5 3.5V20a2.5 2.5 0 0 0-2.5-2.5h-7z"/><path d="M21.5 5h-6A3.5 3.5 0 0 0 12 8.5V20a2.5 2.5 0 0 1 2.5-2.5h7z"/></svg>Entender o autismo</a></li>
+      <li><a href="evidencias.html"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L15 7.2"/><path d="M8.3 13.8 7 21.5l5-2.8 5 2.8-1.3-7.7"/></svg>O que tem evidência</a></li>
+      <li><a href="catalogo.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.5 6h12M8.5 12h12M8.5 18h12"/><path d="M3.8 6h.01M3.8 12h.01M3.8 18h.01" stroke-width="2.8"/></svg>Catálogo de fontes</a></li>
+      <li><a href="metodo.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3.5v17M7.5 20.5h9M4.5 7h15"/><path d="m4.5 7-2.8 6.5a2.9 2.9 0 0 0 5.6 0zM19.5 7l-2.8 6.5a2.9 2.9 0 0 0 5.6 0z"/></svg>Como classificamos</a></li>
+    </ul>
+  </nav>
+  <a class="icone-botao historico" href="historico.html">
     <span class="escondido">O que mudou no site</span>
-    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 3.8v4.4h4.4M12 7.5V12l3.2 2"/></svg>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6L3.5 8.5"/><path d="M3.5 3.5v5h5"/><path d="M12 7.5V12l3 2"/></svg>
   </a>
   <button type="button" class="tema">
     <span class="escondido para-escuro">Mudar para tema escuro</span>

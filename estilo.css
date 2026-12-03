@@ -88,70 +88,88 @@ section:focus, h1:focus { outline: none; }
 .pular { position: fixed; inset-block-start: 0.5rem; inset-inline-start: 0.5rem; z-index: 10; background: var(--papel-2); padding: 0.6rem 1rem; }
 
 /* Cabeçalho e rodapé */
-.topo > div, main, .rodape > div { max-width: 66rem; margin-inline: auto; padding-inline: 1.25rem; }
-.topo > div { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 0.25rem 0.5rem; padding-block: 1rem; }
-.marca { justify-self: start; display: flex; align-items: center; color: var(--tinta); text-decoration: none; line-height: 1.15; }
-.marca img { flex: none; position: relative; transform-origin: left center; }
-.nome { overflow: clip; padding-inline-start: 0.65rem; }
-.nome > span { display: block; }
-.marca b { display: block; font-family: "Fraunces", Georgia, serif; font-size: 1.45rem; letter-spacing: 0.04em; }
-.marca small { display: block; font-size: 0.78rem; font-style: italic; color: var(--suave); }
-.topo nav { grid-column: 1 / -1; grid-row: 2; }
-.topo ul { display: flex; flex-wrap: wrap; gap: 0 1.4rem; list-style: none; margin: 0; padding: 0; }
-.topo nav a { display: block; padding-block: 0.35rem; color: var(--suave); text-decoration: none; font-size: 0.96rem; }
-.topo nav a:hover { color: var(--tinta); text-decoration: underline; }
-.topo nav a[aria-current="page"] { color: var(--tinta); font-weight: 700; text-decoration: underline; text-decoration-color: var(--marca); text-decoration-thickness: 2px; }
-.historico { grid-column: 2; grid-row: 1; }
-.tema { grid-column: 3; grid-row: 1; }
-@media (min-width: 52rem) {
-  .topo > div { grid-template-columns: 1fr auto auto auto; column-gap: 0.5rem; }
-  .topo nav { grid-column: 2; grid-row: 1; margin-inline-end: 1rem; }
-  .historico { grid-column: 3; }
-  .tema { grid-column: 4; }
-}
+.topo-linha, main, .rodape > div { max-width: 66rem; margin-inline: auto; padding-inline: 1.25rem; }
+main { padding-block: clamp(2.5rem, 1.5rem + 4vw, 4.5rem); }
 
-/* Cabeçalho sempre no topo, translúcido. Ao rolar, sobra só o ícone: o nome desliza para trás dele.
-   A caixa não muda de tamanho (nada na página pula); muda só o que se vê. */
+/* Cabeçalho: uma linha só, sempre no topo, translúcido. Ao rolar, o nome desliza para trás do ícone.
+   A altura nunca muda, então nada da página passa por baixo do texto. Base: guia "navbar" (Modern Web Guidance). */
 html { scroll-padding-block-start: 4.5rem; }
-.topo { --recolhido: 3.5rem; position: sticky; inset-block-start: 0; z-index: 5; pointer-events: none; }
-.topo::before { content: ""; position: absolute; inset: 0 0 auto; block-size: 100%; z-index: -1; border-block-end: 1px solid var(--fio);
-  background: var(--papel); }
+.topo { position: sticky; inset-block-start: 0; z-index: 5; border-block-end: 1px solid var(--fio); background: var(--papel); }
 @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) and (color: color-mix(in srgb, red 50%, blue)) {
-  .topo::before { background: color-mix(in srgb, var(--papel) 68%, transparent); -webkit-backdrop-filter: blur(14px) saturate(1.5); backdrop-filter: blur(14px) saturate(1.5); }
+  .topo { background: color-mix(in srgb, var(--papel) 70%, transparent); -webkit-backdrop-filter: blur(16px) saturate(1.6); backdrop-filter: blur(16px) saturate(1.6); }
 }
-.topo > div > * { pointer-events: auto; }
-@keyframes recolher-fundo { to { block-size: var(--recolhido); } }
-@keyframes recolher-marca { to { translate: 0 -0.6rem; } }
-@keyframes recolher-icone { to { scale: 0.85; } }
-@keyframes recolher-nome { 70% { opacity: 0; } to { translate: -105% 0; opacity: 0; } }
-@keyframes recolher-resto { 60% { opacity: 0; } to { opacity: 0; translate: 0 -0.75rem; pointer-events: none; } }
+.topo-linha { display: flex; align-items: center; gap: 0.25rem; min-block-size: 3.75rem; }
+.marca { display: flex; align-items: center; min-inline-size: 0; margin-inline-end: auto; color: var(--tinta); text-decoration: none; line-height: 1.15; }
+.marca img { flex: none; position: relative; z-index: 1; inline-size: 2.25rem; block-size: 2.25rem; }
+.nome { overflow: clip; min-inline-size: 0; padding-inline-start: 0.6rem; }
+.nome > span { display: block; }
+.marca b { white-space: nowrap; }
+.marca b { display: block; font-family: "Fraunces", Georgia, serif; font-size: 1.3rem; letter-spacing: 0.04em; }
+.marca small { display: block; font-size: 0.74rem; font-style: italic; color: var(--suave); }
+
+/* botões redondos de ícone: histórico, tema e menu */
+.icone-botao, .tema { display: grid; place-items: center; flex: none; inline-size: 2.75rem; block-size: 2.75rem; padding: 0; border: 0; border-radius: 50%;
+  background: none; color: var(--suave); cursor: pointer; touch-action: manipulation; }
+:is(.icone-botao, .tema):hover, .icone-botao[aria-current="page"] { color: var(--tinta); background: var(--papel-2); }
+.icone-botao svg, .subir svg, .menu svg { inline-size: 1.45rem; block-size: 1.45rem; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+/* menu: popover no celular, links em linha quando cabem (topo.js mede e marca .largo) */
+.navegacao { order: 1; flex: none; }
+.menu-botao { anchor-name: --menu-botao; }
+.menu-botao line { transform-box: fill-box; transform-origin: center; }
+.navegacao:has(.menu:is(:popover-open, .\:popover-open)) .menu-botao {
+  color: var(--tinta); background: var(--papel-2);
+  .l1 { translate: 0 5px; rotate: 45deg; } .l2 { opacity: 0; } .l3 { translate: 0 -5px; rotate: -45deg; }
+}
+@media (prefers-reduced-motion: no-preference) { .menu-botao line { transition: translate 0.25s ease, rotate 0.25s ease, opacity 0.2s; } }
+.menu { list-style: none; margin: 0; padding: 0; }
+.menu[popover] {
+  position: fixed; inset: auto; inset-inline-end: max(0.75rem, env(safe-area-inset-right));
+  inset-block-start: 4.25rem; inset-block-start: anchor(--menu-botao bottom);
+  inline-size: min(20rem, calc(100dvw - 1.5rem)); max-block-size: calc(100dvh - 6rem); overflow: auto;
+  margin: 0.5rem 0 0; padding: 0.4rem; border: 1px solid var(--fio); border-radius: 14px; color: var(--tinta);
+  background: var(--papel); box-shadow: 0 18px 40px -18px rgb(0 0 0 / 0.45);
+  opacity: 0; transition: opacity 0.2s ease-out, translate 0.2s ease-out, display 0.2s, overlay 0.2s; transition-behavior: allow-discrete;
+}
+@supports (color: color-mix(in srgb, red 50%, blue)) {
+  .menu[popover] { background: color-mix(in srgb, var(--papel) 88%, transparent); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+}
+.menu[popover]:is(:popover-open, .\:popover-open) { opacity: 1; @starting-style { opacity: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .menu[popover] { translate: 0 -0.4rem; }
+  .menu[popover]:is(:popover-open, .\:popover-open) { translate: 0 0; @starting-style { translate: 0 -0.4rem; } }
+}
+.menu[popover]::backdrop { background: rgb(0 0 0 / 0.15); }
+.menu[popover] a { display: flex; align-items: center; gap: 0.85rem; min-block-size: 3rem; padding: 0.4rem 0.85rem; border-radius: 10px;
+  color: var(--tinta); text-decoration: none; font-size: 1.02rem; }
+.menu[popover] a:hover { background: var(--papel-2); }
+.menu[popover] svg { flex: none; color: var(--suave); }
+.menu[popover] a[aria-current="page"] { font-weight: 700; background: var(--papel-2); }
+.menu[popover] a[aria-current="page"] svg { color: var(--marca); }
+@supports not selector(:popover-open) { .menu[popover]:not(.\:popover-open) { display: none; } }
+
+.topo.largo {
+  .navegacao { order: 0; margin-inline-end: 0.5rem; }
+  .menu-botao { display: none; }
+  .menu { display: flex; gap: 0 0.95rem; }
+  .menu svg { display: none; }
+  .menu a { display: block; padding-block: 0.35rem; color: var(--suave); text-decoration: none; font-size: 0.93rem; white-space: nowrap; }
+  .menu a:hover { color: var(--tinta); text-decoration: underline; }
+  .menu a[aria-current="page"] { color: var(--tinta); font-weight: 700; text-decoration: underline; text-decoration-color: var(--marca); text-decoration-thickness: 2px; }
+}
+.topo.medindo * { transition: none !important; }
+.topo.medindo .topo-linha > * { flex-shrink: 0; }
+
+/* Recolher: só o nome some, atrás do ícone, nos primeiros 3rem de rolagem */
+@keyframes recolher-nome { 60% { opacity: 0; } to { translate: -110% 0; opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: scroll()) and (animation-range: 0% 100%) {
-    .topo::before, .marca, .marca img, .nome > span, .topo nav, .historico, .tema {
-      animation: linear both; animation-timeline: scroll(root block); animation-range: 0 7rem; }
-    .topo::before { animation-name: recolher-fundo; }
-    .marca { animation-name: recolher-marca; }
-    .marca img { animation-name: recolher-icone; }
-    .nome > span { animation-name: recolher-nome; }
-    .topo nav, .historico, .tema { animation-name: recolher-resto; }
-    /* quem navega pelo teclado vê o cabeçalho inteiro */
-    .topo:has(:focus-visible)::before, .topo:has(:focus-visible) :is(.marca, .marca img, .nome > span, nav, .historico, .tema) { animation: none; }
+    .nome > span { animation: recolher-nome linear both; animation-timeline: scroll(root block); animation-range: 0 3rem; }
+    .marca:focus-visible .nome > span { animation: none; }
   }
-  .topo::before, .marca, .marca img, .nome > span, .topo nav, .historico, .tema { transition: block-size 0.35s ease, translate 0.35s ease, scale 0.35s ease, opacity 0.25s ease; }
+  .nome > span { transition: translate 0.3s ease, opacity 0.25s ease, visibility 0.3s; }
 }
-/* sem animação ligada à rolagem (ou com movimento reduzido), topo.js marca o estado */
-.topo.rolou:not(:has(:focus-visible)) {
-  &::before { block-size: var(--recolhido); }
-  .marca { translate: 0 -0.6rem; }
-  .marca img { scale: 0.85; }
-  .nome > span { translate: -105% 0; opacity: 0; }
-  :is(nav, .historico, .tema) { opacity: 0; translate: 0 -0.75rem; pointer-events: none; }
-}
-
-/* Ícone de histórico */
-.historico { display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; border-radius: 50%; color: var(--suave); }
-.historico:hover, .historico[aria-current="page"] { color: var(--tinta); background: var(--papel-2); }
-.historico svg, .subir svg { inline-size: 1.6rem; block-size: 1.6rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.topo.rolou .marca:not(:focus-visible) .nome > span { translate: -110% 0; opacity: 0; visibility: hidden; }
 
 /* Voltar ao topo */
 .marco { position: absolute; inset-block-start: 0; inset-inline-start: 0; inline-size: 1px; visibility: hidden; pointer-events: none; }
@@ -167,13 +185,10 @@ html { scroll-padding-block-start: 4.5rem; }
   .subir { translate: 0 0.75rem; transition: opacity 0.3s ease, translate 0.3s ease, visibility 0.3s; }
   .subir.visivel { translate: 0 0; }
 }
-main { padding-block: clamp(2.5rem, 1.5rem + 4vw, 4.5rem); }
 .rodape > div { border-block-start: 1px solid var(--fio); padding-block: 1.75rem 5rem; color: var(--suave); font-size: 0.92rem; font-style: italic; }
 
 /* Botão sol/lua. SVG e animação adaptados de argyleink/gui-challenges, theme-switch (Apache-2.0) */
-.tema { justify-self: end; inline-size: 2.75rem; block-size: 2.75rem; padding: 0.55rem; border: 0; border-radius: 50%; background: none; color: var(--suave); cursor: pointer; touch-action: manipulation; }
-.tema:hover { color: var(--tinta); background: var(--papel-2); }
-.tema svg { inline-size: 100%; block-size: 100%; stroke-linecap: round; overflow: visible; }
+.tema svg { inline-size: 1.35rem; block-size: 1.35rem; stroke-linecap: round; overflow: visible; }
 .sol, .raios, .lua circle { transform-origin: center; }
 .sol { fill: currentColor; }
 .raios { stroke: currentColor; stroke-width: 2px; }
@@ -341,3 +356,87 @@ main { padding-block: clamp(2.5rem, 1.5rem + 4vw, 4.5rem); }
 dialog:modal { max-inline-size: min(30rem, calc(100% - 2rem)); padding: 1.5rem; border: 1px solid var(--fio); border-radius: 4px; background: var(--papel); color: var(--tinta); overscroll-behavior: contain; }
 dialog::backdrop { background: rgb(0 0 0 / 0.55); overflow: hidden; overscroll-behavior: contain; }
 dialog h1 { font-size: 1.4rem; }
+
+/* Página inicial */
+.home { padding-block-start: clamp(1rem, 0.5rem + 2vw, 2rem); }
+.home > section, .home .aviso { max-width: 44rem; margin-inline: auto; }
+.home-abertura { max-width: 44rem; margin-inline: auto; text-align: center; }
+.home-abertura .linha-fina { margin-inline: auto; max-width: 34rem; }
+.home section { margin-block-start: 3rem; }
+.historia p { font-size: 1.1rem; }
+.passos { padding-inline-start: 1.4rem; }
+.passos li { margin-block-end: 0.8rem; }
+.passos li::marker { color: var(--marca); font-family: "Fraunces", Georgia, serif; font-weight: 600; }
+.atalhos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 0 2rem; list-style: none; margin: 0; padding: 0; }
+.atalhos a { display: block; padding-block: 0.9rem; border-block-end: 1px solid var(--fio); color: var(--tinta); text-decoration: none; }
+.atalhos strong { display: block; font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 1.12rem; color: var(--marca); }
+.atalhos span { display: block; color: var(--suave); font-size: 0.95rem; }
+.atalhos a:hover strong { text-decoration: underline; }
+
+/* Ilustração do menino lendo (feita para o ABE). Fundo em degradê da cor do papel, para se misturar ao site. */
+.heroi { margin: 0 auto 1rem; max-inline-size: min(25rem, 88vw); }
+.leitor { display: block; inline-size: 100%; block-size: auto; overflow: visible; }
+.leitor * { transform-box: fill-box; transform-origin: center; }
+.leitor {
+  --pele: #f2c6a0; --pele-sombra: #e2a982; --contorno: #3d2c22; --cabelo: #4a3122; --camiseta: #e07a4f;
+  --calca: #2f5f8f; --tenis: #d7392f; --pagina: #fffaf0; --capa: #8a3d1f; --peca: #2566b8;
+}
+.halo-cor { stop-color: var(--papel-2); }
+.sombra { fill: var(--tinta); opacity: 0.08; }
+.leitor :is(.pele, .camiseta, .calca, .capa, .pagina, .cabelo, .tenis ellipse, .peca path) { stroke: var(--contorno); stroke-width: 3; stroke-linejoin: round; }
+.pele { fill: var(--pele); }
+.cabelo { fill: var(--cabelo); }
+.topete { fill: none; stroke: var(--cabelo); stroke-width: 5; stroke-linecap: round; }
+.camiseta { fill: var(--camiseta); }
+.calca { fill: var(--calca); }
+.calca-dobra { fill: none; stroke: var(--contorno); stroke-width: 2; opacity: 0.35; stroke-linecap: round; }
+.tenis ellipse { fill: var(--tenis); }
+.sola { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; opacity: 0.8; }
+.braco { fill: none; stroke: var(--camiseta); stroke-width: 20; stroke-linecap: round; }
+.cordao { fill: none; stroke: var(--contorno); stroke-width: 2.2; stroke-linecap: round; }
+.peca path { fill: var(--peca); stroke-width: 2.2; }
+.olhos ellipse { fill: var(--contorno); }
+.brilho-olho { fill: #fff; }
+.sobrancelha, .boca { fill: none; stroke: var(--contorno); stroke-width: 3; stroke-linecap: round; }
+.bochecha { fill: #f08f7f; opacity: 0.55; }
+.capa { fill: var(--capa); }
+.pagina { fill: var(--pagina); stroke-width: 2.5; }
+.linhas { fill: none; stroke: #cdbfa3; stroke-width: 2; stroke-linecap: round; }
+.lombada { stroke: var(--contorno); stroke-width: 2.5; }
+.mao { stroke-width: 2.5; }
+.ideia { fill: var(--marca); opacity: 0; }
+text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 18px; }
+.i2, .i4 { fill: var(--selo-promissor); }
+
+/* Entrada: a ilustração surge com uma mola; depois o livro e o colar, um de cada vez. */
+@keyframes surgir { from { scale: 0.6; } to { scale: 1; } }
+@keyframes aparecer { from { opacity: 0; } to { opacity: 1; } }
+@keyframes saltar { from { scale: 0.3; opacity: 0; } 40% { opacity: 1; } to { scale: 1; opacity: 1; } }
+/* vida depois da entrada */
+@keyframes piscar { 0%, 92%, 100% { scale: 1 1; } 95% { scale: 1 0.1; } }
+@keyframes balancar-cabeca { 0%, 100% { rotate: -2deg; } 50% { rotate: 2.5deg; } }
+@keyframes balancar-peca { 0%, 100% { rotate: -7deg; } 50% { rotate: 7deg; } }
+@keyframes virar-pagina { 0%, 62% { scale: 1 1; opacity: 1; } 78% { scale: -1 1; opacity: 1; } 84%, 100% { scale: -1 1; opacity: 0; } }
+@keyframes subir-ideia { 0% { opacity: 0; translate: 0 0; scale: 0.4; } 20% { opacity: 1; scale: 1; } 100% { opacity: 0; translate: var(--dx, 0) -70px; scale: 0.8; rotate: var(--giro, 0deg); } }
+
+.heroi { animation: aparecer 0.5s ease-out both; }
+@media (prefers-reduced-motion: no-preference) {
+  .heroi {
+    --mola: linear(0, 0.016 0.5%, 0.06 1%, 0.226 2%, 1.116 5.4%, 1.375 6.6%, 1.527 7.7%, 1.565 8.2%, 1.585 8.8%, 1.581 9.3%, 1.559 9.8%, 1.458 10.9%, 0.937 14.3%, 0.784 15.5%, 0.693 16.6%, 0.67 17.1%, 0.657 17.7%, 0.671 18.7%, 0.729 19.8%, 1.042 23.3%, 1.13 24.5%, 1.182 25.6%, 1.201 26.7%, 1.192 27.7%, 1.156 28.8%, 0.977 32.2%, 0.925 33.4%, 0.894 34.5%, 0.882 35.6%, 0.887 36.6%, 0.907 37.7%, 1.045 42.4%, 1.069 44.5%, 1.059 46.3%, 0.979 50.9%, 0.96 53.4%, 0.966 55.3%, 1.013 59.9%, 1.024 62.3%, 0.986 71.2%, 1.008 79.9%, 0.995 88.9%, 1);
+    animation: aparecer 0.45s ease-out both, surgir 1.6s ease-out both;
+    animation-timing-function: ease-out, var(--mola);
+  }
+  .livro { animation: saltar 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 0.35s both; }
+  .peca { transform-origin: top; animation: saltar 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.6s both, balancar-peca 3.2s ease-in-out 1.2s infinite; }
+  .cabeca { transform-origin: 50% 92%; animation: balancar-cabeca 5s ease-in-out 1s infinite; }
+  .olhos { animation: piscar 4.5s ease-in-out 1.6s infinite; }
+  .pagina-vira { transform-origin: left center; animation: virar-pagina 6s ease-in-out 2s infinite; }
+  .ideia { animation: subir-ideia 4.2s ease-out infinite; }
+  .i1 { --dx: -18px; --giro: -30deg; animation-delay: 1.4s; }
+  .i2 { --dx: 16px; --giro: 40deg; animation-delay: 2.3s; }
+  .i3 { --dx: -4px; animation-delay: 3.1s; }
+  .i4 { --dx: 10px; animation-delay: 4s; }
+  .i5 { --dx: -12px; animation-delay: 4.8s; }
+}
+@media (prefers-reduced-motion: reduce) { .i3 { opacity: 0.8; } }
+@media (forced-colors: active) { .leitor { forced-color-adjust: none; } }
