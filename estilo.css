@@ -398,7 +398,6 @@ dialog h1 { font-size: 1.4rem; }
 .bochecha { fill: #e7836f; opacity: 0.45; }
 .cabelo { fill: var(--cabelo); }
 .mecha { fill: none; stroke: var(--cabelo-luz); stroke-width: 4; stroke-linecap: round; }
-.topete { fill: none; stroke: var(--cabelo); stroke-width: 6; stroke-linecap: round; }
 .sobrancelha { fill: none; stroke: var(--cabelo); stroke-width: 3.5; stroke-linecap: round; }
 .boca { fill: none; stroke: #8c4a3c; stroke-width: 3.2; stroke-linecap: round; }
 .olhos ellipse { fill: #3a2a22; }
@@ -409,14 +408,20 @@ dialog h1 { font-size: 1.4rem; }
 .calca { fill: var(--calca); }
 .calca-sombra { fill: var(--calca-sombra); }
 .tenis { fill: var(--tenis); }
-.tenis-luz { fill: #e0876b; opacity: 0.8; }
+.sola { fill: #f3e6cf; }
+.bico { fill: none; stroke: #f3e6cf; stroke-width: 3; stroke-linecap: round; opacity: 0.85; }
+.cadarco { fill: none; stroke: #fff3de; stroke-width: 2.4; stroke-linecap: round; }
+.dedos { fill: none; stroke: var(--pele-sombra); stroke-width: 1.6; stroke-linecap: round; opacity: 0.7; }
 .cordao { fill: none; stroke: #6b4a32; stroke-width: 2.2; stroke-linecap: round; }
 .peca path { fill: var(--peca); }
 .peca .peca-luz { fill: none; stroke: #8fb4e3; stroke-width: 2; stroke-linecap: round; }
 .capa { fill: var(--capa); }
+.capa-esq { fill: #285a58; }
+.lombada { fill: #22504e; }
+.paginas-topo { fill: var(--pagina); }
+.emblema { fill: #e0a83a; }
+.emblema-estrela { fill: #fff3d6; }
 .pagina { fill: var(--pagina); }
-.dobra { fill: var(--dobra); opacity: 0.8; }
-.linhas { fill: none; stroke: #c4b08c; stroke-width: 2.2; stroke-linecap: round; }
 .ideia { fill: #e0a83a; opacity: 0; }
 text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 18px; fill: var(--marca); }
 .i2 { fill: #6fa3c9; }
@@ -432,7 +437,7 @@ text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-siz
 @keyframes saltar { from { scale: 0.3; opacity: 0; } 40% { opacity: 1; } to { scale: 1; opacity: 1; } }
 @keyframes piscar { 0%, 92%, 100% { scale: 1 1; } 95% { scale: 1 0.1; } }
 @keyframes balancar-peca { 0%, 100% { rotate: -7deg; } 50% { rotate: 7deg; } }
-@keyframes virar-pagina { 0%, 62% { scale: 1 1; opacity: 1; } 78% { scale: -1 1; opacity: 1; } 84%, 100% { scale: -1 1; opacity: 0; } }
+@keyframes virar-pagina { 0%, 60% { opacity: 0; scale: 1 1; } 64% { opacity: 1; scale: 1 1; } 80% { opacity: 1; scale: -1 1; } 86%, 100% { opacity: 0; scale: -1 1; } }
 @keyframes subir-ideia { 0% { opacity: 0; translate: 0 0; scale: 0.4; } 20% { opacity: 1; scale: 1; } 100% { opacity: 0; translate: var(--dx, 0) -70px; scale: 0.8; rotate: var(--giro, 0deg); } }
 
 .heroi { animation: aparecer 0.5s ease-out both; }

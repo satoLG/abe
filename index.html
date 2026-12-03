@@ -58,7 +58,7 @@
 <main class="home">
   <figure class="heroi">
     <svg class="leitor" viewBox="0 0 360 330" role="img" aria-labelledby="leitor-desc">
-      <title id="leitor-desc">Ilustração em estilo de pintura: um menino com um colar de peça de quebra-cabeça, sentado, lendo um livro.</title>
+      <title id="leitor-desc">Ilustração em estilo de pintura: um menino com um colar de peça de quebra-cabeça, sentado de pernas cruzadas, lendo um livro.</title>
       <defs>
         <!-- Guache: borda tremida de pincel, pigmento irregular e borda seca. Aplicado em grupos parados. -->
         <filter id="guache" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
@@ -103,19 +103,20 @@
       <g class="fundo" filter="url(#aguada)">
         <path class="aguada-1" d="M58 192C48 112 118 58 190 60c80 2 132 58 124 136-6 66-62 106-136 106-74 0-112-44-120-110Z"/>
         <path class="aguada-2" d="M104 150c12-52 86-70 136-48 48 20 54 92 14 124-38 30-114 24-140-14-12-18-14-42-10-62Z"/>
-        <ellipse class="chao" cx="180" cy="300" rx="122" ry="13"/>
+        <ellipse class="chao" cx="180" cy="318" rx="126" ry="11"/>
       </g>
 
       <g class="corpo" filter="url(#guache)">
-        <path class="calca" d="M86 282c8-30 56-40 94-34 38-6 86 4 94 34 2 14-8 22-22 22H108c-14 0-24-8-22-22Z"/>
-        <path class="calca-sombra" d="M106 296c22-10 52-14 74-10 22-4 52 0 74 10-8 6-18 8-30 8H136c-12 0-22-2-30-8Z"/>
-        <ellipse class="tenis" cx="98" cy="294" rx="24" ry="12"/><ellipse class="tenis" cx="262" cy="294" rx="24" ry="12"/>
-        <ellipse class="tenis-luz" cx="92" cy="289" rx="10" ry="4"/><ellipse class="tenis-luz" cx="268" cy="289" rx="10" ry="4"/>
+        <!-- pernas cruzadas: joelhos para os lados -->
+        <path class="calca" d="M158 262c-36-10-68-6-80 14-9 16 5 29 30 27l64-6Z"/>
+        <path class="calca" d="M202 262c36-10 68-6 80 14 9 16-5 29-30 27l-64-6Z"/>
+        <path class="calca-sombra" d="M80 288c8 11 28 15 52 13l38-4-1 8-61 5c-16 1-27-9-28-22Z"/>
+        <path class="calca-sombra" d="M280 288c-8 11-28 15-52 13l-38-4 1 8 61 5c16 1 27-9 28-22Z"/>
         <path class="camiseta" d="M128 262c-6-48 10-80 52-84 42 4 58 36 52 84Z"/>
         <path class="camiseta-sombra" d="M128 262c-4-34 4-60 26-74-12 20-14 48-10 74Z"/>
         <path class="camiseta-sombra" d="M162 181c8 10 28 10 36 0-4 8-12 12-18 12s-14-4-18-12Z"/>
-        <path class="braco" d="M140 200c-16 14-24 34-22 52"/>
-        <path class="braco" d="M220 200c16 14 24 34 22 52"/>
+        <path class="braco" d="M140 200c-16 14-28 32-28 50"/>
+        <path class="braco" d="M220 200c16 14 28 32 28 50"/>
       </g>
 
       <g class="rosto" filter="url(#guache)">
@@ -126,51 +127,58 @@
         <circle class="pele" cx="180" cy="118" r="54"/>
         <path class="pele-sombra suave" d="M220 92c18 22 16 56-6 74 12-24 14-50 6-74Z"/>
         <ellipse class="bochecha" cx="146" cy="145" rx="11" ry="7"/><ellipse class="bochecha" cx="214" cy="145" rx="11" ry="7"/>
-        <path class="cabelo" d="M126 118c-6-44 20-64 54-64 36 0 60 20 54 64-6-16-18-26-36-28 4 8 0 14-8 16-2-10-10-16-22-16-16 0-30 10-42 28Z"/>
-        <path class="mecha" d="M146 78c14-10 34-12 50-6M208 76c8 4 14 10 18 18"/>
-        <path class="topete" d="M176 56c-6-12 2-22 14-20-6 6-4 12 4 16"/>
+        <!-- cabelo com franja em mechas -->
+        <path class="cabelo" d="M123 124c-9-50 20-73 59-73 41 0 64 27 55 73-5-15-13-24-23-28-3 8-11 11-19 7-3-8-11-12-19-7-6 8-17 10-25 5-13 5-22 13-28 23Z"/>
+        <path class="mecha" d="M148 70c13-9 32-11 48-6M212 70c9 5 15 12 18 21M140 84c-5 6-8 13-9 20"/>
         <path class="sobrancelha" d="M152 116q9-5 18-1M190 115q9-4 18 1"/>
         <path class="boca" d="M171 150q9 9 18 0"/>
       </g>
 
+      <!-- livro visto por trás: as páginas ficam viradas para o menino -->
+      <g class="livro" filter="url(#guache)">
+        <path class="paginas-topo" d="M112 230c22-4 46-1 68 9 22-10 46-13 68-9l-3-7c-22-4-44-1-65 8-21-9-43-12-65-8Z"/>
+        <path class="capa capa-esq" d="M180 240c-22-10-46-13-68-10-4 20-4 40 0 60 22-3 46 0 68 10Z"/>
+        <path class="capa" d="M180 240c22-10 46-13 68-10 4 20 4 40 0 60-22-3-46 0-68 10Z"/>
+        <path class="lombada" d="M176 240h8v60h-8Z"/>
+        <circle class="emblema" cx="214" cy="266" r="9"/>
+        <path class="emblema-estrela" d="M214 259.5l1.9 4.3 4.6.4-3.5 3 1.1 4.5-4.1-2.4-4.1 2.4 1.1-4.5-3.5-3 4.6-.4Z"/>
+      </g>
 
-      <g class="livro">
-        <g filter="url(#guache)">
-          <path class="capa" d="M180 238c-20-12-46-16-70-12v52c24-4 50 0 70 12 20-12 46-16 70-12v-52c-24-4-50 0-70 12Z"/>
-          <path class="pagina" d="M180 236c-18-10-40-13-62-10v46c22-3 44 0 62 10Z"/>
-          <path class="pagina" d="M180 236c18-10 40-13 62-10v46c-22-3-44 0-62 10Z"/>
-          <path class="dobra" d="M180 236c-6-3-12-5-18-6v46c6 1 12 3 18 6Z"/>
-          <path class="dobra" d="M180 236c6-3 12-5 18-6v46c-6 1-12 3-18 6Z"/>
-          <path class="linhas" d="M128 238c14-1 26 1 34 4M128 248c14-1 26 1 34 4M128 258c14-1 24 1 30 3M198 242c12-4 24-5 34-4M198 252c12-4 24-5 34-4M200 262c10-3 20-4 30-3"/>
-        </g>
+      <!-- tênis de lado, bico para fora (pernas cruzadas) -->
+      <g class="pes" filter="url(#guache)">
+        <path class="tenis" d="M180 302c0-10-6-17-17-17h-9c-7 0-11 4-15 9l-12 4c-7 2-11 6-11 11v1h64Z"/>
+        <path class="tenis" d="M180 302c0-10 6-17 17-17h9c7 0 11 4 15 9l12 4c7 2 11 6 11 11v1h-64Z"/>
+        <path class="sola" d="M115 308h65v4c0 3-2 5-5 5h-55c-3 0-5-2-5-5Z"/>
+        <path class="sola" d="M245 308h-65v4c0 3 2 5 5 5h55c3 0 5-2 5-5Z"/>
+        <path class="bico" d="M116 306c2-5 7-8 14-9"/><path class="bico" d="M244 306c-2-5-7-8-14-9"/>
+        <path class="cadarco" d="M146 291l5 7M153 289l5 7M160 288l4 7M214 291l-5 7M207 289l-5 7M200 288l-4 7"/>
       </g>
 
       <rect class="grao-papel" width="360" height="330" filter="url(#papel)" mask="url(#esmaecer)"/>
     </svg>
     <svg class="leitor leitor-vivo" viewBox="0 0 360 330" aria-hidden="true">
       <g class="olhos">
-        <ellipse cx="161" cy="132" rx="5.5" ry="5"/><ellipse cx="199" cy="132" rx="5.5" ry="5"/>
-        <circle class="brilho-olho" cx="163" cy="130.5" r="1.6"/><circle class="brilho-olho" cx="201" cy="130.5" r="1.6"/>
+        <ellipse cx="161" cy="133" rx="5.5" ry="4.6"/><ellipse cx="199" cy="133" rx="5.5" ry="4.6"/>
+        <circle class="brilho-olho" cx="163" cy="132" r="1.5"/><circle class="brilho-olho" cx="201" cy="132" r="1.5"/>
       </g>
-      <path class="cordao" filter="url(#guache-leve)" d="M156 184c6 20 14 28 24 30 10-2 18-10 24-30"/>
+      <path class="cordao" filter="url(#guache-leve)" d="M156 184c6 14 14 20 24 22 10-2 18-8 24-22"/>
       <g class="peca" filter="url(#guache-leve)">
-        <path d="M166 209h9a5 5 0 1 1 10 0h9v9a5 5 0 1 0 0 10v9h-28Z"/>
-        <path class="peca-luz" d="M170 213h6v6"/>
+        <path d="M168 203h7.5a4.5 4.5 0 1 1 9 0h7.5v7.5a4.5 4.5 0 1 0 0 9v7.5h-24Z"/>
+        <path class="peca-luz" d="M172 207h5v5"/>
       </g>
-      <g class="livro-vivo">
-        <path class="pagina pagina-vira" filter="url(#guache-leve)" d="M180 236c18-10 40-13 62-10v46c-22-3-44 0-62 10Z"/>
-      </g>
+      <!-- página virando, vista por cima da borda do livro -->
+      <path class="pagina pagina-vira" filter="url(#guache-leve)" d="M180 238c8-14 26-26 50-24-20 4-36 14-46 26Z"/>
       <g class="maos" filter="url(#guache)">
-        <circle class="pele" cx="114" cy="254" r="11"/><circle class="pele" cx="246" cy="254" r="11"/>
+        <ellipse class="pele" cx="112" cy="254" rx="10" ry="13"/><ellipse class="pele" cx="248" cy="254" rx="10" ry="13"/>
+        <path class="dedos" d="M106 248h8M106 254h8M246 248h8M246 254h8"/>
       </g>
       <g class="ideias">
-        <path class="ideia i1" d="M150 212l2.2 5 5 2.2-5 2.2-2.2 5-2.2-5-5-2.2 5-2.2Z"/>
-        <path class="ideia i2" d="M212 206l1.8 4 4 1.8-4 1.8-1.8 4-1.8-4-4-1.8 4-1.8Z"/>
-        <text class="ideia i3" x="174" y="214">A</text>
-        <path class="ideia i4" d="M196 214c-3-4-9-2-8 3 1 4 8 8 8 8s7-4 8-8c1-5-5-7-8-3Z"/>
-        <text class="ideia i5" x="132" y="220">b</text>
+        <path class="ideia i1" d="M150 218l2.2 5 5 2.2-5 2.2-2.2 5-2.2-5-5-2.2 5-2.2Z"/>
+        <path class="ideia i2" d="M212 212l1.8 4 4 1.8-4 1.8-1.8 4-1.8-4-4-1.8 4-1.8Z"/>
+        <text class="ideia i3" x="174" y="222">A</text>
+        <path class="ideia i4" d="M196 220c-3-4-9-2-8 3 1 4 8 8 8 8s7-4 8-8c1-5-5-7-8-3Z"/>
+        <text class="ideia i5" x="132" y="226">b</text>
       </g>
-
     </svg>
   </figure>
 
