@@ -94,7 +94,7 @@ main { padding-block: clamp(2.5rem, 1.5rem + 4vw, 4.5rem); }
 /* Cabeçalho: uma linha só, sempre no topo, translúcido. Ao rolar, o nome desliza para trás do ícone.
    A altura nunca muda, então nada da página passa por baixo do texto. Base: guia "navbar" (Modern Web Guidance). */
 html { scroll-padding-block-start: 4.5rem; }
-.topo { position: sticky; inset-block-start: 0; z-index: 5; border-block-end: 1px solid var(--fio); background: var(--papel); }
+.topo { position: sticky; inset-block-start: 0; z-index: 5; background: var(--papel); }
 @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) and (color: color-mix(in srgb, red 50%, blue)) {
   .topo { background: color-mix(in srgb, var(--papel) 70%, transparent); -webkit-backdrop-filter: blur(16px) saturate(1.6); backdrop-filter: blur(16px) saturate(1.6); }
 }
@@ -358,7 +358,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.55); overflow: hidden; overscroll-b
 dialog h1 { font-size: 1.4rem; }
 
 /* Página inicial */
-.home { padding-block-start: clamp(1rem, 0.5rem + 2vw, 2rem); }
+.home { padding-block-start: clamp(0.25rem, 1vw, 1rem); }
 .home > section, .home .aviso { max-width: 44rem; margin-inline: auto; }
 .home-abertura { max-width: 44rem; margin-inline: auto; text-align: center; }
 .home-abertura .linha-fina { margin-inline: auto; max-width: 34rem; }
@@ -413,8 +413,8 @@ dialog h1 { font-size: 1.4rem; }
 .pe-sulco { fill: none; stroke: #cdb48c; stroke-width: 2; stroke-linecap: round; }
 .dedos { fill: none; stroke: var(--pele-sombra); stroke-width: 1.6; stroke-linecap: round; opacity: 0.7; }
 .cordao path { fill: none; stroke-linecap: round; }
-.cordao-borda { stroke: #6b3f2a; stroke-width: 9; opacity: 0.55; }
-.cordao-fita { stroke: url(#quebra-cabeca); stroke-width: 7; }
+.cordao-borda { stroke: #6b3f2a; stroke-width: 10.5; opacity: 0.5; }
+.cordao-fita { stroke: url(#quebra-cabeca); stroke-width: 8.5; }
 .peca path { fill: var(--peca); }
 .peca .peca-luz { fill: none; stroke: #8fb4e3; stroke-width: 2; stroke-linecap: round; }
 .capa { fill: var(--capa); }
@@ -439,8 +439,7 @@ text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-siz
 @keyframes saltar { from { scale: 0.3; opacity: 0; } 40% { opacity: 1; } to { scale: 1; opacity: 1; } }
 @keyframes piscar { 0%, 92%, 100% { scale: 1 1; } 95% { scale: 1 0.1; } }
 @keyframes balancar-peca { 0%, 100% { rotate: -7deg; } 50% { rotate: 7deg; } }
-@keyframes virar-pagina { 0%, 60% { opacity: 0; scale: 1 1; } 64% { opacity: 1; scale: 1 1; } 80% { opacity: 1; scale: -1 1; } 86%, 100% { opacity: 0; scale: -1 1; } }
-@keyframes balancar-pe { 0%, 100% { rotate: -6deg; } 50% { rotate: 6deg; } }
+@keyframes balancar-pe { 0%, 100% { rotate: -9deg; } 50% { rotate: 9deg; } }
 @keyframes subir-ideia { 0% { opacity: 0; translate: 0 0; scale: 0.4; } 20% { opacity: 1; scale: 1; } 100% { opacity: 0; translate: var(--dx, 0) -70px; scale: 0.8; rotate: var(--giro, 0deg); } }
 
 .heroi { animation: aparecer 0.5s ease-out both; }
@@ -451,10 +450,9 @@ text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-siz
     animation-timing-function: cubic-bezier(0.22, 0.8, 0.3, 1), var(--mola);
   }
   .peca { transform-origin: top; animation: saltar 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.8s both, balancar-peca 3.4s ease-in-out 1.4s infinite; }
-  .pe-mexe { transform-origin: bottom center; animation: balancar-pe 2.6s ease-in-out 1.2s infinite; }
+  .pe-mexe { transform-box: view-box; transform-origin: 0 0; animation: balancar-pe 2.6s ease-in-out 1.2s infinite; }
   .pe-dir .pe-mexe { animation-delay: -0.1s; }
   .olhos { animation: piscar 4.5s ease-in-out 1.8s infinite; }
-  .pagina-vira { transform-origin: left center; animation: virar-pagina 6s ease-in-out 2.2s infinite; }
   .ideia { animation: subir-ideia 4.2s ease-out infinite; }
   .i1 { --dx: -18px; --giro: -30deg; animation-delay: 1.6s; }
   .i2 { --dx: 16px; --giro: 40deg; animation-delay: 2.5s; }
