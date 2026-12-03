@@ -110,14 +110,14 @@
       <g class="fundo" filter="url(#aguada)">
         <path class="aguada-1" d="M58 192C48 112 118 58 190 60c80 2 132 58 124 136-6 66-62 106-136 106-74 0-112-44-120-110Z"/>
         <path class="aguada-2" d="M104 150c12-52 86-70 136-48 48 20 54 92 14 124-38 30-114 24-140-14-12-18-14-42-10-62Z"/>
-        <ellipse class="chao" cx="180" cy="325" rx="118" ry="8"/>
+        <ellipse class="chao" cx="180" cy="322" rx="100" ry="9"/>
       </g>
 
       <g class="corpo" filter="url(#guache)">
-        <!-- sentado no chão, joelhos para cima atrás do livro: quadril dos lados e canelas por baixo -->
-        <path class="calca-sombra" d="M118 322c-12-4-16-16-12-28 4-10 14-14 26-14h96c12 0 22 4 26 14 4 12 0 24-12 28Z"/>
-        <rect class="calca" x="143" y="270" width="30" height="44" rx="13"/>
-        <rect class="calca" x="187" y="270" width="30" height="44" rx="13"/>
+        <!-- quadril e coxas: sentado, pernas juntas para a frente -->
+        <path class="calca" d="M140 258c-12 4-18 18-17 34 1 14 8 24 20 26h74c12-2 19-12 20-26 1-16-5-30-17-34Z"/>
+        <path class="calca-sombra" d="M124 302c3 9 10 15 19 16h74c9-1 16-7 19-16-5 5-12 8-19 8h-74c-7 0-14-3-19-8Z"/>
+        <path class="calca-sombra" d="M178 296h4v26h-4Z"/>
         <path class="camiseta" d="M128 262c-6-48 10-80 52-84 42 4 58 36 52 84Z"/>
         <path class="camiseta-sombra" d="M128 262c-4-34 4-60 26-74-12 20-14 48-10 74Z"/>
         <path class="camiseta-sombra" d="M162 181c8 10 28 10 36 0-4 8-12 12-18 12s-14-4-18-12Z"/>
@@ -167,19 +167,21 @@
       </g>
       <!-- página virando, vista por cima da borda do livro -->
       <path class="pagina pagina-vira" filter="url(#guache-leve)" d="M180 238c8-14 26-26 50-24-20 4-36 14-46 26Z"/>
-      <!-- tênis de frente, apoiados no chão, batendo de leve -->
+      <!-- pés para cima, sola virada para quem olha, balançando -->
       <g class="pes" filter="url(#guache-leve)">
-        <g class="pe-mexe">
-          <path class="pe-cabedal" d="M137 322c0-12 9-20 21-20s21 8 21 20Z"/>
-          <path class="pe-bico" d="M146 320c0-6 5-10 12-10s12 4 12 10Z"/>
-          <path class="pe-sola" d="M135 319h46v5c0 2-2 4-4 4h-38c-2 0-4-2-4-4Z"/>
-          <path class="pe-cadarco" d="M152 306l12 0M151 310h14"/>
+        <g transform="translate(165 326) rotate(-8) scale(1.25)">
+          <g class="pe-mexe">
+            <path class="pe-cabedal" d="M0 0c-7 0-9-5-9-10 0-5 2-8 1-12-1-4-3-7-3-11 0-7 5-11 11-11s11 4 11 11c0 4-2 7-3 11-1 4 1 7 1 12 0 5-2 10-9 10Z"/>
+            <path class="pe-sola" d="M0 0c-7 0-9-5-9-10 0-5 2-8 1-12-1-4-3-7-3-11 0-7 5-11 11-11s11 4 11 11c0 4-2 7-3 11-1 4 1 7 1 12 0 5-2 10-9 10Z"/>
+            <path class="pe-sulco" d="M-6 -36h12M-7 -30h14M-6 -24h12M-4 -9h8M-5 -4h10"/>
+          </g>
         </g>
-        <g class="pe-mexe pe-dir">
-          <path class="pe-cabedal" d="M181 322c0-12 9-20 21-20s21 8 21 20Z"/>
-          <path class="pe-bico" d="M190 320c0-6 5-10 12-10s12 4 12 10Z"/>
-          <path class="pe-sola" d="M179 319h46v5c0 2-2 4-4 4h-38c-2 0-4-2-4-4Z"/>
-          <path class="pe-cadarco" d="M196 306l12 0M195 310h14"/>
+        <g class="pe-dir" transform="translate(195 326) rotate(8) scale(-1.25 1.25)">
+          <g class="pe-mexe">
+            <path class="pe-cabedal" d="M0 0c-7 0-9-5-9-10 0-5 2-8 1-12-1-4-3-7-3-11 0-7 5-11 11-11s11 4 11 11c0 4-2 7-3 11-1 4 1 7 1 12 0 5-2 10-9 10Z"/>
+            <path class="pe-sola" d="M0 0c-7 0-9-5-9-10 0-5 2-8 1-12-1-4-3-7-3-11 0-7 5-11 11-11s11 4 11 11c0 4-2 7-3 11-1 4 1 7 1 12 0 5-2 10-9 10Z"/>
+            <path class="pe-sulco" d="M-6 -36h12M-7 -30h14M-6 -24h12M-4 -9h8M-5 -4h10"/>
+          </g>
         </g>
       </g>
       <g class="maos" filter="url(#guache)">
