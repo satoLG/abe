@@ -408,9 +408,9 @@ dialog h1 { font-size: 1.4rem; }
 .calca { fill: var(--calca); }
 .calca-sombra { fill: var(--calca-sombra); }
 .tenis { fill: var(--tenis); }
-.sola { fill: #f3e6cf; }
-.bico { fill: none; stroke: #f3e6cf; stroke-width: 3; stroke-linecap: round; opacity: 0.85; }
-.cadarco { fill: none; stroke: #fff3de; stroke-width: 2.4; stroke-linecap: round; }
+.pe-cabedal { fill: var(--tenis); stroke: var(--tenis); stroke-width: 6; stroke-linejoin: round; }
+.pe-sola { fill: #f3e6cf; }
+.pe-sulco { fill: none; stroke: #cdb48c; stroke-width: 2; stroke-linecap: round; }
 .dedos { fill: none; stroke: var(--pele-sombra); stroke-width: 1.6; stroke-linecap: round; opacity: 0.7; }
 .cordao path { fill: none; stroke-linecap: round; }
 .cordao-borda { stroke: #6b3f2a; stroke-width: 9; opacity: 0.55; }
@@ -440,6 +440,7 @@ text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-siz
 @keyframes piscar { 0%, 92%, 100% { scale: 1 1; } 95% { scale: 1 0.1; } }
 @keyframes balancar-peca { 0%, 100% { rotate: -7deg; } 50% { rotate: 7deg; } }
 @keyframes virar-pagina { 0%, 60% { opacity: 0; scale: 1 1; } 64% { opacity: 1; scale: 1 1; } 80% { opacity: 1; scale: -1 1; } 86%, 100% { opacity: 0; scale: -1 1; } }
+@keyframes balancar-pe { 0%, 100% { rotate: -7deg; } 50% { rotate: 7deg; } }
 @keyframes subir-ideia { 0% { opacity: 0; translate: 0 0; scale: 0.4; } 20% { opacity: 1; scale: 1; } 100% { opacity: 0; translate: var(--dx, 0) -70px; scale: 0.8; rotate: var(--giro, 0deg); } }
 
 .heroi { animation: aparecer 0.5s ease-out both; }
@@ -450,6 +451,8 @@ text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-siz
     animation-timing-function: cubic-bezier(0.22, 0.8, 0.3, 1), var(--mola);
   }
   .peca { transform-origin: top; animation: saltar 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.8s both, balancar-peca 3.4s ease-in-out 1.4s infinite; }
+  .pe-mexe { transform-origin: bottom center; animation: balancar-pe 2.6s ease-in-out 1.2s infinite; }
+  .pe-dir .pe-mexe { animation-delay: -0.1s; }
   .olhos { animation: piscar 4.5s ease-in-out 1.8s infinite; }
   .pagina-vira { transform-origin: left center; animation: virar-pagina 6s ease-in-out 2.2s infinite; }
   .ideia { animation: subir-ideia 4.2s ease-out infinite; }

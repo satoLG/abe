@@ -114,11 +114,9 @@
       </g>
 
       <g class="corpo" filter="url(#guache)">
-        <!-- pernas cruzadas: joelhos para os lados -->
-        <path class="calca" d="M158 262c-36-10-68-6-80 14-9 16 5 29 30 27l64-6Z"/>
-        <path class="calca" d="M202 262c36-10 68-6 80 14 9 16-5 29-30 27l-64-6Z"/>
-        <path class="calca-sombra" d="M80 288c8 11 28 15 52 13l38-4-1 8-61 5c-16 1-27-9-28-22Z"/>
-        <path class="calca-sombra" d="M280 288c-8 11-28 15-52 13l-38-4 1 8 61 5c16 1 27-9 28-22Z"/>
+        <!-- pernas esticadas para a frente, abertas em V -->
+        <path class="calca" d="M132 258c-30 4-46 26-44 56h44c4-14 18-20 48-20s44 6 48 20h44c2-30-14-52-44-56Z"/>
+        <path class="calca-sombra" d="M138 314c6-11 21-17 42-17s36 6 42 17Z"/>
         <path class="camiseta" d="M128 262c-6-48 10-80 52-84 42 4 58 36 52 84Z"/>
         <path class="camiseta-sombra" d="M128 262c-4-34 4-60 26-74-12 20-14 48-10 74Z"/>
         <path class="camiseta-sombra" d="M162 181c8 10 28 10 36 0-4 8-12 12-18 12s-14-4-18-12Z"/>
@@ -151,16 +149,6 @@
         <path class="emblema-estrela" d="M214 259.5l1.9 4.3 4.6.4-3.5 3 1.1 4.5-4.1-2.4-4.1 2.4 1.1-4.5-3.5-3 4.6-.4Z"/>
       </g>
 
-      <!-- tênis de lado, bico para fora (pernas cruzadas) -->
-      <g class="pes" filter="url(#guache)">
-        <path class="tenis" d="M180 302c0-10-6-17-17-17h-9c-7 0-11 4-15 9l-12 4c-7 2-11 6-11 11v1h64Z"/>
-        <path class="tenis" d="M180 302c0-10 6-17 17-17h9c7 0 11 4 15 9l12 4c7 2 11 6 11 11v1h-64Z"/>
-        <path class="sola" d="M115 308h65v4c0 3-2 5-5 5h-55c-3 0-5-2-5-5Z"/>
-        <path class="sola" d="M245 308h-65v4c0 3 2 5 5 5h55c3 0 5-2 5-5Z"/>
-        <path class="bico" d="M116 306c2-5 7-8 14-9"/><path class="bico" d="M244 306c-2-5-7-8-14-9"/>
-        <path class="cadarco" d="M146 291l5 7M153 289l5 7M160 288l4 7M214 291l-5 7M207 289l-5 7M200 288l-4 7"/>
-      </g>
-
       <rect class="grao-papel" width="360" height="330" filter="url(#papel)" mask="url(#esmaecer)"/>
     </svg>
     <svg class="leitor leitor-vivo" viewBox="0 0 360 330" aria-hidden="true">
@@ -178,6 +166,23 @@
       </g>
       <!-- página virando, vista por cima da borda do livro -->
       <path class="pagina pagina-vira" filter="url(#guache-leve)" d="M180 238c8-14 26-26 50-24-20 4-36 14-46 26Z"/>
+      <!-- pés para cima, sola virada para quem olha, balançando -->
+      <g class="pes" filter="url(#guache-leve)">
+        <g transform="translate(108 318) rotate(-14)">
+          <g class="pe-mexe">
+            <path class="pe-cabedal" d="M0 0c-7 0-9-5-9-10 0-5 2-8 1-12-1-4-3-7-3-11 0-7 5-11 11-11s11 4 11 11c0 4-2 7-3 11-1 4 1 7 1 12 0 5-2 10-9 10Z"/>
+            <path class="pe-sola" d="M0 0c-7 0-9-5-9-10 0-5 2-8 1-12-1-4-3-7-3-11 0-7 5-11 11-11s11 4 11 11c0 4-2 7-3 11-1 4 1 7 1 12 0 5-2 10-9 10Z"/>
+            <path class="pe-sulco" d="M-6 -36h12M-7 -30h14M-6 -24h12M-4 -9h8M-5 -4h10"/>
+          </g>
+        </g>
+        <g class="pe-dir" transform="translate(252 318) rotate(14) scale(-1 1)">
+          <g class="pe-mexe">
+            <path class="pe-cabedal" d="M0 0c-7 0-9-5-9-10 0-5 2-8 1-12-1-4-3-7-3-11 0-7 5-11 11-11s11 4 11 11c0 4-2 7-3 11-1 4 1 7 1 12 0 5-2 10-9 10Z"/>
+            <path class="pe-sola" d="M0 0c-7 0-9-5-9-10 0-5 2-8 1-12-1-4-3-7-3-11 0-7 5-11 11-11s11 4 11 11c0 4-2 7-3 11-1 4 1 7 1 12 0 5-2 10-9 10Z"/>
+            <path class="pe-sulco" d="M-6 -36h12M-7 -30h14M-6 -24h12M-4 -9h8M-5 -4h10"/>
+          </g>
+        </g>
+      </g>
       <g class="maos" filter="url(#guache)">
         <ellipse class="pele" cx="112" cy="254" rx="10" ry="13"/><ellipse class="pele" cx="248" cy="254" rx="10" ry="13"/>
         <path class="dedos" d="M106 248h8M106 254h8M246 248h8M246 254h8"/>
