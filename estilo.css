@@ -412,7 +412,9 @@ dialog h1 { font-size: 1.4rem; }
 .bico { fill: none; stroke: #f3e6cf; stroke-width: 3; stroke-linecap: round; opacity: 0.85; }
 .cadarco { fill: none; stroke: #fff3de; stroke-width: 2.4; stroke-linecap: round; }
 .dedos { fill: none; stroke: var(--pele-sombra); stroke-width: 1.6; stroke-linecap: round; opacity: 0.7; }
-.cordao { fill: none; stroke: #6b4a32; stroke-width: 2.2; stroke-linecap: round; }
+.cordao path { fill: none; stroke-linecap: round; }
+.cordao-borda { stroke: #6b3f2a; stroke-width: 9; opacity: 0.55; }
+.cordao-fita { stroke: url(#quebra-cabeca); stroke-width: 7; }
 .peca path { fill: var(--peca); }
 .peca .peca-luz { fill: none; stroke: #8fb4e3; stroke-width: 2; stroke-linecap: round; }
 .capa { fill: var(--capa); }

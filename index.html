@@ -96,6 +96,13 @@
         <radialGradient id="esmaecer-cor" cx="50%" cy="55%" r="50%">
           <stop offset="0.55" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
         </radialGradient>
+        <!-- fita do colar: peças de quebra-cabeça coloridas encaixadas -->
+        <pattern id="quebra-cabeca" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+          <rect width="5" height="5" fill="#d9573f"/><rect x="5" width="5" height="5" fill="#e8b83a"/>
+          <rect y="5" width="5" height="5" fill="#4a9a6a"/><rect x="5" y="5" width="5" height="5" fill="#3d6fb0"/>
+          <circle cx="5" cy="2.5" r="1.3" fill="#d9573f"/><circle cx="7.5" cy="5" r="1.3" fill="#e8b83a"/>
+          <circle cx="5" cy="7.5" r="1.3" fill="#3d6fb0"/><circle cx="2.5" cy="5" r="1.3" fill="#4a9a6a"/>
+        </pattern>
         <mask id="esmaecer"><rect width="360" height="330" fill="url(#esmaecer-cor)"/></mask>
       </defs>
 
@@ -161,7 +168,10 @@
         <ellipse cx="161" cy="133" rx="5.5" ry="4.6"/><ellipse cx="199" cy="133" rx="5.5" ry="4.6"/>
         <circle class="brilho-olho" cx="163" cy="132" r="1.5"/><circle class="brilho-olho" cx="201" cy="132" r="1.5"/>
       </g>
-      <path class="cordao" filter="url(#guache-leve)" d="M156 184c6 14 14 20 24 22 10-2 18-8 24-22"/>
+      <g class="cordao" filter="url(#guache-leve)">
+        <path class="cordao-borda" d="M155 183c6 14 15 21 25 23 10-2 19-9 25-23"/>
+        <path class="cordao-fita" d="M155 183c6 14 15 21 25 23 10-2 19-9 25-23"/>
+      </g>
       <g class="peca" filter="url(#guache-leve)">
         <path d="M168 203h7.5a4.5 4.5 0 1 1 9 0h7.5v7.5a4.5 4.5 0 1 0 0 9v7.5h-24Z"/>
         <path class="peca-luz" d="M172 207h5v5"/>
