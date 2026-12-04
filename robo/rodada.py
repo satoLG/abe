@@ -402,7 +402,11 @@ def reunir_estudos(perguntas, consultas, fontes):
             art = artigos[pmid]
             fid = por_pmid.get(pmid)
             if not fid:
-                conteudo = pubmed.texto_completo(art['pmc']) if art['pmc'] else None
+                manual = TEXTOS / f'pmid-{pmid}.txt'  # texto convertido de um PDF baixado pelo responsável
+                if manual.exists():
+                    conteudo = manual.read_text(encoding='utf-8')
+                else:
+                    conteudo = pubmed.texto_completo(art['pmc']) if art['pmc'] else None
                 if not conteudo:
                     sem_texto[pmid] = f"{art['titulo']} ({art['ano']}) https://pubmed.ncbi.nlm.nih.gov/{pmid}/"
                     continue

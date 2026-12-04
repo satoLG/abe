@@ -27,8 +27,8 @@ def ficha(fid, artigo, temas, julgamento, hoje):
     return {
         'id': fid, 'titulo': artigo['titulo'], 'autores': artigo['autores'], 'ano': artigo['ano'], 'veiculo': artigo['veiculo'],
         'tipo': artigo['tipo'], 'nivel_evidencia': artigo['nivel'], 'temas': temas, 'faixa_etaria': 'todas', 'idioma': 'en',
-        'url': f"https://pmc.ncbi.nlm.nih.gov/articles/{artigo['pmc']}/", 'doi': artigo['doi'], 'pmid': artigo['pmid'],
-        'acesso': 'aberto', 'status_verificacao': 'texto_lido',
+        'url': f"https://pmc.ncbi.nlm.nih.gov/articles/{artigo['pmc']}/" if artigo['pmc'] else f"https://pubmed.ncbi.nlm.nih.gov/{artigo['pmid']}/", 'doi': artigo['doi'], 'pmid': artigo['pmid'],
+        'acesso': 'aberto' if artigo['pmc'] else 'pago', 'status_verificacao': 'texto_lido',
         'achados_via_busca': texto(julgamento.get('resumo_da_fonte')),
         'limitacoes_conhecidas': texto(julgamento.get('limitacoes_da_fonte')),
         'verificar': ['conferência por especialista'], 'lido_em': hoje,

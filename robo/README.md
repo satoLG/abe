@@ -15,7 +15,7 @@ Pasta fora do site (`.vercelignore`).
 - `testes/` — `node --test robo/testes/admin.test.mjs`, `python robo/testes/rodada_test.py`, `node robo/testes/servidor.mjs` (tela com GitHub de mentira).
 
 ## Temas pedidos
-`rodada.py temas` atende pedidos feitos na tela de admin (issues com marca). A skill `skills/planejar-tema/` vira o pedido em perguntas de sim ou não e consultas; a skill `skills/selecionar-estudos/` escolhe pelos resumos; entram até 3 perguntas e 3 textos por pergunta, sem limite de data, aceitando estudo observacional. Cada pedido roda uma vez só; se falhar, precisa ser reenviado. Sem pedido, não chama o Claude. A chave da tela e a do notebook precisam da permissão Issues.
+`rodada.py temas` atende pedidos feitos na tela de admin (issues com marca). A skill `skills/planejar-tema/` vira o pedido em perguntas de sim ou não e consultas; a skill `skills/selecionar-estudos/` escolhe pelos resumos; entram até 3 perguntas e 3 textos por pergunta, sem limite de data, aceitando estudo observacional. Estudo sem texto aberto entra se houver `pmid-<número>.txt` (PDF convertido) na pasta de textos. Cada pedido roda uma vez só; se falhar, precisa ser reenviado. Sem pedido, não chama o Claude. A chave da tela e a do notebook precisam da permissão Issues.
 
 ## Fluxo
 1. O pesquisador abre uma proposta.
