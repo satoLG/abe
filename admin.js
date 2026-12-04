@@ -14,8 +14,39 @@ async function api(corpo) {
   return dados;
 }
 
+// abas no padrão ARIA, com a seleção seguindo o foco (guia "tabs")
+const abas = [...document.querySelectorAll('[role="tab"]')];
+const painelDe = aba => document.querySelector(`[role="tabpanel"][aria-labelledby="${aba.id}"]`);
+
+function selecionar(escolhida) {
+  for (const aba of abas) {
+    const ativa = aba === escolhida;
+    const painel = painelDe(aba);
+    aba.setAttribute('aria-selected', String(ativa));
+    aba.tabIndex = ativa ? 0 : -1;
+    if (ativa) { painel.removeAttribute('hidden'); painel.tabIndex = 0; }
+    else { painel.hidden = 'until-found'; painel.removeAttribute('tabindex'); }
+  }
+}
+
+for (const [i, aba] of abas.entries()) {
+  aba.addEventListener('click', () => selecionar(aba));
+  aba.addEventListener('keydown', e => {
+    const destino = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: abas.length - 1 }[e.key];
+    if (destino === undefined) return;
+    e.preventDefault();
+    const outra = abas.at(destino % abas.length);
+    selecionar(outra);
+    outra.focus();
+  });
+  painelDe(aba).addEventListener('beforematch', () => selecionar(aba));
+}
+
+const contar = (id, nome, n) => { $(id).textContent = n ? `${nome} (${n})` : nome; };
+
 function mostrarEntrada() {
   $('painel').hidden = true;
+  selecionar(abas[0]);
   $('abertas').replaceChildren();
   $('decididas').replaceChildren();
   $('pedidos').replaceChildren();
@@ -39,7 +70,9 @@ async function carregar(aviso = '') {
     $('decididas').replaceChildren(...(decididas.length ? decididas.map(decidida) : [el('li', 'Nenhuma ainda.', 'mut')]));
     $('pedidos').replaceChildren(...(pedidos === null
       ? [el('li', 'Não deu para ler os pedidos. A chave do GitHub precisa da permissão Issues (leitura e escrita).', 'destaque')]
-      : pedidos.map(pedido)));
+      : pedidos.length ? pedidos.map(pedido) : [el('li', 'Nenhum pedido ainda.', 'mut')]));
+    contar('aba-aprovacoes', 'Aprovações', abertas.length);
+    contar('aba-temas', 'Pedidos de tema', pedidos?.filter(p => p.aberto).length ?? 0);
     estado(aviso || `${abertas.length} proposta(s) esperando decisão.`);
   } catch (e) {
     if (e.status === 401) { mostrarEntrada(); estado(aviso); } else estado(e.message);
