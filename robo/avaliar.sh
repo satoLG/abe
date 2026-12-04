@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Avaliação de evidência do ABE com o Claude Sonnet mais atual (apelido "sonnet" do Claude Code).
 #
-# Uso: avaliar.sh PASTA_DE_ENTRADA [avaliar|planejar]
+# Uso: avaliar.sh PASTA_DE_ENTRADA [avaliar|planejar|selecionar]
 #   planejar: PASTA_DE_ENTRADA/pedido.json vira perguntas e consultas (skill planejar-tema)
 #   PASTA_DE_ENTRADA/afirmacoes.json  (sem os selos atuais, para a avaliação ser às cegas)
 #   PASTA_DE_ENTRADA/textos/<id-da-fonte>.txt
@@ -14,6 +14,7 @@ TAREFA="${2:-avaliar}"
 case "$TAREFA" in
   avaliar) SKILL=avaliar-evidencia ;;
   planejar) SKILL=planejar-tema ;;
+  selecionar) SKILL=selecionar-estudos ;;
   *) echo "tarefa desconhecida: $TAREFA" >&2; exit 2 ;;
 esac
 CLAUDE_BIN=/home/agent/.local/bin/claude
@@ -36,7 +37,9 @@ sudo -n cp -r "$BASE/skills/$SKILL" "$JOB/.claude/skills/"
 sudo -n cp -r "$ENTRADA/." "$JOB/"
 sudo -n chown -R agent:agent "$JOB"
 
-if [ "$TAREFA" = planejar ]; then
+if [ "$TAREFA" = selecionar ]; then
+  PROMPT='Use a skill selecionar-estudos (.claude/skills/selecionar-estudos/SKILL.md). Leia pedido.json por inteiro, em partes se precisar, e grave a saída em resultado.json, como a skill descreve.'
+elif [ "$TAREFA" = planejar ]; then
   PROMPT='Use a skill planejar-tema (.claude/skills/planejar-tema/SKILL.md). Leia pedido.json e grave a saída em resultado.json, como a skill descreve.'
 else
   PROMPT='Use a skill avaliar-evidencia (.claude/skills/avaliar-evidencia/SKILL.md; leia também references/ferramentas.md).

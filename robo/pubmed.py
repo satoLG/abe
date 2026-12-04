@@ -27,9 +27,10 @@ def buscar(consulta, dias, maximo=15):
     return [e.text for e in x.findall('./IdList/Id')]
 
 
-def buscar_tema(consulta, so_revisoes, maximo=8):
+def buscar_tema(consulta, so_revisoes, maximo=15):
     """Busca para um tema pedido: sem limite de data nem de faixa etária, por relevância."""
-    termo = f'({consulta}) AND (autism[tiab] OR autistic[tiab]) AND pubmed pmc[sb] NOT protocol[ti]'
+    # sem exigir texto aberto: estudo importante fechado precisa aparecer como pedido de PDF
+    termo = f'({consulta}) AND (autism[tiab] OR autistic[tiab]) NOT protocol[ti]'
     if so_revisoes:
         termo += ' AND (meta-analysis[pt] OR systematic review[pt])'
     x = pedir('esearch.fcgi', db='pubmed', term=termo, retmax=maximo, sort='relevance')
@@ -69,6 +70,7 @@ def ler_artigos(raiz):
             'ano': int(ano.group()) if ano else None,
             'veiculo': limpo(a.find('./MedlineCitation/Article/Journal/ISOAbbreviation')),
             'publicacoes': sorted(tipos),
+            'resumo': ' '.join(limpo(t) for t in a.findall('./MedlineCitation/Article/Abstract/AbstractText')),
             'tipo': achado[1] if achado else None,
             'nivel': achado[2] if achado else None,
             'alertas': [{'tipo': ALERTAS[c.get('RefType')], 'referencia': limpo(c.find('RefSource')), 'pmid': limpo(c.find('PMID'))}

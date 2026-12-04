@@ -31,7 +31,9 @@ ESTADO = LOGS / 'estado.json'
 MARCA = '<!-- abe:rejeicao -->'
 MARCA_TEMA = '<!-- abe:tema -->'
 MAX_NOVAS_PERGUNTAS = 3
-LEITURAS_POR_PERGUNTA = 2
+LEITURAS_POR_PERGUNTA = 3
+ESCOLHAS_POR_PERGUNTA = 8
+CANDIDATOS_POR_PERGUNTA = 40
 MAX_LEITURAS = 2
 MAX_PERGUNTAS = 6
 
@@ -355,39 +357,63 @@ def esqueletos(plano, existentes):
     return novas, consultas
 
 
+def candidatos_do_tema(consultas):
+    """Resumos que podem responder: junta as consultas, alternando entre elas, revisões e demais estudos."""
+    listas = [pubmed.buscar_tema(c, so_revisoes) for so_revisoes in (True, False) for c in consultas]
+    pmids = []
+    for posicao in range(max((len(x) for x in listas), default=0)):
+        for lista in listas:
+            if posicao < len(lista) and lista[posicao] not in pmids:
+                pmids.append(lista[posicao])
+    achados = {a['pmid']: a for a in pubmed.artigos(pmids[:CANDIDATOS_POR_PERGUNTA])}
+    return [achados[p] for p in pmids if p in achados and achados[p]['ano'] and achados[p]['resumo'] and pubmed.desenho(achados[p])]
+
+
+def selecionar(perguntas, candidatos):
+    """O Claude lê os resumos e ordena os que valem a leitura. Devolve {id da pergunta: [pmid]}."""
+    entrada = Path(tempfile.mkdtemp(prefix='abe-selecao-'))
+    try:
+        gravar(entrada / 'pedido.json', {'maximo_por_pergunta': ESCOLHAS_POR_PERGUNTA, 'perguntas': [
+            {'id': a['id'], 'texto': a['texto'], 'idade': a['idade'], 'candidatos': [
+                {'pmid': c['pmid'], 'titulo': c['titulo'], 'ano': c['ano'], 'desenho': pubmed.desenho(c)[0],
+                 'texto_aberto': bool(c['pmc']), 'resumo': c['resumo'][:1500]} for c in candidatos[a['id']]]}
+            for a in perguntas]})
+        escolhas = ler(claude('selecionar', entrada) / 'resultado.json').get('escolhas') or {}
+    finally:
+        shutil.rmtree(entrada, ignore_errors=True)
+    validos = {i: {c['pmid'] for c in lista} for i, lista in candidatos.items()}
+    return {i: list(dict.fromkeys(str(p) for p in lista if str(p) in validos[i]))[:ESCOLHAS_POR_PERGUNTA]
+            for i, lista in escolhas.items() if i in validos}
+
+
 def reunir_estudos(perguntas, consultas, fontes):
-    """Até LEITURAS_POR_PERGUNTA textos completos por pergunta, revisões sistemáticas primeiro."""
+    """Até LEITURAS_POR_PERGUNTA textos completos por pergunta, na ordem escolhida a partir dos resumos."""
+    candidatos = {a['id']: candidatos_do_tema(consultas[a['id']]) for a in perguntas}
+    escolhas = selecionar(perguntas, candidatos) if any(candidatos.values()) else {}
     catalogo = {f['pmid']: f['id'] for f in fontes['fontes'] if f.get('pmid')}
     ids = {f['id'] for f in fontes['fontes']}
     novas, por_pmid, sem_texto = {}, {}, {}
     for a in perguntas:
-        lidos, tentados = 0, set()
-        for so_revisoes in (True, False):
-            for consulta in consultas[a['id']]:
-                if lidos == LEITURAS_POR_PERGUNTA:
-                    break
-                achados = [p for p in pubmed.buscar_tema(consulta, so_revisoes) if p not in tentados]
-                ordem = {p: i for i, p in enumerate(achados)}
-                for art in sorted(pubmed.artigos(achados), key=lambda x: ordem.get(x['pmid'], 99)):
-                    if lidos == LEITURAS_POR_PERGUNTA:
-                        break
-                    tentados.add(art['pmid'])
-                    tipo = pubmed.desenho(art)
-                    if not (tipo and art['ano'] and art['pmc']):
-                        continue
-                    fid = por_pmid.get(art['pmid'])
-                    if not fid:
-                        conteudo = pubmed.texto_completo(art['pmc'])
-                        if not conteudo:
-                            sem_texto[art['pmid']] = f"{art['titulo']} ({art['ano']}) https://pubmed.ncbi.nlm.nih.gov/{art['pmid']}/"
-                            continue
-                        fid = catalogo.get(art['pmid']) or id_fonte(art, ids)
-                        ids.add(fid)
-                        por_pmid[art['pmid']] = fid
-                        guardar_texto(fid, conteudo)
-                        novas[fid] = {'artigo': {**art, 'tipo': tipo[0], 'nivel': tipo[1]}, 'temas': ['pedido'], 'afirmacoes': [], 'texto': conteudo}
-                    novas[fid]['afirmacoes'].append(a['id'])
-                    lidos += 1
+        artigos = {c['pmid']: c for c in candidatos[a['id']]}
+        lidos = 0
+        for pmid in escolhas.get(a['id'], []):
+            if lidos == LEITURAS_POR_PERGUNTA:
+                break
+            art = artigos[pmid]
+            fid = por_pmid.get(pmid)
+            if not fid:
+                conteudo = pubmed.texto_completo(art['pmc']) if art['pmc'] else None
+                if not conteudo:
+                    sem_texto[pmid] = f"{art['titulo']} ({art['ano']}) https://pubmed.ncbi.nlm.nih.gov/{pmid}/"
+                    continue
+                fid = catalogo.get(pmid) or id_fonte(art, ids)
+                ids.add(fid)
+                por_pmid[pmid] = fid
+                guardar_texto(fid, conteudo)
+                tipo, nivel = pubmed.desenho(art)
+                novas[fid] = {'artigo': {**art, 'tipo': tipo, 'nivel': nivel}, 'temas': ['pedido'], 'afirmacoes': [], 'texto': conteudo}
+            novas[fid]['afirmacoes'].append(a['id'])
+            lidos += 1
     return novas, list(sem_texto.values())
 
 

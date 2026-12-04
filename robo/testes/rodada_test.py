@@ -4,6 +4,7 @@ import json
 import sys
 import unittest
 import xml.etree.ElementTree as ET
+from unittest import mock
 from pathlib import Path
 
 ROBO = Path(__file__).resolve().parents[1]
@@ -11,6 +12,7 @@ sys.path.insert(0, str(ROBO))
 from aplicar import aplicar, id_fonte  # noqa: E402
 from publicacoes import acrescentar, entrada  # noqa: E402
 from pubmed import desenho, ler_artigos  # noqa: E402
+import rodada  # noqa: E402
 from rodada import esqueletos  # noqa: E402
 
 CATALOGO = ROBO.parent / 'catalogo'
@@ -91,6 +93,16 @@ class Aplicar(unittest.TestCase):
         solto = {'tipo': None, 'alertas': [], 'publicacoes': ['Journal Article']}
         self.assertEqual(desenho(solto), ('observacional', 'C'))
         self.assertIsNone(desenho({**solto, 'publicacoes': ['Editorial']}))
+
+    def test_selecao_so_aceita_pmid_candidato_e_pede_pdf(self):
+        art = {**self.art, 'alertas': [], 'pmc': None, 'resumo': 'r'}
+        with mock.patch.object(rodada, 'candidatos_do_tema', return_value=[art]), \
+                mock.patch.object(rodada, 'claude') as claude, \
+                mock.patch.object(rodada, 'ler', return_value={'escolhas': {'p': ['999', '111', '111'], 'outra': ['111']}}):
+            claude.return_value = Path('.')
+            novas, sem_texto = rodada.reunir_estudos([{'id': 'p', 'texto': 't?', 'idade': 'todas'}], {'p': ['x']}, self.fo)
+        self.assertEqual(novas, {})
+        self.assertEqual(len(sem_texto), 1)
 
 
 if __name__ == '__main__':
