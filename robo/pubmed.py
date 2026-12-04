@@ -27,6 +27,28 @@ def buscar(consulta, dias, maximo=15):
     return [e.text for e in x.findall('./IdList/Id')]
 
 
+def buscar_tema(consulta, so_revisoes, maximo=8):
+    """Busca para um tema pedido: sem limite de data nem de faixa etária, por relevância."""
+    termo = f'({consulta}) AND (autism[tiab] OR autistic[tiab]) AND pubmed pmc[sb] NOT protocol[ti]'
+    if so_revisoes:
+        termo += ' AND (meta-analysis[pt] OR systematic review[pt])'
+    x = pedir('esearch.fcgi', db='pubmed', term=termo, retmax=maximo, sort='relevance')
+    return [e.text for e in x.findall('./IdList/Id')]
+
+
+def desenho(art):
+    """Tipo e nível para um tema pedido, que aceita estudo observacional. None: não serve como evidência."""
+    tipos = set(art['publicacoes'])
+    if tipos & {'Retracted Publication', 'Comment', 'Editorial', 'Letter', 'News', 'Clinical Trial Protocol'} \
+            or any(a['tipo'] == 'retratação' for a in art['alertas']):
+        return None
+    if art['tipo']:
+        return art['tipo'], art['nivel']
+    if 'Review' in tipos:  # revisão narrativa
+        return None
+    return 'observacional', 'C'
+
+
 def ler_artigos(raiz):
     saida = []
     for a in raiz.findall('./PubmedArticle'):
@@ -46,6 +68,7 @@ def ler_artigos(raiz):
             'sobrenome': nomes[0].rsplit(' ', 1)[0] if nomes else 'autor',
             'ano': int(ano.group()) if ano else None,
             'veiculo': limpo(a.find('./MedlineCitation/Article/Journal/ISOAbbreviation')),
+            'publicacoes': sorted(tipos),
             'tipo': achado[1] if achado else None,
             'nivel': achado[2] if achado else None,
             'alertas': [{'tipo': ALERTAS[c.get('RefType')], 'referencia': limpo(c.find('RefSource')), 'pmid': limpo(c.find('PMID'))}

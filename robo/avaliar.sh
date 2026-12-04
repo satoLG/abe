@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Avaliação de evidência do ABE com o Claude Sonnet mais atual (apelido "sonnet" do Claude Code).
 #
-# Uso: avaliar.sh PASTA_DE_ENTRADA
+# Uso: avaliar.sh PASTA_DE_ENTRADA [avaliar|planejar]
+#   planejar: PASTA_DE_ENTRADA/pedido.json vira perguntas e consultas (skill planejar-tema)
 #   PASTA_DE_ENTRADA/afirmacoes.json  (sem os selos atuais, para a avaliação ser às cegas)
 #   PASTA_DE_ENTRADA/textos/<id-da-fonte>.txt
 # O Claude roda como o usuário "agent", sem Bash e sem rede: só lê e grava na pasta do trabalho.
@@ -9,6 +10,12 @@ set -euo pipefail
 
 BASE="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
 ENTRADA="$(cd "$1" && pwd)"
+TAREFA="${2:-avaliar}"
+case "$TAREFA" in
+  avaliar) SKILL=avaliar-evidencia ;;
+  planejar) SKILL=planejar-tema ;;
+  *) echo "tarefa desconhecida: $TAREFA" >&2; exit 2 ;;
+esac
 CLAUDE_BIN=/home/agent/.local/bin/claude
 MODELO=sonnet
 STAMP="$(date +%Y%m%d-%H%M%S)"
@@ -25,22 +32,23 @@ if d.get("authMethod") != "claude.ai" or not d.get("subscriptionType"):
 print("assinatura Claude:", d["subscriptionType"])'
 
 sudo -n mkdir -p "$JOB/.claude/skills"
-sudo -n cp -r "$BASE/skills/avaliar-evidencia" "$JOB/.claude/skills/"
-sudo -n cp -r "$ENTRADA/textos" "$ENTRADA/afirmacoes.json" "$JOB/"
-[ -f "$ENTRADA/correcoes.md" ] && sudo -n cp "$ENTRADA/correcoes.md" "$JOB/"
+sudo -n cp -r "$BASE/skills/$SKILL" "$JOB/.claude/skills/"
+sudo -n cp -r "$ENTRADA/." "$JOB/"
 sudo -n chown -R agent:agent "$JOB"
 
-PROMPT='Use a skill avaliar-evidencia (.claude/skills/avaliar-evidencia/SKILL.md; leia também references/ferramentas.md).
+if [ "$TAREFA" = planejar ]; then
+  PROMPT='Use a skill planejar-tema (.claude/skills/planejar-tema/SKILL.md). Leia pedido.json e grave a saída em resultado.json, como a skill descreve.'
+else
+  PROMPT='Use a skill avaliar-evidencia (.claude/skills/avaliar-evidencia/SKILL.md; leia também references/ferramentas.md).
 Avalie TODAS as afirmações de afirmacoes.json usando os textos em textos/<id-da-fonte>.txt indicados em cada uma.
 Leia cada texto por inteiro, em partes se precisar. Grave a saída em resultado.json, como a skill descreve.'
+fi
 
 sudo -n -u agent -H bash -c "unset ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN && cd '$JOB' && timeout ${ABE_TIMEOUT:-2400} $CLAUDE_BIN -p \"\$0\" --model $MODELO \
   --permission-mode acceptEdits --allowedTools 'Read Write Edit Glob Grep Skill' --disallowedTools 'Bash WebFetch WebSearch' \
   --max-turns ${ABE_MAX_TURNS:-80} --output-format json" "$PROMPT" > "$SAIDA/execucao.json"
 
-mkdir -p "$SAIDA/textos"
-cp "$ENTRADA"/textos/*.txt "$SAIDA/textos/"
-cp "$ENTRADA/afirmacoes.json" "$SAIDA/"
+cp -r "$ENTRADA/." "$SAIDA/"
 sudo -n -u agent cat "$JOB/resultado.json" > "$SAIDA/resultado.json"
 
 # registra qual modelo realmente rodou e recusa se não for Sonnet
@@ -54,5 +62,5 @@ if not any('sonnet' in m for m in modelos):
 print('modelo:', ', '.join(modelos))
 PY
 
-python3 "$BASE/selo.py" "$SAIDA"
+if [ "$TAREFA" = avaliar ]; then python3 "$BASE/selo.py" "$SAIDA"; fi
 echo "saida: $SAIDA"

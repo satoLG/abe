@@ -3,6 +3,7 @@
 
 Uso: rodada.py semanal [--ensaio] [--dias 120]   busca erratas e estudos novos, lê até 2 e propõe
      rodada.py rejeicoes [--ensaio]               refaz propostas rejeitadas, levando o comentário em conta
+     rodada.py temas [--ensaio] [--pergunta P]    atende o tema pedido há mais tempo na tela de admin
 
 --ensaio: faz tudo, mas não cria commit, não envia nada e não marca nada como visto.
 Roda no notebook, dentro de uma cópia do repositório que acompanha a main.
@@ -28,6 +29,9 @@ TEXTOS = Path(os.environ.get('ABE_TEXTOS', Path.home() / '.hermes/profiles/pesqu
 LOGS = Path(os.environ.get('ABE_LOGS', Path.home() / '.hermes/logs/abe'))
 ESTADO = LOGS / 'estado.json'
 MARCA = '<!-- abe:rejeicao -->'
+MARCA_TEMA = '<!-- abe:tema -->'
+MAX_NOVAS_PERGUNTAS = 3
+LEITURAS_POR_PERGUNTA = 2
 MAX_LEITURAS = 2
 MAX_PERGUNTAS = 6
 
@@ -45,7 +49,7 @@ def gravar(p, dados):
 
 
 def estado():
-    base = {'pmids_vistos': [], 'alertas_vistos': [], 'rejeicoes_tratadas': []}
+    base = {'pmids_vistos': [], 'alertas_vistos': [], 'rejeicoes_tratadas': [], 'temas_tratados': []}
     return {**base, **(ler(ESTADO) if ESTADO.exists() else {})}
 
 
@@ -72,6 +76,13 @@ def guardar_texto(fid, conteudo):
     (TEXTOS / (fid + '.txt')).write_text(conteudo, encoding='utf-8')
 
 
+def claude(tarefa, entrada):
+    """Roda avaliar.sh (Claude Sonnet da assinatura) e devolve a pasta com o resultado."""
+    saida = rodar('bash', str(ROBO / 'avaliar.sh'), str(entrada), tarefa, env={**os.environ, 'ABE_SAIDA': str(LOGS)})
+    print(saida)
+    return Path(re.search(r'^saida: (.+)$', saida, re.M).group(1))
+
+
 def avaliar(perguntas, textos, correcoes):
     """Roda avaliar.sh (Claude Sonnet da assinatura) e devolve a pasta com o resultado."""
     entrada = Path(tempfile.mkdtemp(prefix='abe-entrada-'))
@@ -82,9 +93,7 @@ def avaliar(perguntas, textos, correcoes):
             (entrada / 'textos' / (fid + '.txt')).write_text(conteudo, encoding='utf-8')
         if correcoes:
             (entrada / 'correcoes.md').write_text(correcoes, encoding='utf-8')
-        saida = rodar('bash', str(ROBO / 'avaliar.sh'), str(entrada), env={**os.environ, 'ABE_SAIDA': str(LOGS)})
-        print(saida)
-        return Path(re.search(r'^saida: (.+)$', saida, re.M).group(1))
+        return claude('avaliar', entrada)
     finally:
         shutil.rmtree(entrada, ignore_errors=True)
 
@@ -166,7 +175,9 @@ def propor(titulo, corpo, afirmacoes, fontes, pasta, ensaio, correcoes=None):
         rodar('git', 'add', 'catalogo', 'robo/propostas', 'robo/avaliacoes', *(['robo/correcoes.md'] if correcoes is not None else []), cwd=REPO)
         rodar('git', '-c', 'user.name=Pesquisador ABE', '-c', 'user.email=pesquisador@abe.invalid', 'commit', '-qm', titulo, cwd=REPO)
         rodar('git', 'push', '-q', 'origin', ramo, cwd=REPO)
-        print(rodar('gh', 'pr', 'create', '--base', 'main', '--head', ramo, '--title', titulo, '--body', corpo[:20000], cwd=REPO))
+        endereco = rodar('gh', 'pr', 'create', '--base', 'main', '--head', ramo, '--title', titulo, '--body', corpo[:20000], cwd=REPO).strip()
+        print(endereco)
+        return endereco
     finally:
         if not ensaio:
             rodar('git', 'checkout', '-qf', 'main', cwd=REPO)
@@ -304,11 +315,150 @@ def rejeicoes(ensaio):
         gravar(ESTADO, memoria)
 
 
+def pedidos_abertos():
+    lista = json.loads(rodar('gh', 'issue', 'list', '--state', 'open', '--limit', '50', '--json', 'number,body', cwd=REPO))
+    return sorted((i for i in lista if i['body'].startswith(MARCA_TEMA)), key=lambda i: i['number'])
+
+
+def encerrar(numero, retorno):
+    rodar('gh', 'issue', 'close', str(numero), '--comment', retorno[:5000], cwd=REPO)
+
+
+def planejar(pergunta, afirmacoes):
+    """O Claude transforma a pergunta livre em perguntas de sim ou não e em consultas ao PubMed."""
+    entrada = Path(tempfile.mkdtemp(prefix='abe-pedido-'))
+    try:
+        gravar(entrada / 'pedido.json', {'pergunta': pergunta,
+                                         'temas_do_site': sorted({a['tema'] for a in afirmacoes['afirmacoes']} | {'Mitos e crenças'}),
+                                         'perguntas_do_site': [{'id': a['id'], 'texto': a['texto']} for a in afirmacoes['afirmacoes']]})
+        return ler(claude('planejar', entrada) / 'resultado.json')
+    finally:
+        shutil.rmtree(entrada, ignore_errors=True)
+
+
+def esqueletos(plano, existentes):
+    """Perguntas novas, ainda sem selo, e as consultas de cada uma. Descarta o que vier incompleto."""
+    novas, consultas, usados = [], {}, set(existentes)
+    for item in plano.get('afirmacoes') or []:
+        frase, curta = texto(item.get('texto'), 300), texto(item.get('curta'), 60)
+        buscas = [texto(b, 400) for b in item.get('buscas') or [] if texto(b, 400)][:3]
+        if not (frase.endswith('?') and curta and buscas) or len(novas) == MAX_NOVAS_PERGUNTAS:
+            continue
+        base = re.sub(r'[^a-z0-9]+', '-', str(item.get('id', '')).lower()).strip('-')[:50] or 'tema'
+        pid, n = base, 2
+        while pid in usados:
+            pid, n = f'{base}-{n}', n + 1
+        usados.add(pid)
+        novas.append({'id': pid, 'tema': texto(item.get('tema'), 60) or 'Mitos e crenças', 'curta': curta, 'texto': frase,
+                      'selo': None, 'idade': texto(item.get('idade'), 120) or 'todas', 'porque': '', 'numeros': '', 'ressalva': '', 'fontes': []})
+        consultas[pid] = buscas
+    return novas, consultas
+
+
+def reunir_estudos(perguntas, consultas, fontes):
+    """Até LEITURAS_POR_PERGUNTA textos completos por pergunta, revisões sistemáticas primeiro."""
+    catalogo = {f['pmid']: f['id'] for f in fontes['fontes'] if f.get('pmid')}
+    ids = {f['id'] for f in fontes['fontes']}
+    novas, por_pmid, sem_texto = {}, {}, {}
+    for a in perguntas:
+        lidos, tentados = 0, set()
+        for so_revisoes in (True, False):
+            for consulta in consultas[a['id']]:
+                if lidos == LEITURAS_POR_PERGUNTA:
+                    break
+                achados = [p for p in pubmed.buscar_tema(consulta, so_revisoes) if p not in tentados]
+                ordem = {p: i for i, p in enumerate(achados)}
+                for art in sorted(pubmed.artigos(achados), key=lambda x: ordem.get(x['pmid'], 99)):
+                    if lidos == LEITURAS_POR_PERGUNTA:
+                        break
+                    tentados.add(art['pmid'])
+                    tipo = pubmed.desenho(art)
+                    if not (tipo and art['ano'] and art['pmc']):
+                        continue
+                    fid = por_pmid.get(art['pmid'])
+                    if not fid:
+                        conteudo = pubmed.texto_completo(art['pmc'])
+                        if not conteudo:
+                            sem_texto[art['pmid']] = f"{art['titulo']} ({art['ano']}) https://pubmed.ncbi.nlm.nih.gov/{art['pmid']}/"
+                            continue
+                        fid = catalogo.get(art['pmid']) or id_fonte(art, ids)
+                        ids.add(fid)
+                        por_pmid[art['pmid']] = fid
+                        guardar_texto(fid, conteudo)
+                        novas[fid] = {'artigo': {**art, 'tipo': tipo[0], 'nivel': tipo[1]}, 'temas': ['pedido'], 'afirmacoes': [], 'texto': conteudo}
+                    novas[fid]['afirmacoes'].append(a['id'])
+                    lidos += 1
+    return novas, list(sem_texto.values())
+
+
+def atender(pergunta, ensaio):
+    """Devolve o retorno em texto para quem pediu."""
+    hoje = date.today().isoformat()
+    afirmacoes, fontes = ler(REPO / 'catalogo' / 'afirmacoes.json'), ler(REPO / 'catalogo' / 'fontes.json')
+    plano = planejar(pergunta, afirmacoes)
+    recado = texto(plano.get('resposta_ao_pedido'), 1200)
+    repetidas = [i for i in plano.get('ja_respondidas') or [] if any(a['id'] == i for a in afirmacoes['afirmacoes'])]
+    if repetidas:
+        recado += ' Já respondido no site: ' + ', '.join(repetidas) + '.'
+    perguntas, consultas = esqueletos(plano, {a['id'] for a in afirmacoes['afirmacoes']})
+    if not perguntas:
+        retorno = f'Nenhuma pergunta nova aberta. {recado}'.strip()
+        print(retorno)
+        return retorno
+    novas, sem_texto = reunir_estudos(perguntas, consultas, fontes)
+    com_estudo = {i for n in novas.values() for i in n['afirmacoes']}
+    sem_estudo = [f"{a['texto']} (nenhum texto completo encontrado)" for a in perguntas if a['id'] not in com_estudo]
+    afirmacoes['afirmacoes'] += perguntas
+    correcoes = (ROBO / 'correcoes.md').read_text(encoding='utf-8') if (ROBO / 'correcoes.md').exists() else ''
+    mudancas, avisos, pasta, _ = avaliar_e_aplicar(com_estudo, novas, afirmacoes, fontes, hoje, correcoes=correcoes) if com_estudo else ([], [], None, {})
+    afirmacoes['afirmacoes'] = [a for a in afirmacoes['afirmacoes'] if a['selo']]
+    titulo = f'Tema pedido: {" ".join(pergunta.split())[:70]}'
+    corpo = relatorio(titulo, [
+        ('Pedido', [' '.join(pergunta.split())]),
+        ('Como o pedido foi entendido', [recado] if recado else []),
+        ('Perguntas montadas', [a['texto'] for a in perguntas]),
+        ('Estudos lidos', [f"{n['artigo']['titulo']} ({n['artigo']['ano']}) https://pubmed.ncbi.nlm.nih.gov/{n['artigo']['pmid']}/" for n in novas.values()]),
+        ('Mudanças propostas', mudancas),
+        ('O que não entrou', sem_estudo + avisos),
+        ('Achados que dependem de você baixar o PDF', sem_texto[:10]),
+    ])
+    if not mudancas:
+        print(corpo)
+        return corpo
+    endereco = propor(titulo, corpo, afirmacoes, fontes, pasta, ensaio)
+    return f'Proposta aberta para você decidir: {endereco}\n{recado}'.strip()
+
+
+def temas(ensaio, pergunta=None):
+    if pergunta:
+        atender(pergunta, ensaio)
+        return
+    memoria = estado()
+    fila = [i for i in pedidos_abertos() if i['number'] not in memoria['temas_tratados']]
+    if not fila or propostas('open'):  # sai calado: a checagem roda de 15 em 15 minutos
+        return
+    pedido = fila[0]
+    print(f"== temas {datetime.now():%Y-%m-%d %H:%M} pedido {pedido['number']}")
+    # marca antes de rodar: pedido que falha não pode se repetir sozinho, gastando a assinatura
+    if not ensaio:
+        memoria['temas_tratados'].append(pedido['number'])
+        gravar(ESTADO, memoria)
+    try:
+        retorno = atender(pedido['body'][len(MARCA_TEMA):].strip(), ensaio)
+    except Exception:
+        if not ensaio:
+            encerrar(pedido['number'], 'A pesquisa falhou no notebook e não será repetida sozinha. Envie o pedido de novo.')
+        raise
+    if not ensaio:
+        encerrar(pedido['number'], retorno)
+
+
 if __name__ == '__main__':
     args = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    args.add_argument('modo', choices=['semanal', 'rejeicoes'])
+    args.add_argument('modo', choices=['semanal', 'rejeicoes', 'temas'])
     args.add_argument('--ensaio', action='store_true')
     args.add_argument('--dias', type=int, default=120)
+    args.add_argument('--pergunta', help='modo temas: atende este texto em vez da fila')
     a = args.parse_args()
     LOGS.mkdir(parents=True, exist_ok=True)
     import fcntl  # só no notebook (Linux): impede duas rodadas ao mesmo tempo
@@ -317,8 +467,14 @@ if __name__ == '__main__':
             fcntl.flock(trava, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             sys.exit('outra rodada está em andamento')
-        print(f'== {a.modo} {datetime.now():%Y-%m-%d %H:%M}')
+        if a.modo != 'temas':
+            print(f'== {a.modo} {datetime.now():%Y-%m-%d %H:%M}')
         try:
-            semanal(a.ensaio, a.dias) if a.modo == 'semanal' else rejeicoes(a.ensaio)
+            if a.modo == 'temas':
+                temas(a.ensaio, a.pergunta)
+            elif a.modo == 'semanal':
+                semanal(a.ensaio, a.dias)
+            else:
+                rejeicoes(a.ensaio)
         except subprocess.CalledProcessError as e:
             sys.exit(f'falhou: {" ".join(map(str, e.cmd[:3]))}\n{e.stdout}\n{e.stderr}')

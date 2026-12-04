@@ -7,6 +7,8 @@ const REPO = 'satoLG/autismo-ciencia';
 const BASE = 'main';
 const PREFIXO = 'proposta/';
 export const MARCA_REJEICAO = '<!-- abe:rejeicao -->';
+export const MARCA_TEMA = '<!-- abe:tema -->';
+const MAX_PEDIDOS = 10;
 const COOKIE = '__Host-abe';
 const DURACAO = 12 * 60 * 60;
 
@@ -97,7 +99,44 @@ async function listar(cfg) {
     }
     return item;
   }));
-  return { abertas: await Promise.all(abertas.filter(ehProposta).slice(0, 5).map(pr => detalhar(cfg, pr))), decididas };
+  return { abertas: await Promise.all(abertas.filter(ehProposta).slice(0, 5).map(pr => detalhar(cfg, pr))), decididas, ...await pedidos(cfg) };
+}
+
+const ehPedido = i => !i.pull_request && Boolean(i.body?.startsWith(MARCA_TEMA));
+const textoDoPedido = i => i.body.slice(MARCA_TEMA.length).trim();
+
+// Falha aqui (chave sem permissão de Issues, por exemplo) não pode derrubar o resto da tela.
+async function pedidos(cfg) {
+  try {
+    const todos = (await github(cfg, '/issues?state=all&sort=created&direction=desc&per_page=50')).filter(ehPedido);
+    return {
+      pedidos: await Promise.all(todos.slice(0, MAX_PEDIDOS).map(async i => {
+        const comentarios = i.comments ? await github(cfg, `/issues/${i.number}/comments?per_page=100`) : [];
+        return { numero: i.number, texto: textoDoPedido(i), criado: i.created_at, aberto: i.state === 'open', retorno: comentarios.at(-1)?.body ?? '' };
+      })),
+    };
+  } catch (e) {
+    if (!(e instanceof Falha)) throw e;
+    return { pedidos: null };
+  }
+}
+
+async function pedir(cfg, { texto }) {
+  const pergunta = typeof texto === 'string' ? texto.trim() : '';
+  if (pergunta.length < 10 || pergunta.length > 1000) throw new Falha('Escreva a pergunta com 10 a 1000 caracteres.');
+  const abertos = (await github(cfg, '/issues?state=open&per_page=100')).filter(ehPedido);
+  if (abertos.length >= MAX_PEDIDOS) throw new Falha('Há pedidos demais esperando. Cancele algum ou aguarde.', 409);
+  const resumida = pergunta.replace(/\s+/g, ' ').slice(0, 80);
+  await github(cfg, '/issues', { method: 'POST', body: { title: `Tema: ${resumida}`, body: `${MARCA_TEMA}\n${pergunta}` } });
+  return { ok: true };
+}
+
+async function cancelar(cfg, { numero }) {
+  if (!Number.isInteger(numero) || numero < 1) throw new Falha('Pedido inválido.');
+  const i = await github(cfg, `/issues/${numero}`);
+  if (i.state !== 'open' || !ehPedido(i)) throw new Falha('Esse pedido não está mais esperando.', 409);
+  await github(cfg, `/issues/${numero}`, { method: 'PATCH', body: { state: 'closed', state_reason: 'not_planned' } });
+  return { ok: true };
 }
 
 async function proposta(cfg, numero, versao) {
@@ -155,6 +194,8 @@ export default {
       if (!sessaoValida(request, cfg)) return erro('A sessão acabou. Entre de novo.', 401);
       if (dados.acao === 'aprovar') return resposta(await aprovar(cfg, dados));
       if (dados.acao === 'rejeitar') return resposta(await rejeitar(cfg, dados));
+      if (dados.acao === 'pedir') return resposta(await pedir(cfg, dados));
+      if (dados.acao === 'cancelar') return resposta(await cancelar(cfg, dados));
       return erro('Ação desconhecida.', 400);
     } catch (e) {
       if (e instanceof Falha) return erro(e.message, e.status);

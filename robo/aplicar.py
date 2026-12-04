@@ -73,13 +73,19 @@ def aplicar(afirmacoes, fontes, resultado, veredito, novas, modelo, hoje, motivo
                 fontes['fontes'].append(ficha(f, novas[f]['artigo'], novas[f]['temas'], julgados[f], hoje))
                 conhecidas.add(f)
                 acrescentadas = True
-        antigo = a['selo']
+        antigo = a['selo']  # None: pergunta nova, ainda sem selo
+        if antigo is None and not entram:
+            recusadas.append(f"{a['id']}: nenhum estudo lido responde a esta pergunta; ela não entra.")
+            continue
         a.update(campos)
         a['fontes'] = a['fontes'] + entram
         a['avaliado_em'] = hoje
         a['avaliacao'] = {'data': hoje, 'metodo': 'GRADE e regra fixa', 'modelo': modelo, 'certeza': v['certeza'],
                           'direcao': v['direcao'], 'trechos_conferidos': v['trechos']}
-        if v['selo'] != antigo:
+        if antigo is None:
+            a['selo'] = v['selo']
+            mudancas.append(f"{a['id']}: pergunta nova, selo {NOMES[v['selo']]}.")
+        elif v['selo'] != antigo:
             motivo = texto(av.get('motivo_da_mudanca'), 400) or 'Reavaliação do conjunto de estudos.'
             a.setdefault('historico', []).append({'data': hoje, 'de': antigo, 'para': v['selo'], 'motivo': (motivo + ' ' + motivo_extra).strip()})
             a['selo'] = v['selo']

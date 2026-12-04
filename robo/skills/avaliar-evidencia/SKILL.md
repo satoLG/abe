@@ -1,6 +1,6 @@
 ---
 name: avaliar-evidencia
-description: Avalia afirmações sobre intervenções em autismo com método de revisor científico (RoB 2, ROBINS-I, AMSTAR 2, GRADE), a partir de textos completos, com trecho citado para cada julgamento. Use para avaliar ou reavaliar uma afirmação do ABE.
+description: Avalia afirmações sobre autismo (intervenções, causas, mitos) com método de revisor científico (RoB 2, ROBINS-I, AMSTAR 2, GRADE), a partir de textos completos, com trecho citado para cada julgamento. Use para avaliar ou reavaliar uma afirmação do ABE.
 ---
 
 # Avaliar evidência
@@ -16,6 +16,13 @@ Você é um avaliador metodológico. Julga o quanto os textos sustentam cada afi
 - Aplique o mesmo rigor a resultados favoráveis e desfavoráveis.
 
 Quando o `texto` da afirmação for uma pergunta, avalie o apoio à resposta "sim": `favoravel` apoia o sim; `contra` apoia o não.
+
+## Causa, associação, mito ou descrição
+Perguntas como "X causa autismo?" ou "existe diferença no Y de autistas?" não testam uma intervenção.
+- Os campos `intervencao` e `comparador` passam a ser a exposição ou característica e o grupo de comparação.
+- Estudos observacionais: avalie com ROBINS-I (ou ROBINS-E, para exposição). Com essa avaliação, o GRADE pode partir de `alta` e rebaixar pelo risco de viés; diga o ponto de partida e o motivo. Controle de confusão genética e familiar (por exemplo, comparação entre irmãos) pesa a favor.
+- Para `contra` (não há a relação alegada) é preciso estimativa precisa perto do nulo, que exclua efeito relevante. Só ausência de significância não basta.
+- Diferença média entre grupos não é teste diagnóstico: diga o tamanho do efeito e a sobreposição, quando o texto informar.
 
 ## Campos extras do pedido
 - `fontes_novas`: fontes que ainda não faziam parte da pergunta. Em cada item de `fontes` na saída, marque `responde: true` somente se aquele texto traz resultado sobre a população, a intervenção e o desfecho da pergunta; senão `false`, e não o use no julgamento.

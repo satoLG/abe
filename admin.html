@@ -81,6 +81,15 @@
       <button type="button" class="botao" id="atualizar">Atualizar</button>
       <button type="button" class="botao" id="sair">Sair</button>
     </div>
+    <form id="pedir" class="formulario" method="post" action="api/admin" aria-labelledby="pedir-titulo">
+      <h2 id="pedir-titulo">Pedir um tema</h2>
+      <label for="tema-texto">Pergunta, mito ou crença para o pesquisador (obrigatório, 10 a 1000 caracteres)</label>
+      <textarea id="tema-texto" name="texto" rows="4" minlength="10" maxlength="1000" required data-error="tema-erro" aria-describedby="tema-ajuda"></textarea>
+      <p id="tema-erro" class="erro-campo"><span aria-hidden="true">✕</span> Erro: escreva a pergunta com pelo menos 10 caracteres.</p>
+      <p id="tema-ajuda" class="mut">Escreva sem nomes nem dados de ninguém. O notebook confere a fila a cada 15 minutos; a resposta chega como proposta para você decidir.</p>
+      <div class="botoes"><button type="submit" class="botao principal">Enviar ao pesquisador</button></div>
+    </form>
+    <ul id="pedidos" class="cartoes"></ul>
     <h2>Esperando decisão</h2>
     <div id="abertas"></div>
     <h2 class="decididas-titulo">Já decididas</h2>

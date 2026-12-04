@@ -6,7 +6,7 @@ const ler = c => JSON.parse(readFileSync(new URL(c, RAIZ), 'utf8'));
 const HEAD = 'a'.repeat(40);
 const ORIGEM = 'b'.repeat(40);
 
-export function criarGitHub({ arquivosExtras = [], alterar, historico } = {}) {
+export function criarGitHub({ arquivosExtras = [], alterar, historico, semIssues = false } = {}) {
   const antes = { 'catalogo/afirmacoes.json': ler('catalogo/afirmacoes.json'), 'catalogo/fontes.json': ler('catalogo/fontes.json') };
   const depois = structuredClone(antes);
   if (historico) {
@@ -35,6 +35,8 @@ export function criarGitHub({ arquivosExtras = [], alterar, historico } = {}) {
   const prs = [pr(7), pr(5, { state: 'closed', closed_at: '2026-12-01T10:00:00Z' })];
   const comentarios = { 5: [{ body: '<!-- abe:rejeicao -->\nO estudo citado é com crianças mais velhas.' }], 7: [] };
   const chamadas = [];
+  const pedidos = [{ number: 11, state: 'open', created_at: '2026-12-04T10:00:00Z', comments: 0, body: '<!-- abe:tema -->\nPedido inventado: <b>tal coisa</b> ajuda?' }];
+  const issues = () => [...pedidos, { number: 12, state: 'open', body: 'Issue comum, sem a marca.' }];
 
   async function responder(url, opcoes = {}) {
     const u = new URL(url);
@@ -43,6 +45,16 @@ export function criarGitHub({ arquivosExtras = [], alterar, historico } = {}) {
     const corpo = opcoes.body && JSON.parse(opcoes.body);
     chamadas.push({ metodo, caminho, corpo });
     let m;
+    if (caminho === '/issues') {
+      if (semIssues) return new Response('proibido', { status: 403 });
+      if (metodo === 'POST') pedidos.push({ number: 13, state: 'open', created_at: '2026-12-04T11:00:00Z', comments: 0, ...corpo });
+      return Response.json(issues());
+    }
+    if ((m = caminho.match(/^\/issues\/(\d+)$/))) {
+      const i = issues().find(x => x.number === +m[1]);
+      if (metodo === 'PATCH') Object.assign(i, corpo);
+      return Response.json(i);
+    }
     if (caminho === '/pulls') return Response.json(prs.filter(p => p.state === u.searchParams.get('state')));
     if (caminho.startsWith('/compare/')) return Response.json({ merge_base_commit: { sha: ORIGEM }, files: arquivos });
     if (caminho.startsWith('/contents/')) {

@@ -57,11 +57,12 @@
 <main>
   <div class="abertura">
     <h1 id="titulo" tabindex="-1">O que tem evidência</h1>
-    <p class="linha-fina">Perguntas sobre intervenções na infância, e até onde os estudos respondem.</p>
+    <p class="linha-fina">Perguntas sobre intervenções, mitos e crenças, e até onde os estudos respondem.</p>
   </div>
   <div class="aviso"><p><strong id="cobertura">Síntese parcial.</strong> Os selos foram atribuídos por um assistente de IA seguindo <a href="metodo.html">estes critérios</a> e ainda não passaram por revisão de especialista. Os números são médias de grupos e não preveem o que vai acontecer com uma criança. Converse com a equipe que a acompanha.</p></div>
   <p class="mut">Como ler os números: quando não há unidade, é o tamanho do efeito padronizado. Em regra geral, perto de 0,2 é pequeno, 0,5 médio e 0,8 grande. O sinal indica a direção na escala usada.</p>
   <p id="conta" class="mut" role="status">Carregando…</p>
+  <p id="ir-mitos" hidden><a href="#mitos">Ir para mitos e crenças</a></p>
   <div id="lista"></div>
 </main>
 <footer class="rodape"><div>Conteúdo informativo, em revisão. Não substitui avaliação nem acompanhamento profissional.</div></footer>
@@ -86,6 +87,11 @@ try {
   for (const [tema, itens] of Map.groupBy ? Map.groupBy(a.afirmacoes, x => x.tema) : agrupar(a.afirmacoes)) {
     const sec = el('section', '', 'grupo');
     sec.append(el('h2', tema), ...itens.map(x => item(x, fontes)));
+    if (tema === 'Mitos e crenças') {
+      sec.id = 'mitos';
+      sec.querySelector('h2').after(el('p', 'Ideias que circulam por aí, postas à prova com o mesmo método das outras perguntas.', 'mut'));
+      $('ir-mitos').hidden = false;
+    }
     $('lista').append(sec);
   }
   if (location.hash) location.replace(location.hash);

@@ -18,6 +18,8 @@ function mostrarEntrada() {
   $('painel').hidden = true;
   $('abertas').replaceChildren();
   $('decididas').replaceChildren();
+  $('pedidos').replaceChildren();
+  $('pedir').reset();
   $('entrar').hidden = false;
   $('senha').focus();
 }
@@ -30,11 +32,14 @@ function falhou(e) {
 async function carregar(aviso = '') {
   estado('Carregando…');
   try {
-    const { abertas, decididas } = await api();
+    const { abertas, decididas, pedidos } = await api();
     $('entrar').hidden = true;
     $('painel').hidden = false;
     $('abertas').replaceChildren(...(abertas.length ? abertas.map(cartao) : [el('p', 'Nenhuma proposta esperando.', 'mut')]));
     $('decididas').replaceChildren(...(decididas.length ? decididas.map(decidida) : [el('li', 'Nenhuma ainda.', 'mut')]));
+    $('pedidos').replaceChildren(...(pedidos === null
+      ? [el('li', 'Não deu para ler os pedidos. A chave do GitHub precisa da permissão Issues (leitura e escrita).', 'destaque')]
+      : pedidos.map(pedido)));
     estado(aviso || `${abertas.length} proposta(s) esperando decisão.`);
   } catch (e) {
     if (e.status === 401) { mostrarEntrada(); estado(aviso); } else estado(e.message);
@@ -45,6 +50,29 @@ function decidida(d) {
   const li = el('li');
   li.append(el('strong', d.aprovada ? 'Aprovada' : 'Rejeitada'), ` em ${data(d.quando)}: ${d.titulo}`);
   if (d.comentario) li.append(el('p', 'Seu comentário: ' + d.comentario, 'preservar mut'));
+  return li;
+}
+
+function pedido(p) {
+  const li = el('li');
+  li.append(el('strong', p.aberto ? 'Na fila' : 'Encerrado'), ` · pedido em ${data(p.criado)}`, el('p', p.texto, 'preservar'));
+  if (p.retorno) li.append(el('p', p.retorno, 'preservar mut'));
+  if (p.aberto) {
+    const botao = el('button', 'Cancelar pedido', 'botao');
+    botao.type = 'button';
+    botao.addEventListener('click', async () => {
+      botao.disabled = true;
+      try {
+        await api({ acao: 'cancelar', numero: p.numero });
+        await carregar('Pedido cancelado.');
+        $('titulo').focus();
+      } catch (e) {
+        botao.disabled = false;
+        falhou(e);
+      }
+    });
+    li.append(botao);
+  }
   return li;
 }
 
@@ -201,7 +229,9 @@ function sincronizar(campo) {
   let invalido = false;
   try { invalido = campo.matches(':user-invalid'); } catch { /* navegador sem :user-invalid */ }
   campo.setAttribute('aria-invalid', String(invalido));
-  if (invalido) campo.setAttribute('aria-describedby', campo.dataset.error);
+  campo.dataset.ajuda ??= campo.getAttribute('aria-describedby') ?? '';
+  const descricao = [invalido ? campo.dataset.error : '', campo.dataset.ajuda].filter(Boolean).join(' ');
+  if (descricao) campo.setAttribute('aria-describedby', descricao);
   else campo.removeAttribute('aria-describedby');
 }
 for (const tipo of ['blur', 'invalid', 'change']) document.addEventListener(tipo, e => sincronizar(e.target), true);
@@ -220,6 +250,21 @@ $('entrar').addEventListener('submit', async e => {
   } catch (erro) {
     estado(erro.message);
     $('senha').select();
+  } finally {
+    if (botao) botao.disabled = false;
+  }
+});
+$('pedir').addEventListener('submit', async e => {
+  e.preventDefault();
+  const botao = e.submitter;
+  if (botao) botao.disabled = true;
+  estado('Enviando pedido…');
+  try {
+    await api({ acao: 'pedir', texto: $('tema-texto').value });
+    e.target.reset();
+    await carregar('Pedido na fila.');
+  } catch (erro) {
+    falhou(erro);
   } finally {
     if (botao) botao.disabled = false;
   }

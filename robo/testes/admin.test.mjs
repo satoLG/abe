@@ -103,3 +103,21 @@ test('aceita publicação acrescentada ao histórico', async () => {
   const d = await (await ver(await entrar())).json();
   assert.deepEqual(d.abertas[0].problemas, []);
 });
+
+test('pedido de tema entra na fila com a marca, e só pedido pode ser cancelado', async () => {
+  const g = usar();
+  const c = await entrar();
+  assert.equal((await enviar({ acao: 'pedir', texto: 'curto' }, c)).status, 400);
+  assert.equal((await enviar({ acao: 'pedir', texto: 'Vacina causa autismo?' }, c)).status, 200);
+  assert.match(g.chamadas.find(x => x.metodo === 'POST').corpo.body, /^<!-- abe:tema -->\nVacina/);
+  assert.deepEqual((await (await ver(c)).json()).pedidos.map(p => p.numero), [11, 13]);
+  assert.equal((await enviar({ acao: 'cancelar', numero: 12 }, c)).status, 409);
+  assert.equal((await enviar({ acao: 'cancelar', numero: 11 }, c)).status, 200);
+});
+
+test('chave sem permissão de Issues não derruba a tela', async () => {
+  usar({ semIssues: true });
+  const d = await (await ver(await entrar())).json();
+  assert.equal(d.pedidos, null);
+  assert.equal(d.abertas.length, 1);
+});

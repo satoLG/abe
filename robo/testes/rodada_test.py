@@ -10,7 +10,8 @@ ROBO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROBO))
 from aplicar import aplicar, id_fonte  # noqa: E402
 from publicacoes import acrescentar, entrada  # noqa: E402
-from pubmed import ler_artigos  # noqa: E402
+from pubmed import desenho, ler_artigos  # noqa: E402
+from rodada import esqueletos  # noqa: E402
 
 CATALOGO = ROBO.parent / 'catalogo'
 XML = '''<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>111</PMID><Article><Journal><JournalIssue><PubDate><Year>2026</Year></PubDate></JournalIssue>
@@ -68,6 +69,28 @@ class Aplicar(unittest.TestCase):
         self.assertIn('selo_antes', e['perguntas'][0])
         self.assertEqual(e['estudos'][0]['situacao'], 'novo, lido no texto completo')
         self.assertEqual(len(acrescentar({'publicacoes': [{'id': 'velha'}]}, e)['publicacoes']), 2)
+
+    def test_pergunta_nova(self):
+        novas, consultas = esqueletos({'afirmacoes': [
+            {'id': 'Mais Horas', 'curta': 'c', 'texto': 'Pergunta de teste?', 'buscas': ['x[tiab]']},
+            {'id': 'sem-busca', 'curta': 'c', 'texto': 'Outra?', 'buscas': []}]}, {'mais-horas'})
+        self.assertEqual([a['id'] for a in novas], ['mais-horas-2'])
+        self.assertEqual(consultas['mais-horas-2'], ['x[tiab]'])
+        self.af['afirmacoes'] += novas
+        estudo = {self.fid: {'artigo': self.art, 'temas': ['pedido'], 'afirmacoes': ['mais-horas-2']}}
+        resultado = {'avaliacoes': [{'id': 'mais-horas-2', 'texto_para_o_site': {'porque': 'p', 'numeros': 'n', 'ressalva': 'r'},
+                                     'fontes': [{'fonte': self.fid, 'responde': True, 'evidencias': [{'trecho': 't'}]}]}]}
+        veredito = [{'id': 'mais-horas-2', 'selo': 'contra', 'valido': True, 'certeza': 'alta', 'direcao': 'contra', 'trechos': 1}]
+        mudancas, recusadas = aplicar(self.af, self.fo, resultado, veredito, estudo, 'm', '2026-12-09')
+        self.assertEqual((mudancas, recusadas), (['mais-horas-2: pergunta nova, selo Evidência contra.'], []))
+        self.assertNotIn('historico', self.af['afirmacoes'][-1])
+
+    def test_desenho_para_tema(self):
+        self.assertEqual(desenho({**self.art, 'alertas': []}), ('ensaio_clinico', 'B'))
+        self.assertIsNone(desenho(self.art))  # retratado
+        solto = {'tipo': None, 'alertas': [], 'publicacoes': ['Journal Article']}
+        self.assertEqual(desenho(solto), ('observacional', 'C'))
+        self.assertIsNone(desenho({**solto, 'publicacoes': ['Editorial']}))
 
 
 if __name__ == '__main__':
