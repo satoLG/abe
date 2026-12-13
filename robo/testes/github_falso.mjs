@@ -26,7 +26,7 @@ export function criarGitHub({ arquivosExtras = [], alterar, historico, semIssues
     { filename: 'robo/avaliacoes/2026-12-02/teste/resultado.json', status: 'added' },
     ...arquivosExtras,
   ];
-  const repo = { full_name: 'satoLG/autismo-ciencia' };
+  const repo = { full_name: 'satoLG/abe' };
   const pr = (number, extra) => ({
     number, title: 'Proposta de teste ' + number, body: 'Resumo da rodada de teste.\nSegunda linha.', created_at: '2026-12-02T10:00:00Z',
     html_url: 'https://github.com/exemplo', base: { ref: 'main' }, head: { ref: 'proposta/teste-' + number, sha: HEAD, repo },
@@ -40,7 +40,7 @@ export function criarGitHub({ arquivosExtras = [], alterar, historico, semIssues
 
   async function responder(url, opcoes = {}) {
     const u = new URL(url);
-    const caminho = u.pathname.replace('/repos/satoLG/autismo-ciencia', '');
+    const caminho = u.pathname.replace('/repos/satoLG/abe', '');
     const metodo = opcoes.method ?? 'GET';
     const corpo = opcoes.body && JSON.parse(opcoes.body);
     chamadas.push({ metodo, caminho, corpo });

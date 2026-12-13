@@ -3,7 +3,7 @@
 import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 import { arquivosProibidos, comparar } from './_proposta.mjs';
 
-const REPO = 'satoLG/autismo-ciencia';
+const REPO = 'satoLG/abe';
 const BASE = 'main';
 const PREFIXO = 'proposta/';
 export const MARCA_REJEICAO = '<!-- abe:rejeicao -->';
