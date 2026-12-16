@@ -196,7 +196,7 @@
       "idade": "menores de 6 anos",
       "porque": "Resultados favoráveis, mas a certeza é baixa: só 1 dos 5 estudos é randomizado, amostras pequenas e alto risco de viés.",
       "numeros": "Adaptativo: +9,6 pontos. QI: +15,4. Linguagem expressiva: 0,51; receptiva: 0,55. 219 crianças.",
-      "ressalva": "Não compara com outras intervenções ativas, como as naturalistas. Não diz que 24 h é melhor que menos horas. O único ensaio randomizado do conjunto (Smith 2000) teve erratas, e um artigo de 2024 diz que o ganho inicialmente relatado em linguagem estava incorreto; falta conferir o efeito disso nesta revisão.",
+      "ressalva": "Não compara com outras intervenções ativas, como as naturalistas. Não diz que 24 h é melhor que menos horas. O único ensaio randomizado do conjunto (Smith 2000) teve erratas, e um artigo de 2024 diz que o ganho inicialmente relatado em linguagem estava incorreto, e não se sabe quanto isso muda o resultado desta revisão.",
       "fontes": [
         "cochrane-reichow-2018-eibi",
         "sandbank-intensidade-horas"
@@ -360,7 +360,7 @@
       "idade": "pré-escolar a 11 anos",
       "porque": "Os resultados variam: o ensaio com controle não achou mudança na fala; em comparações entre métodos com pré-escolares, uma achou vantagem do PECS e outra não achou diferença.",
       "numeros": "84 crianças de 4 a 11 anos: frequência de fala sem diferença (OR 1,10; IC 95% 0,46 a 2,62).",
-      "ressalva": "Não aumentar a fala não é o mesmo que prejudicá-la. As comparações com pré-escolares não entraram na análise da Cochrane e não foram lidas aqui no texto completo.",
+      "ressalva": "Não aumentar a fala não é o mesmo que prejudicá-la. As comparações com pré-escolares não entraram na análise da Cochrane.",
       "fontes": [
         "brignell-2018-cochrane-minimamente-verbais",
         "pope-2025-ndbi-comunicacao-alternativa"

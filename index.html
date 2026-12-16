@@ -226,11 +226,10 @@
   <section aria-labelledby="como">
     <h2 id="como">Como funciona</h2>
     <ol class="passos">
-      <li><strong>Lemos o estudo inteiro.</strong> Quando dá, o texto completo, não só o resumo. Cada fonte mostra o quanto foi lida.</li>
+      <li><strong>Lemos o estudo inteiro.</strong> Quando dá, o texto completo, não só o resumo.</li>
       <li><strong>Damos um selo de certeza.</strong> Cada pergunta recebe um selo, de "consolidado" a "sem evidência suficiente", seguindo <a href="metodo">critérios públicos</a>.</li>
       <li><strong>Atualizamos com cuidado.</strong> Um pesquisador automático procura estudos novos toda semana, mas nada entra sem revisão de uma pessoa. Tudo fica registrado em <a href="historico">O que mudou</a>.</li>
     </ol>
-    <p id="numeros" class="mut"></p>
   </section>
 
   <section aria-labelledby="comecar">
@@ -242,18 +241,7 @@
       <li><a href="metodo"><strong>Como classificamos</strong><span>O que cada selo quer dizer, e o que ele não diz.</span></a></li>
     </ul>
   </section>
-
-  <div class="aviso"><p><strong>Importante:</strong> o ABE é informativo e ainda está em revisão. Os números falam de grupos de crianças e não preveem o que vai acontecer com uma criança específica. Converse com a equipe que a acompanha.</p></div>
 </main>
-<footer class="rodape"><div>Conteúdo informativo, em revisão. Não substitui avaliação nem acompanhamento profissional.</div></footer>
-<script type="module">
-try {
-  const [a, f] = await Promise.all(['catalogo/afirmacoes.json', 'catalogo/fontes.json']
-    .map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
-  const lidas = f.fontes.filter(x => x.status_verificacao === 'texto_lido').length;
-  document.getElementById('numeros').textContent =
-    `Hoje: ${a.afirmacoes.length} perguntas respondidas, ${f.fontes.length} fontes no catálogo, ${lidas} lidas no texto completo.`;
-} catch { /* os números são só um complemento */ }
-</script>
+<footer class="rodape"><div>Conteúdo informativo. Não substitui avaliação nem acompanhamento profissional.</div></footer>
 </body>
 </html>

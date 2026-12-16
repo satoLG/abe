@@ -25,10 +25,11 @@
       "acesso": "aberto",
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Cobre nascimento até 19 anos; princípios de cuidado, famílias, intervenções para características centrais, comportamento desafiador, intervenções que não devem ser usadas, transição. NICE indicou em jul/2024 plano de atualizar recomendações sobre intervenções psicossociais.",
-      "limitacoes_conhecidas": "Pode estar em atualização; checar status atual na página.",
+      "limitacoes_conhecidas": null,
       "verificar": [
         "status da atualização psicossocial",
-        "lista de 'não usar'"
+        "lista de 'não usar'",
+        "checar na página se a diretriz está em atualização"
       ]
     },
     {
@@ -107,10 +108,11 @@
       "acesso": "aberto",
       "status_verificacao": "texto_lido",
       "achados_via_busca": "Meta-regressão com 144 estudos e 9.038 crianças (idade média 49 meses): horas por dia, duração e total de horas não mostraram associação positiva significativa com os efeitos em intervenções comportamentais, naturalistas, desenvolvimentais ou com tecnologia. Única associação significativa: duração maior com efeito menor em tecnologia, que os autores pedem para ler com cautela. Os autores concluem que não há evidência robusta de que intensificar aumente o benefício, e que isso não significa deixar a criança sem apoio.",
-      "limitacoes_conhecidas": "Não prova que a associação seja nula. Compara estudos diferentes entre si, não a mesma criança com mais ou menos horas; menos de dois terços dos estudos permitiram calcular horas diárias ou totais; horas de pais e de terapeutas somadas como iguais; mesma equipe e mesma base de estudos do Project AIM, portanto não é confirmação independente. Outras meta-análises, apoiadas em estudos quase experimentais, sugerem ganho com mais horas em intervenção comportamental (citadas pelo artigo, não lidas aqui). O artigo descreve o ensaio de 2021 como 2 anos de tratamento; o próprio ensaio relata 12 meses de tratamento e acompanhamento até 24 meses.",
+      "limitacoes_conhecidas": "Não prova que a associação seja nula. Compara estudos diferentes entre si, não a mesma criança com mais ou menos horas; menos de dois terços dos estudos permitiram calcular horas diárias ou totais; horas de pais e de terapeutas somadas como iguais; mesma equipe e mesma base de estudos do Project AIM, portanto não é confirmação independente. Outras meta-análises, apoiadas em estudos quase experimentais, sugerem ganho com mais horas em intervenção comportamental (citadas pelo artigo). O artigo descreve o ensaio de 2021 como 2 anos de tratamento; o próprio ensaio relata 12 meses de tratamento e acompanhamento até 24 meses.",
       "verificar": [
         "material suplementar e figuras (não lidos)",
-        "meta-análises que chegam a conclusão diferente"
+        "meta-análises que chegam a conclusão diferente",
+        "meta-análises que sugerem ganho com mais horas, citadas pelo artigo, não lidas"
       ],
       "lido_em": "2026-12-02"
     },
@@ -220,11 +222,13 @@
       "acesso": "desconhecido",
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Cuidado escalonado e personalizado; propõe 'profound autism' como termo administrativo (não subtipo diagnóstico); prioriza pesquisa clínica aplicada. Pesquisadores autistas criticaram a falta de citação de trabalhos sobre prioridades de pesquisa da comunidade autista.",
-      "limitacoes_conhecidas": "O texto no PMC (PMC10388786) é um resumo das recomendações, não o relatório completo. Atribuição de autoria diverge entre buscas.",
+      "limitacoes_conhecidas": null,
       "verificar": [
         "autores corretos",
         "recomendações por faixa etária",
-        "debate sobre 'profound autism'"
+        "debate sobre 'profound autism'",
+        "o texto no PMC (PMC10388786) é um resumo das recomendações, não o relatório completo",
+        "atribuição de autoria diverge entre buscas"
       ]
     },
     {
@@ -354,9 +358,10 @@
       "acesso": "aberto",
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Triagem específica para autismo aos 18 e 24 meses; atenção a TDAH, ansiedade, seletividade alimentar e sono; relatório AAP expira em 5 anos se não reafirmado.",
-      "limitacoes_conhecidas": "Pode estar vencido/atualizado em 2025; verificar.",
+      "limitacoes_conhecidas": null,
       "verificar": [
-        "status de reafirmação ou revisão"
+        "status de reafirmação ou revisão",
+        "pode estar vencido ou atualizado em 2025"
       ]
     },
     {
@@ -463,11 +468,12 @@
       "acesso": "aberto",
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Revisão de 2025 relata achados inconsistentes, alto risco de viés na maioria dos estudos e qualidade de evidência baixa a muito baixa. Meta-análise de 2023 aponta baixa qualidade metodológica de vários estudos de ABA abrangente.",
-      "limitacoes_conhecidas": "Detalhes não verificados.",
+      "limitacoes_conhecidas": null,
       "verificar": [
         "autores/títulos exatos das duas revisões",
         "efeitos estimados",
-        "critérios de inclusão"
+        "critérios de inclusão",
+        "detalhes não verificados"
       ]
     },
     {
@@ -518,9 +524,10 @@
       "acesso": "aberto",
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "66 recomendações; grupo de desenvolvimento incluiu autistas e familiares; enfatiza abordagem baseada em forças, culturalmente sensível e neuroafirmativa; avaliação de necessidades + encaminhamento.",
-      "limitacoes_conhecidas": "PDFs não abertos; acesso a avaliação oportuna segue limitado, segundo a própria diretriz.",
+      "limitacoes_conhecidas": "Acesso a avaliação oportuna segue limitado, segundo a própria diretriz.",
       "verificar": [
-        "recomendações para 0-5 anos"
+        "recomendações para 0-5 anos",
+        "PDFs não abertos"
       ]
     },
     {
@@ -597,10 +604,11 @@
       "acesso": "aberto",
       "status_verificacao": "identificado_via_busca",
       "achados_via_busca": "Agência Brasil reportou lançamento de nova linha de cuidado em 18/set/2025; consulta pública em 2026 para atualizar o guia, ampliando a abordagem ao ciclo de vida e a articulação na RAS.",
-      "limitacoes_conhecidas": "Estado atual da consulta (aberta/encerrada/publicada) não verificado.",
+      "limitacoes_conhecidas": null,
       "verificar": [
         "estado atual",
-        "conteúdo para 0-5 anos"
+        "conteúdo para 0-5 anos",
+        "estado atual da consulta (aberta, encerrada ou publicada)"
       ]
     },
     {
@@ -722,9 +730,10 @@
       "acesso": "aberto",
       "status_verificacao": "resumo_lido",
       "achados_via_busca": "2.001.631 pessoas, 22.156 com TEA; herdabilidade mediana 80,8% (países: 50,9% a 86,8%).",
-      "limitacoes_conhecidas": "Resumo não lista limitações.",
+      "limitacoes_conhecidas": null,
       "verificar": [
-        "ler texto completo"
+        "ler texto completo",
+        "limitações: o resumo não lista"
       ]
     },
     {
@@ -748,9 +757,10 @@
       "acesso": "aberto",
       "status_verificacao": "resumo_lido",
       "achados_via_busca": "35.584 amostras (11.986 com TEA); 102 genes de risco (FDR <= 0,1).",
-      "limitacoes_conhecidas": "Resumo não lista limitações.",
+      "limitacoes_conhecidas": null,
       "verificar": [
-        "ler texto completo"
+        "ler texto completo",
+        "limitações: o resumo não lista"
       ]
     },
     {
@@ -798,9 +808,10 @@
       "acesso": "aberto",
       "status_verificacao": "pagina_lida",
       "achados_via_busca": "31 estudos primários (2010 a ago/2025); sem relação causal.",
-      "limitacoes_conhecidas": "Comunicado; análise completa não lida.",
+      "limitacoes_conhecidas": "É um comunicado, não a análise completa.",
       "verificar": [
-        "ler texto completo"
+        "ler texto completo",
+        "análise completa não lida"
       ]
     },
     {
@@ -1037,9 +1048,10 @@
       "acesso": "desconhecido",
       "status_verificacao": "resumo_lido",
       "achados_via_busca": "36 pré-escolares; PECS comparado a uma intervenção pré-linguística (RPMT), até 24 horas em 6 meses. Ao fim, PECS teve mais falas espontâneas e palavras diferentes. No crescimento ao longo do seguimento, a vantagem dependeu de quanto a criança explorava objetos no início.",
-      "limitacoes_conhecidas": "Só o resumo foi lido.",
+      "limitacoes_conhecidas": null,
       "verificar": [
-        "ler texto completo"
+        "ler texto completo",
+        "só o resumo foi lido"
       ]
     },
     {
@@ -1063,9 +1075,10 @@
       "acesso": "desconhecido",
       "status_verificacao": "resumo_lido",
       "achados_via_busca": "36 pré-escolares. RPMT aumentou mais alternância de turnos e iniciativas de atenção compartilhada (esta só em quem já mostrava alguma no início). PECS aumentou mais pedidos em quem tinha muito pouca atenção compartilhada.",
-      "limitacoes_conhecidas": "Só o resumo foi lido.",
+      "limitacoes_conhecidas": null,
       "verificar": [
-        "ler texto completo"
+        "ler texto completo",
+        "só o resumo foi lido"
       ]
     },
     {

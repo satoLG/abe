@@ -13,10 +13,10 @@ Cada fonte em `fontes.json` é um objeto com:
 | `idioma` | `en`, `pt` |
 | `url`, `doi`, `pmid` | localizadores (quando existirem) |
 | `acesso` | `aberto`, `pago`, `desconhecido` |
-| `status_verificacao` | `identificado_via_busca`, `pagina_lida` (página oficial), `resumo_lido` (só o abstract) ou `texto_lido` |
+| `status_verificacao` | `identificado_via_busca`, `pagina_lida` (página oficial), `resumo_lido` (só o abstract) ou `texto_lido`. Uso interno: não aparece no site. |
 | `achados_via_busca` | o que foi obtido até o nível indicado em `status_verificacao` |
-| `limitacoes_conhecidas` | ressalvas apontadas pela própria fonte ou por revisões |
-| `verificar` | o que falta conferir |
+| `limitacoes_conhecidas` | ressalvas apontadas pela própria fonte ou por revisões. Aparece no site: só o que interessa ao leitor, sem nota sobre o que foi ou não lido |
+| `verificar` | o que falta conferir e notas sobre a leitura (uso interno, não aparece no site) |
 | `lido_em` | data da leitura do texto completo |
 
 ## Níveis de evidência (uso no agente)

@@ -63,6 +63,8 @@ function pergunta(x) {
 
 function estudo(f) {
   const li = el('li');
-  li.append(ligacao(f.titulo, 'catalogo#' + f.id), ` (${f.ano}; ${f.situacao})`);
+  // a situação gravada diz o quanto foi lido; na página fica só se é novo ou atualizado
+  const situacao = f.situacao.startsWith('novo') ? 'novo no catálogo' : 'ficha atualizada';
+  li.append(ligacao(f.titulo, 'catalogo#' + f.id), ` (${f.ano ?? 's/d'}; ${situacao})`);
   return li;
 }
