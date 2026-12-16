@@ -50,19 +50,19 @@ function ligacao(texto, href) {
 function mudancaDeSelo(x) {
   const li = el('li', '', 'selo-' + x.selo);
   const quadro = el('span');
-  quadro.append(ligacao(x.pergunta, 'evidencias.html#' + x.id), el('br'), `Selo: era ${NOMES[x.selo_antes]}, passou a `, el('span', NOMES[x.selo], 'selo-nome'), `. ${x.motivo ?? ''}`);
+  quadro.append(ligacao(x.pergunta, 'evidencias#' + x.id), el('br'), `Selo: era ${NOMES[x.selo_antes]}, passou a `, el('span', NOMES[x.selo], 'selo-nome'), `. ${x.motivo ?? ''}`);
   li.append(medalha(x.selo), quadro);
   return li;
 }
 
 function pergunta(x) {
   const li = el('li');
-  li.append(ligacao(x.pergunta, 'evidencias.html#' + x.id), ` (${x.nova ? 'pergunta nova' : x.partes.join(', ')}; selo: ${NOMES[x.selo]})`);
+  li.append(ligacao(x.pergunta, 'evidencias#' + x.id), ` (${x.nova ? 'pergunta nova' : x.partes.join(', ')}; selo: ${NOMES[x.selo]})`);
   return li;
 }
 
 function estudo(f) {
   const li = el('li');
-  li.append(ligacao(f.titulo, 'catalogo.html#' + f.id), ` (${f.ano}; ${f.situacao})`);
+  li.append(ligacao(f.titulo, 'catalogo#' + f.id), ` (${f.ano}; ${f.situacao})`);
   return li;
 }

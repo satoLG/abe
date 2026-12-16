@@ -27,7 +27,12 @@ createServer(async (req, res) => {
     res.writeHead(r.status, { ...extras, ...Object.fromEntries(r.headers) });
     return res.end(Buffer.from(await r.arrayBuffer()));
   }
-  const caminho = url.pathname === '/admin' ? '/admin.html' : url.pathname === '/' ? '/index.html' : url.pathname;
+  // como o cleanUrls da Vercel: /pagina serve pagina.html e /pagina.html redireciona para /pagina
+  if (url.pathname.endsWith('.html')) {
+    res.writeHead(308, { Location: url.pathname.slice(0, -5).replace(/\/index$/, '/') + url.search });
+    return res.end();
+  }
+  const caminho = url.pathname === '/' ? '/index.html' : extname(url.pathname) ? url.pathname : url.pathname + '.html';
   try {
     const corpo = await readFile(join(raiz, normalize(caminho)));
     res.writeHead(200, { ...extras, 'Content-Type': tipos[extname(caminho)] ?? 'application/octet-stream' });
