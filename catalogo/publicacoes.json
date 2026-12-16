@@ -883,6 +883,119 @@
           "situacao": "novo, lido no texto completo"
         }
       ]
+    },
+    {
+      "id": "20261216-024521",
+      "data": "2026-12-16",
+      "titulo": "Ressalvas de algumas fontes reescritas para o leitor",
+      "perguntas": [
+        {
+          "id": "eibi-desenvolvimento",
+          "pergunta": "A intervenção comportamental intensiva (ABA, mais de 24 h por semana) melhora comportamento adaptativo, QI e linguagem mais do que o atendimento habitual?",
+          "selo": "promissor",
+          "partes": [
+            "resposta atualizada"
+          ]
+        },
+        {
+          "id": "figuras-fala",
+          "pergunta": "Ensinar comunicação por troca de figuras (PECS) faz a criança falar mais?",
+          "selo": "insuficiente",
+          "partes": [
+            "resposta atualizada"
+          ]
+        },
+        {
+          "id": "mais-horas",
+          "pergunta": "Mais horas de intervenção trazem melhores resultados?",
+          "selo": "insuficiente",
+          "partes": [
+            "resposta atualizada"
+          ]
+        },
+        {
+          "id": "estilo-denver-tentativas",
+          "pergunta": "Entre o modelo Denver (naturalista) e o ensino por tentativas discretas (ABA estruturada), um traz mais resultado que o outro?",
+          "selo": "insuficiente",
+          "partes": [
+            "resposta atualizada"
+          ]
+        }
+      ],
+      "estudos": [
+        {
+          "id": "nice-cg170",
+          "titulo": "Autism spectrum disorder in under 19s: support and management (CG170)",
+          "ano": 2013,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "sandbank-intensidade-horas",
+          "titulo": "Determining associations between intervention amount and outcomes for young autistic children",
+          "ano": 2024,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "lancet-commission-2022",
+          "titulo": "The Lancet Commission on the future of care and clinical research in autism",
+          "ano": 2022,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "aap-2020-hyman",
+          "titulo": "Identification, evaluation, and management of children with autism spectrum disorder",
+          "ano": 2020,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "aba-evidencia-fraca-2023-2025",
+          "titulo": "Revisões críticas da qualidade da evidência de ABA abrangente (BMC Psychiatry 2023; revisão 2025 Child Adolesc Psychiatry Ment Health)",
+          "ano": 2025,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "australia-guideline-2023-diagnostico",
+          "titulo": "National Guideline for the Assessment and Diagnosis of Autism in Australia (2023 update)",
+          "ano": 2023,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "ms-2025-2026-nova-linha-consulta",
+          "titulo": "Nova Linha de Cuidado TEA (set/2025) e Consulta Pública de revisão do Guia de Cuidado Integral (2026)",
+          "ano": 2026,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "bai-2019-herdabilidade",
+          "titulo": "Association of Genetic and Environmental Factors With Autism in a 5-Country Cohort",
+          "ano": 2019,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "satterstrom-2020-exoma",
+          "titulo": "Large-Scale Exome Sequencing Study Implicates Both Developmental and Functional Changes in the Neurobiology of Autism",
+          "ano": 2020,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "who-gacvs-2025",
+          "titulo": "WHO expert group's new analysis reaffirms there is no link between vaccines and autism",
+          "ano": 2025,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "yoder-stone-2006-fala",
+          "titulo": "A randomized comparison of the effect of two prelinguistic communication interventions on the acquisition of spoken communication in preschoolers with ASD",
+          "ano": 2006,
+          "situacao": "ficha corrigida"
+        },
+        {
+          "id": "yoder-stone-2006-atencao",
+          "titulo": "Randomized comparison of two communication interventions for preschoolers with autism spectrum disorders",
+          "ano": 2006,
+          "situacao": "ficha corrigida"
+        }
+      ]
     }
   ]
 }

@@ -219,9 +219,6 @@ html { scroll-padding-block-start: 4.5rem; }
 
 .abertura { max-width: 44rem; }
 .linha-fina { font-size: 1.22rem; font-style: italic; color: var(--suave); margin: 0; }
-.aviso { max-width: 44rem; margin-block: 2rem; padding-block: 0.9rem; border-block: 1px solid var(--fio); color: var(--suave); font-size: 0.96rem; }
-.aviso p { margin: 0; }
-.aviso strong { color: var(--tinta); }
 .mut { color: var(--suave); font-size: 0.94rem; }
 
 /* Artigo com índice */
@@ -365,7 +362,7 @@ dialog h1 { font-size: 1.4rem; }
 
 /* Página inicial */
 .home { padding-block-start: clamp(0.25rem, 1vw, 1rem); }
-.home > section, .home .aviso { max-width: 44rem; margin-inline: auto; }
+.home > section { max-width: 44rem; margin-inline: auto; }
 .home-abertura { max-width: 44rem; margin-inline: auto; text-align: center; }
 .home-abertura .linha-fina { margin-inline: auto; max-width: 34rem; }
 .home section { margin-block-start: 3rem; }

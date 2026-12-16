@@ -37,6 +37,8 @@ Escreva em português simples, para pais, sem jargão:
 - `motivo_da_mudanca`: 1 frase sobre o que no conjunto de estudos define a resposta atual.
 - Para cada fonte nova que responde: `resumo_da_fonte` (o que foi estudado e achado) e `limitacoes_da_fonte`.
 
+Esses textos aparecem no site como estão. Não escreva neles nada sobre o próprio trabalho: o que foi ou não lido, o que falta conferir, "em revisão" ou contagens de estudos lidos. Isso é anotação interna e fica fora do site.
+
 ## Passos, nesta ordem, para cada afirmação
 1. **Pergunta**: população, intervenção, comparador, desfecho e momento que a afirmação exige.
 2. **Extrair antes de julgar**: números, margem de erro, quantos estudos e participantes, com trecho.
