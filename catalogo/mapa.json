@@ -1,0 +1,424 @@
+{
+  "atualizado_em": "2026-12-19",
+  "periodo": "2016 a 2026",
+  "temas": [
+    {
+      "id": "diagnostico",
+      "titulo": "Diagnóstico e conceitos",
+      "resumo": "Na década, o autismo passou a ser descrito como um espectro só, definido pelo nível de apoio de que a pessoa precisa, e não por subtipos.",
+      "consenso": [
+        {
+          "texto": "Os critérios atuais juntam os antigos subtipos, como Asperger, num só diagnóstico, com dois grupos de características: comunicação e interação social, e padrões restritos e repetitivos. O nível de apoio vai de 1 a 3.",
+          "fontes": [
+            "cdc-diagnostico-2025"
+          ]
+        },
+        {
+          "texto": "Numa coorte, cerca de dois terços dos diagnósticos se mantiveram entre duas avaliações, e cerca de 10% das crianças só receberam o diagnóstico aos 5 ou 9 anos.",
+          "fontes": [
+            "landa-2022-estabilidade-diagnostica"
+          ]
+        }
+      ],
+      "debate": [
+        {
+          "texto": "Autismo profundo: a Comissão do Lancet propôs esse termo para quem precisa de apoio o tempo todo. Pesquisadores autistas criticaram a comissão por deixar de fora trabalhos da própria comunidade.",
+          "fontes": [
+            "lancet-commission-2022"
+          ]
+        },
+        {
+          "texto": "Termos: autistas adultos e familiares aceitam mais \"autista\", e profissionais aceitam mais \"pessoa com autismo\".",
+          "fontes": [
+            "kenny-2016-termos"
+          ]
+        }
+      ],
+      "evolucao": {
+        "texto": "O foco saiu de \"déficit a corrigir\" e foi para necessidade de apoio, contexto e qualidade de vida.",
+        "fontes": [
+          "lancet-commission-2022",
+          "pellicano-2022-neurodiversidade"
+        ]
+      }
+    },
+    {
+      "id": "prevalencia",
+      "titulo": "Prevalência",
+      "resumo": "Nos Estados Unidos, a parcela de crianças de 8 anos identificadas como autistas quase dobrou em seis anos de dados, de 1 em 54 para 1 em 31.",
+      "serie": [
+        {
+          "ano": 2016,
+          "valor": "1 em 54",
+          "fonte": "cdc-addm-2016-mmwr"
+        },
+        {
+          "ano": 2018,
+          "valor": "1 em 44",
+          "fonte": "cdc-addm-2018-mmwr"
+        },
+        {
+          "ano": 2020,
+          "valor": "1 em 36",
+          "fonte": "cdc-addm-2020-mmwr"
+        },
+        {
+          "ano": 2022,
+          "valor": "1 em 31",
+          "fonte": "cdc-addm-2022-mmwr"
+        }
+      ],
+      "consenso": [
+        {
+          "texto": "No mundo, a mediana dos estudos fica em torno de 1 em 100 crianças, com grande variação entre países.",
+          "fontes": [
+            "zeidan-2022-prevalencia-global"
+          ]
+        },
+        {
+          "texto": "A alta se explica em grande parte por mais conhecimento, critérios mais amplos e mais capacidade de diagnóstico.",
+          "fontes": [
+            "zeidan-2022-prevalencia-global",
+            "cdc-addm-2020-mmwr"
+          ]
+        },
+        {
+          "texto": "Cerca de um terço das crianças identificadas também tem deficiência intelectual.",
+          "fontes": [
+            "zeidan-2022-prevalencia-global",
+            "cdc-addm-2020-mmwr"
+          ]
+        }
+      ],
+      "debate": [
+        {
+          "texto": "Se existe aumento real além do efeito de diagnosticar mais. Os estudos não conseguem separar bem as duas coisas.",
+          "fontes": [
+            "zeidan-2022-prevalencia-global"
+          ]
+        },
+        {
+          "texto": "Na mesma rede do CDC, a taxa de 2020 ia de 2,3% em Maryland a 4,5% na Califórnia, o que aponta para diferenças de acesso e de prática.",
+          "fontes": [
+            "cdc-addm-2020-mmwr"
+          ]
+        }
+      ],
+      "evolucao": {
+        "texto": "Em 2020, pela primeira vez, a prevalência entre crianças brancas nos EUA ficou abaixo da de crianças negras, hispânicas e asiáticas, o que é lido como acesso menos desigual ao diagnóstico.",
+        "fontes": [
+          "cdc-addm-2020-mmwr"
+        ]
+      }
+    },
+    {
+      "id": "causas",
+      "titulo": "Causas: genética, ambiente e mitos",
+      "resumo": "A genética responde pela maior parte do risco, e a década confirmou que vacinas não causam autismo.",
+      "consenso": [
+        {
+          "texto": "Num estudo com cerca de 2 milhões de pessoas em cinco países, a herdabilidade ficou em torno de 80%.",
+          "fontes": [
+            "bai-2019-herdabilidade"
+          ]
+        },
+        {
+          "texto": "A lista de genes ligados ao autismo cresceu de 102 em 2020 para 185 em 2022, 72 deles com confiança muito alta. Em 2019 apareceram as primeiras variantes comuns ligadas ao autismo.",
+          "fontes": [
+            "satterstrom-2020-exoma",
+            "fu-2022-variantes-raras",
+            "grove-2019-gwas"
+          ]
+        },
+        {
+          "texto": "A vacina tríplice viral não aumenta o risco: entre 657.461 crianças dinamarquesas, a razão de risco foi 0,93.",
+          "fontes": [
+            "hviid-2019-mmr",
+            "taylor-2014-vacinas"
+          ]
+        }
+      ],
+      "debate": [
+        {
+          "texto": "Paracetamol na gravidez: comparando famílias diferentes aparece uma associação pequena, mas ela some quando se comparam irmãos. Entre 2,48 milhões de crianças suecas, a razão de risco foi 0,98. O tema voltou ao debate público nos EUA em 2025.",
+          "fontes": [
+            "ahlqvist-2024-paracetamol",
+            "lee-ahlqvist-2026-paracetamol"
+          ]
+        }
+      ],
+      "evolucao": {
+        "texto": "A pergunta mudou de \"o que causa o autismo\" para \"quais caminhos genéticos levam a perfis diferentes\".",
+        "fontes": [
+          "fu-2022-variantes-raras"
+        ]
+      }
+    },
+    {
+      "id": "rastreamento",
+      "titulo": "Rastreamento e diagnóstico precoce",
+      "resumo": "O diagnóstico pode ser feito com segurança por volta dos 2 anos, mas nos EUA a idade mediana do primeiro diagnóstico ainda fica perto dos 4 anos.",
+      "consenso": [
+        {
+          "texto": "A Academia Americana de Pediatria recomenda um questionário de rastreamento aos 18 e aos 24 meses.",
+          "fontes": [
+            "aap-2020-hyman"
+          ]
+        },
+        {
+          "texto": "Nos dados do CDC, a mediana do primeiro diagnóstico foi 49 meses em 2020 e 47 meses em 2022.",
+          "fontes": [
+            "cdc-addm-2020-mmwr",
+            "cdc-addm-2022-mmwr"
+          ]
+        }
+      ],
+      "debate": [
+        {
+          "texto": "Rastrear todas as crianças: a força-tarefa de prevenção dos EUA concluiu em 2016 que não havia evidência suficiente para recomendar isso a crianças sem sinais. Os pediatras recomendam assim mesmo.",
+          "fontes": [
+            "uspstf-2016-rastreamento",
+            "aap-2020-hyman"
+          ]
+        },
+        {
+          "texto": "Intervir antes do diagnóstico: num ensaio com bebês que já mostravam sinais, 6,7% tiveram diagnóstico aos 3 anos, contra cerca de 20% no atendimento habitual.",
+          "fontes": [
+            "whitehouse-2021-ibasis"
+          ]
+        }
+      ],
+      "evolucao": {
+        "texto": "A pesquisa passou a testar apoio aos pais já no primeiro ano de vida, antes de qualquer diagnóstico.",
+        "fontes": [
+          "whitehouse-2021-ibasis"
+        ]
+      }
+    },
+    {
+      "id": "intervencoes",
+      "titulo": "Intervenções",
+      "resumo": "Várias abordagens ajudam, mas quase sempre com certeza baixa, e o efeito encolhe quando os estudos são mais rigorosos. As respostas detalhadas estão em O que tem evidência.",
+      "consenso": [
+        {
+          "texto": "Quando se olham só os estudos com avaliador que não sabe o grupo da criança, os efeitos ficam bem menores.",
+          "fontes": [
+            "sandbank-2020-psych-bull-project-aim",
+            "sandbank-2023-bmj-project-aim"
+          ]
+        },
+        {
+          "texto": "Remédios não tratam as características centrais: ocitocina e bumetanida não foram melhores que placebo em ensaios controlados.",
+          "fontes": [
+            "sikich-2021-ocitocina",
+            "sprengers-2021-bumetanida"
+          ]
+        }
+      ],
+      "debate": [
+        {
+          "texto": "ABA: revisões recentes acham estudos de qualidade baixa e alto risco de viés. Defensores da abordagem respondem que as críticas se apoiam em mitos.",
+          "fontes": [
+            "aba-evidencia-fraca-2023-2025",
+            "travers-tincani-2025-defesa-aba"
+          ]
+        },
+        {
+          "texto": "Horas: não há relação clara entre mais horas de intervenção e melhores resultados.",
+          "fontes": [
+            "sandbank-intensidade-horas",
+            "rogers-2021-intensidade-ecr"
+          ]
+        }
+      ],
+      "evolucao": {
+        "texto": "Quando estilo estruturado e naturalista são comparados diretamente, as diferenças são pequenas, e a discussão passou do método para objetivos como comunicação, autonomia e bem-estar.",
+        "fontes": [
+          "rogers-2021-intensidade-ecr",
+          "pellicano-2022-neurodiversidade"
+        ]
+      }
+    },
+    {
+      "id": "saude",
+      "titulo": "Saúde e condições que aparecem junto",
+      "resumo": "Outras condições de saúde são comuns em autistas e pesam na qualidade e na expectativa de vida.",
+      "consenso": [
+        {
+          "texto": "Numa meta-análise de 96 estudos, TDAH apareceu em 28% dos autistas, ansiedade em 20%, problemas de sono em 13% e depressão em 11%.",
+          "fontes": [
+            "lai-2019-coocorrencias"
+          ]
+        },
+        {
+          "texto": "Num estudo sueco, autistas tiveram 2,56 vezes mais chance de morrer no período do que a população geral, por várias condições médicas.",
+          "fontes": [
+            "hirvikoski-2016-mortalidade"
+          ]
+        },
+        {
+          "texto": "A diretriz americana pede atenção a TDAH, ansiedade, seletividade alimentar e sono.",
+          "fontes": [
+            "aap-2020-hyman"
+          ]
+        }
+      ],
+      "debate": [
+        {
+          "texto": "As estimativas variam muito: são maiores em amostras de clínicas do que em estudos de população.",
+          "fontes": [
+            "lai-2019-coocorrencias"
+          ]
+        }
+      ],
+      "evolucao": {
+        "texto": "O foco saiu de tratar só o autismo e foi para a saúde geral, incluindo sono e saúde mental.",
+        "fontes": [
+          "aap-2020-hyman",
+          "lai-2019-coocorrencias"
+        ]
+      }
+    },
+    {
+      "id": "meninas",
+      "titulo": "Meninas e mulheres",
+      "resumo": "Os estudos mais cuidadosos mostram menos diferença entre meninos e meninas do que os dados de serviços, o que aponta para meninas sem diagnóstico.",
+      "consenso": [
+        {
+          "texto": "A proporção fica em 4,2 meninos para 1 menina no geral, mas em 3,3 para 1 nos estudos de melhor qualidade.",
+          "fontes": [
+            "loomes-2017-proporcao-sexo"
+          ]
+        }
+      ],
+      "debate": [
+        {
+          "texto": "Se existe um jeito \"feminino\" de ser autista ou se os critérios é que foram escritos a partir de meninos.",
+          "fontes": [
+            "loomes-2017-proporcao-sexo"
+          ]
+        }
+      ],
+      "evolucao": {
+        "texto": "Nos dados do CDC, a diferença entre meninos e meninas caiu de 4,3 vezes em 2016 para 3,8 vezes em 2020.",
+        "fontes": [
+          "cdc-addm-2016-mmwr",
+          "cdc-addm-2020-mmwr"
+        ]
+      }
+    },
+    {
+      "id": "neurodiversidade",
+      "titulo": "Neurodiversidade e vozes autistas",
+      "resumo": "A ideia de neurodiversidade entrou na pesquisa: autismo como uma forma diferente de funcionar, com necessidades de apoio, e não só como doença.",
+      "consenso": [
+        {
+          "texto": "Uma revisão de 2022 descreveu os limites do modelo médico e o que o paradigma da neurodiversidade pede da pesquisa.",
+          "fontes": [
+            "pellicano-2022-neurodiversidade"
+          ]
+        }
+      ],
+      "debate": [
+        {
+          "texto": "Termos e representação: autistas, familiares e profissionais preferem palavras diferentes, e a proposta de \"autismo profundo\" dividiu opiniões.",
+          "fontes": [
+            "kenny-2016-termos",
+            "lancet-commission-2022"
+          ]
+        }
+      ],
+      "evolucao": {
+        "texto": "A pesquisa passou a pedir que autistas ajudem a definir o que se estuda.",
+        "fontes": [
+          "pellicano-2022-neurodiversidade",
+          "lancet-commission-2022"
+        ]
+      }
+    }
+  ],
+  "linha_do_tempo": [
+    {
+      "ano": 2026,
+      "marco": "Comentário reforça que os dados de irmãos não ligam paracetamol na gravidez ao autismo",
+      "fontes": [
+        "lee-ahlqvist-2026-paracetamol"
+      ]
+    },
+    {
+      "ano": 2025,
+      "marco": "CDC: 1 em 31 crianças de 8 anos nos EUA",
+      "fontes": [
+        "cdc-addm-2022-mmwr"
+      ]
+    },
+    {
+      "ano": 2024,
+      "marco": "Estudo com 2,48 milhões de crianças suecas não acha ligação entre paracetamol e autismo comparando irmãos",
+      "fontes": [
+        "ahlqvist-2024-paracetamol"
+      ]
+    },
+    {
+      "ano": 2023,
+      "marco": "Project AIM: efeitos das intervenções precoces ficam menores nos estudos mais rigorosos",
+      "fontes": [
+        "sandbank-2023-bmj-project-aim"
+      ]
+    },
+    {
+      "ano": 2022,
+      "marco": "Comissão do Lancet propõe \"autismo profundo\". 185 genes ligados ao autismo",
+      "fontes": [
+        "lancet-commission-2022",
+        "fu-2022-variantes-raras"
+      ]
+    },
+    {
+      "ano": 2021,
+      "marco": "Ensaio de ocitocina sem benefício. Ensaio com bebês reduz diagnósticos aos 3 anos",
+      "fontes": [
+        "sikich-2021-ocitocina",
+        "whitehouse-2021-ibasis"
+      ]
+    },
+    {
+      "ano": 2020,
+      "marco": "Diretriz da Academia Americana de Pediatria. 102 genes ligados ao autismo",
+      "fontes": [
+        "aap-2020-hyman",
+        "satterstrom-2020-exoma"
+      ]
+    },
+    {
+      "ano": 2019,
+      "marco": "Herdabilidade em torno de 80% em cinco países. Estudo com 657 mil crianças descarta ligação com a tríplice viral",
+      "fontes": [
+        "bai-2019-herdabilidade",
+        "hviid-2019-mmr"
+      ]
+    },
+    {
+      "ano": 2018,
+      "marco": "Revisão Cochrane sobre intervenção comportamental intensiva: ganhos com certeza baixa",
+      "fontes": [
+        "cochrane-reichow-2018-eibi"
+      ]
+    },
+    {
+      "ano": 2017,
+      "marco": "Meta-análise aponta subdiagnóstico em meninas",
+      "fontes": [
+        "loomes-2017-proporcao-sexo"
+      ]
+    },
+    {
+      "ano": 2016,
+      "marco": "Seguimento do PACT mostra efeito anos depois. Força-tarefa dos EUA não recomenda rastrear todas as crianças",
+      "fontes": [
+        "pickles-2016-pact",
+        "uspstf-2016-rastreamento"
+      ]
+    }
+  ]
+}

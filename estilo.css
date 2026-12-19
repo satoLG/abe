@@ -465,3 +465,8 @@ text.ideia { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-siz
 }
 @media (prefers-reduced-motion: reduce) { .i3 { opacity: 0.8; } }
 @media (forced-colors: active) { .leitor { forced-color-adjust: none; } }
+
+/* mapa da pesquisa */
+.serie, .linha-tempo { list-style: none; padding: 0; margin: 1rem 0; border-block-start: 1px solid var(--fio); }
+.serie li, .linha-tempo li { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: 0.75rem; padding-block: 0.6rem; border-block-end: 1px solid var(--fio); }
+.refs-linha { color: var(--suave); font-size: 0.9em; white-space: nowrap; }

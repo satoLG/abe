@@ -23,6 +23,7 @@ Projeto para reunir, classificar e explicar o que a ciência atual sabe sobre cu
 ## Estrutura
 - `index.html` — site estático que lê o catálogo (sem build, sem banco)
 - `evidencias.html` — síntese por afirmação, com selo (lê `catalogo/afirmacoes.json`)
+- `mapa.html` — mapa da pesquisa de 2016 a 2026: consenso, debates, o que mudou e linha do tempo (lê `catalogo/mapa.json`)
 - `metodo.html` — critérios de certeza das afirmações
 - `selos.svg`, `selos.js` — medalhas dos selos
 - `catalogo/SCHEMA.md` — campos e níveis de evidência
