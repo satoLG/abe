@@ -1105,6 +1105,379 @@
         "conferência por especialista"
       ],
       "lido_em": "2026-12-02"
+    },
+    {
+      "id": "cdc-addm-2016-mmwr",
+      "titulo": "Prevalence of Autism Spectrum Disorder Among Children Aged 8 Years — ADDM Network, 11 Sites, United States, 2016",
+      "autores": "Maenner, Shaw, Baio et al.",
+      "ano": 2020,
+      "veiculo": "MMWR Surveillance Summaries 69(4):1-12",
+      "tipo": "vigilancia",
+      "nivel_evidencia": "C",
+      "temas": [
+        "epidemiologia"
+      ],
+      "faixa_etaria": "6-12",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7119644/",
+      "doi": "10.15585/mmwr.ss6904a1",
+      "pmid": "32214087",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "1 em 54 crianças de 8 anos (18,5 por mil) em 2016; 4,3 vezes mais em meninos; 33% com deficiência intelectual entre os que tinham dados; mediana do primeiro diagnóstico 51 meses.",
+      "limitacoes_conhecidas": "Rede ADDM não é amostra nacionalmente representativa; dados dos EUA.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "cdc-addm-2018-mmwr",
+      "titulo": "Prevalence and Characteristics of Autism Spectrum Disorder Among Children Aged 8 Years — ADDM Network, 11 Sites, United States, 2018",
+      "autores": "Maenner, Shaw, Bakian et al.",
+      "ano": 2021,
+      "veiculo": "MMWR Surveillance Summaries 70(11):1-16",
+      "tipo": "vigilancia",
+      "nivel_evidencia": "C",
+      "temas": [
+        "epidemiologia"
+      ],
+      "faixa_etaria": "6-12",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8639024/",
+      "doi": "10.15585/mmwr.ss7011a1",
+      "pmid": "34855725",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "1 em 44 crianças de 8 anos (23,0 por mil) em 2018; 4,2 vezes mais em meninos; variação de 16,5 a 38,9 por mil entre os locais.",
+      "limitacoes_conhecidas": "Rede ADDM não é amostra nacionalmente representativa; dados dos EUA.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "cdc-addm-2020-mmwr",
+      "titulo": "Prevalence and Characteristics of Autism Spectrum Disorder Among Children Aged 8 Years — ADDM Network, 11 Sites, United States, 2020",
+      "autores": "Maenner, Warren, Williams et al.",
+      "ano": 2023,
+      "veiculo": "MMWR Surveillance Summaries 72(2):1-14",
+      "tipo": "vigilancia",
+      "nivel_evidencia": "C",
+      "temas": [
+        "epidemiologia",
+        "diagnostico_precoce"
+      ],
+      "faixa_etaria": "6-12",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10042614/",
+      "doi": "10.15585/mmwr.ss7202a1",
+      "pmid": "36952288",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "1 em 36 crianças de 8 anos (27,6 por mil) em 2020, de 23,1 em Maryland a 44,9 na Califórnia; 3,8 vezes mais em meninos; 37,9% com deficiência intelectual entre os que tinham dados; mediana do primeiro diagnóstico 49 meses (36 a 59 entre locais). Pela primeira vez, prevalência menor em crianças brancas que nas negras, hispânicas e asiáticas.",
+      "limitacoes_conhecidas": "Rede ADDM não é amostra nacionalmente representativa; dados dos EUA.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "zeidan-2022-prevalencia-global",
+      "titulo": "Global prevalence of autism: A systematic review update",
+      "autores": "Zeidan, Fombonne, Scorah et al.",
+      "ano": 2022,
+      "veiculo": "Autism Research 15(5):778-790",
+      "tipo": "revisao_sistematica",
+      "nivel_evidencia": "C",
+      "temas": [
+        "epidemiologia"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9310578/",
+      "doi": "10.1002/aur.2696",
+      "pmid": "35238171",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "99 estimativas de 71 estudos publicados desde 2012; prevalência mediana de 100 por 10.000 (cerca de 1 em 100); razão mediana meninos/meninas 4,2; 33% com deficiência intelectual. Aumento atribuído a mais conhecimento, definição e identificação de casos e capacidade dos serviços.",
+      "limitacoes_conhecidas": "Os autores não avaliaram a qualidade de cada estudo.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "fu-2022-variantes-raras",
+      "titulo": "Rare coding variation provides insight into the genetic architecture and phenotypic context of autism",
+      "autores": "Fu, Satterstrom, Peng et al.",
+      "ano": 2022,
+      "veiculo": "Nature Genetics 54(9):1320-1331",
+      "tipo": "coorte",
+      "nivel_evidencia": "B",
+      "temas": [
+        "causas",
+        "genetica"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9653013/",
+      "doi": "10.1038/s41588-022-01104-0",
+      "pmid": "35982160",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "63.237 pessoas; 72 genes associados ao autismo com FDR <= 0,001 e 185 com FDR <= 0,05. Variantes de número de cópias tiveram o maior risco relativo.",
+      "limitacoes_conhecidas": null,
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "grove-2019-gwas",
+      "titulo": "Identification of common genetic risk variants for autism spectrum disorder",
+      "autores": "Grove, Ripke, Als et al.",
+      "ano": 2019,
+      "veiculo": "Nature Genetics 51(3):431-444",
+      "tipo": "coorte",
+      "nivel_evidencia": "B",
+      "temas": [
+        "causas",
+        "genetica"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6454898/",
+      "doi": "10.1038/s41588-019-0344-8",
+      "pmid": "30804558",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "18.381 pessoas com autismo e 27.969 controles; primeiros cinco locais do genoma com associação significativa, mais sete compartilhados com esquizofrenia, depressão e escolaridade.",
+      "limitacoes_conhecidas": null,
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "lee-ahlqvist-2026-paracetamol",
+      "titulo": "Acetaminophen Use in Pregnancy and Neurodevelopmental Outcomes — Reassuring Evidence From a Matched-Sibling Study",
+      "autores": "Lee, Ahlqvist",
+      "ano": 2026,
+      "veiculo": "JAMA Internal Medicine 186(9):1111-1113",
+      "tipo": "comentario",
+      "nivel_evidencia": "D",
+      "temas": [
+        "causas",
+        "controversia"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://doi.org/10.1001/jamainternmed.2026.2223",
+      "doi": "10.1001/jamainternmed.2026.2223",
+      "pmid": "42371636",
+      "acesso": "desconhecido",
+      "status_verificacao": "identificado_via_busca",
+      "achados_via_busca": "Comentário sobre estudo com irmãos pareados que considera os dados tranquilizadores sobre paracetamol na gravidez.",
+      "limitacoes_conhecidas": "Comentário; os autores assinam o estudo sueco de 2024 sobre o mesmo tema.",
+      "verificar": [
+        "ler o comentário e o estudo comentado"
+      ]
+    },
+    {
+      "id": "uspstf-2016-rastreamento",
+      "titulo": "Screening for Autism Spectrum Disorder in Young Children: US Preventive Services Task Force Recommendation Statement",
+      "autores": "Siu; US Preventive Services Task Force",
+      "ano": 2016,
+      "veiculo": "JAMA 315(7):691-696",
+      "tipo": "diretriz",
+      "nivel_evidencia": "A",
+      "temas": [
+        "diagnostico_precoce",
+        "triagem",
+        "controversia"
+      ],
+      "faixa_etaria": "0-3",
+      "idioma": "en",
+      "url": "https://doi.org/10.1001/jama.2016.0018",
+      "doi": "10.1001/jama.2016.0018",
+      "pmid": "26881372",
+      "acesso": "desconhecido",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "Para crianças de 18 a 30 meses sem preocupação dos pais ou do médico, a evidência é insuficiente para avaliar benefícios e danos do rastreamento de todas as crianças (declaração I).",
+      "limitacoes_conhecidas": null,
+      "verificar": [
+        "ver se houve atualização depois de 2016"
+      ]
+    },
+    {
+      "id": "whitehouse-2021-ibasis",
+      "titulo": "Effect of Preemptive Intervention on Developmental Outcomes Among Infants Showing Early Signs of Autism: A Randomized Clinical Trial of Outcomes to Diagnosis",
+      "autores": "Whitehouse, Varcin, Pillar et al.",
+      "ano": 2021,
+      "veiculo": "JAMA Pediatrics 175(11):e213298",
+      "tipo": "ensaio_clinico",
+      "nivel_evidencia": "B",
+      "temas": [
+        "intervencao_precoce",
+        "familias",
+        "controversia"
+      ],
+      "faixa_etaria": "0-3",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453361/",
+      "doi": "10.1001/jamapediatrics.2021.3298",
+      "pmid": "34542577",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "104 bebês de 9 a 14 meses com sinais iniciais; 10 sessões de vídeo com os pais (iBASIS-VIPP). Menos sinais de autismo ao longo do seguimento e menos diagnósticos aos 3 anos: 3 de 45 (6,7%) contra 9 de 44 no atendimento habitual.",
+      "limitacoes_conhecidas": "Um só ensaio, com testes unilaterais.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "sikich-2021-ocitocina",
+      "titulo": "Intranasal Oxytocin in Children and Adolescents with Autism Spectrum Disorder",
+      "autores": "Sikich, Kolevzon, King et al.",
+      "ano": 2021,
+      "veiculo": "New England Journal of Medicine 385(16):1462-1473",
+      "tipo": "ensaio_clinico",
+      "nivel_evidencia": "B",
+      "temas": [
+        "medicamentos"
+      ],
+      "faixa_etaria": "3-17",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9701092/",
+      "doi": "10.1056/NEJMoa2103583",
+      "pmid": "34644471",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "290 crianças e adolescentes de 3 a 17 anos, 24 semanas: ocitocina nasal não foi melhor que placebo na interação social (diferença -0,2; IC 95% -1,5 a 1,0) nem nos desfechos secundários.",
+      "limitacoes_conhecidas": null,
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "sprengers-2021-bumetanida",
+      "titulo": "Bumetanide for Core Symptoms of Autism Spectrum Disorder (BAMBI): A Single Center, Double-Blinded, Participant-Randomized, Placebo-Controlled, Phase-2 Superiority Trial",
+      "autores": "Sprengers, van Andel, Zuithoff et al.",
+      "ano": 2021,
+      "veiculo": "JAACAP 60(7):865-876",
+      "tipo": "ensaio_clinico",
+      "nivel_evidencia": "B",
+      "temas": [
+        "medicamentos"
+      ],
+      "faixa_etaria": "6-12",
+      "idioma": "en",
+      "url": "https://doi.org/10.1016/j.jaac.2020.07.888",
+      "doi": "10.1016/j.jaac.2020.07.888",
+      "pmid": "32730977",
+      "acesso": "desconhecido",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "92 crianças de 7 a 15 anos, 91 dias: bumetanida não foi melhor que placebo na escala SRS-2 (diferença -3,16; IC 95% -9,68 a 3,37).",
+      "limitacoes_conhecidas": "Fase 2, um só centro.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "lai-2019-coocorrencias",
+      "titulo": "Prevalence of co-occurring mental health diagnoses in the autism population: a systematic review and meta-analysis",
+      "autores": "Lai, Kassee, Besney et al.",
+      "ano": 2019,
+      "veiculo": "Lancet Psychiatry 6(10):819-829",
+      "tipo": "meta_analise",
+      "nivel_evidencia": "C",
+      "temas": [
+        "comorbidades",
+        "saude_mental"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://doi.org/10.1016/S2215-0366(19)30289-5",
+      "doi": "10.1016/S2215-0366(19)30289-5",
+      "pmid": "31447415",
+      "acesso": "desconhecido",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "96 estudos: TDAH 28%, ansiedade 20%, sono 13%, comportamento disruptivo 12%, depressão 11%, TOC 9%, bipolar 5% e espectro da esquizofrenia 4%. Estimativas maiores em amostras clínicas.",
+      "limitacoes_conhecidas": "Grande variação entre estudos.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "hirvikoski-2016-mortalidade",
+      "titulo": "Premature mortality in autism spectrum disorder",
+      "autores": "Hirvikoski, Mittendorfer-Rutz, Boman et al.",
+      "ano": 2016,
+      "veiculo": "British Journal of Psychiatry 208(3):232-238",
+      "tipo": "coorte",
+      "nivel_evidencia": "B",
+      "temas": [
+        "comorbidades",
+        "mortalidade"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://doi.org/10.1192/bjp.bp.114.160192",
+      "doi": "10.1192/bjp.bp.114.160192",
+      "pmid": "26541693",
+      "acesso": "desconhecido",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "27.122 autistas na Suécia comparados com 2,67 milhões de controles: 2,60% contra 0,91% morreram no período (razão de chances 2,56), por várias condições médicas.",
+      "limitacoes_conhecidas": null,
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "pellicano-2022-neurodiversidade",
+      "titulo": "Annual Research Review: Shifting from 'normal science' to neurodiversity in autism science",
+      "autores": "Pellicano, den Houting",
+      "ano": 2022,
+      "veiculo": "Journal of Child Psychology and Psychiatry 63(4):381-396",
+      "tipo": "comentario",
+      "nivel_evidencia": "D",
+      "temas": [
+        "neurodiversidade",
+        "prioridades_pesquisa"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298391/",
+      "doi": "10.1111/jcpp.13534",
+      "pmid": "34730840",
+      "acesso": "aberto",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "Revisão narrativa: aponta três limites do modelo médico (foco em déficits, foco no indivíduo e não no contexto, perspectiva estreita) e o que o paradigma da neurodiversidade pede da pesquisa.",
+      "limitacoes_conhecidas": "Revisão narrativa, não sistemática.",
+      "verificar": [
+        "ler texto completo"
+      ]
+    },
+    {
+      "id": "kenny-2016-termos",
+      "titulo": "Which terms should be used to describe autism? Perspectives from the UK autism community",
+      "autores": "Kenny, Hattersley, Molins et al.",
+      "ano": 2016,
+      "veiculo": "Autism 20(4):442-462",
+      "tipo": "coorte",
+      "nivel_evidencia": "C",
+      "temas": [
+        "neurodiversidade",
+        "linguagem"
+      ],
+      "faixa_etaria": "todas",
+      "idioma": "en",
+      "url": "https://doi.org/10.1177/1362361315588200",
+      "doi": "10.1177/1362361315588200",
+      "pmid": "26134030",
+      "acesso": "desconhecido",
+      "status_verificacao": "resumo_lido",
+      "achados_via_busca": "3.470 pessoas no Reino Unido. 'Autism' e 'on the autism spectrum' tiveram consenso. 'Autistic' foi aceito por muitos autistas adultos, familiares e pais, e menos por profissionais; 'person with autism' foi aceito por quase metade dos profissionais e menos pelos autistas e pais.",
+      "limitacoes_conhecidas": "Pesquisa online, só Reino Unido.",
+      "verificar": [
+        "ler texto completo",
+        "é uma pesquisa transversal; o esquema não tem tipo próprio"
+      ]
     }
   ]
 }

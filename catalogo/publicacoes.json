@@ -996,6 +996,104 @@
           "situacao": "ficha corrigida"
         }
       ]
+    },
+    {
+      "id": "20261219-mapa",
+      "data": "2026-12-19",
+      "titulo": "Mapa da pesquisa 2016 a 2026 e 15 fontes novas",
+      "perguntas": [],
+      "estudos": [
+        {
+          "id": "cdc-addm-2016-mmwr",
+          "titulo": "Prevalence of Autism Spectrum Disorder Among Children Aged 8 Years — ADDM Network, 11 Sites, United States, 2016",
+          "ano": 2020,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "cdc-addm-2018-mmwr",
+          "titulo": "Prevalence and Characteristics of Autism Spectrum Disorder Among Children Aged 8 Years — ADDM Network, 11 Sites, United States, 2018",
+          "ano": 2021,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "cdc-addm-2020-mmwr",
+          "titulo": "Prevalence and Characteristics of Autism Spectrum Disorder Among Children Aged 8 Years — ADDM Network, 11 Sites, United States, 2020",
+          "ano": 2023,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "zeidan-2022-prevalencia-global",
+          "titulo": "Global prevalence of autism: A systematic review update",
+          "ano": 2022,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "fu-2022-variantes-raras",
+          "titulo": "Rare coding variation provides insight into the genetic architecture and phenotypic context of autism",
+          "ano": 2022,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "grove-2019-gwas",
+          "titulo": "Identification of common genetic risk variants for autism spectrum disorder",
+          "ano": 2019,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "lee-ahlqvist-2026-paracetamol",
+          "titulo": "Acetaminophen Use in Pregnancy and Neurodevelopmental Outcomes — Reassuring Evidence From a Matched-Sibling Study",
+          "ano": 2026,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "uspstf-2016-rastreamento",
+          "titulo": "Screening for Autism Spectrum Disorder in Young Children: US Preventive Services Task Force Recommendation Statement",
+          "ano": 2016,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "whitehouse-2021-ibasis",
+          "titulo": "Effect of Preemptive Intervention on Developmental Outcomes Among Infants Showing Early Signs of Autism: A Randomized Clinical Trial of Outcomes to Diagnosis",
+          "ano": 2021,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "sikich-2021-ocitocina",
+          "titulo": "Intranasal Oxytocin in Children and Adolescents with Autism Spectrum Disorder",
+          "ano": 2021,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "sprengers-2021-bumetanida",
+          "titulo": "Bumetanide for Core Symptoms of Autism Spectrum Disorder (BAMBI): A Single Center, Double-Blinded, Participant-Randomized, Placebo-Controlled, Phase-2 Superiority Trial",
+          "ano": 2021,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "lai-2019-coocorrencias",
+          "titulo": "Prevalence of co-occurring mental health diagnoses in the autism population: a systematic review and meta-analysis",
+          "ano": 2019,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "hirvikoski-2016-mortalidade",
+          "titulo": "Premature mortality in autism spectrum disorder",
+          "ano": 2016,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "pellicano-2022-neurodiversidade",
+          "titulo": "Annual Research Review: Shifting from 'normal science' to neurodiversity in autism science",
+          "ano": 2022,
+          "situacao": "novo no catálogo"
+        },
+        {
+          "id": "kenny-2016-termos",
+          "titulo": "Which terms should be used to describe autism? Perspectives from the UK autism community",
+          "ano": 2016,
+          "situacao": "novo no catálogo"
+        }
+      ]
     }
   ]
 }

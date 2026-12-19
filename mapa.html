@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mapa da pesquisa 2016–2026 | ABE</title>
+<meta name="color-scheme" content="light dark">
+<script>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch {}</script>
+<script src="tema.js" type="module"></script>
+<script src="topo.js" type="module"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular escondido" href="#titulo">Pular para o conteúdo</a>
+<header class="topo"><div class="topo-linha">
+  <a class="marca" href="./"><img src="icone.svg" alt="" width="36" height="36"><span class="nome"><span><b>ABE</b> <small>Autismo Baseado em Evidências</small></span></span></a>
+  <nav class="navegacao" aria-label="Principal">
+    <button class="icone-botao menu-botao" type="button" popovertarget="menu" aria-controls="menu">
+      <span class="escondido">Menu</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><line class="l1" x1="4" y1="7" x2="20" y2="7"/><line class="l2" x1="4" y1="12" x2="20" y2="12"/><line class="l3" x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <ul id="menu" class="menu" popover="auto">
+      <li><a href="./"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v11h4.5v-6h4v6h4.5V9"/></svg>Início</a></li>
+      <li><a href="entender"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2.5 5h6a3.5 3.5 0 0 1 3.5 3.5V20a2.5 2.5 0 0 0-2.5-2.5h-7z"/><path d="M21.5 5h-6A3.5 3.5 0 0 0 12 8.5V20a2.5 2.5 0 0 1 2.5-2.5h7z"/></svg>Entender o autismo</a></li>
+      <li><a href="mapa" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 6.5 9 4l6 2.5 5.5-2.5v13.5L15 20l-6-2.5-5.5 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg>Mapa da pesquisa</a></li>
+      <li><a href="evidencias"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L15 7.2"/><path d="M8.3 13.8 7 21.5l5-2.8 5 2.8-1.3-7.7"/></svg>O que tem evidência</a></li>
+      <li><a href="catalogo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.5 6h12M8.5 12h12M8.5 18h12"/><path d="M3.8 6h.01M3.8 12h.01M3.8 18h.01" stroke-width="2.8"/></svg>Catálogo de fontes</a></li>
+      <li><a href="metodo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3.5v17M7.5 20.5h9M4.5 7h15"/><path d="m4.5 7-2.8 6.5a2.9 2.9 0 0 0 5.6 0zM19.5 7l-2.8 6.5a2.9 2.9 0 0 0 5.6 0z"/></svg>Como classificamos</a></li>
+    </ul>
+  </nav>
+  <a class="icone-botao historico" href="historico">
+    <span class="escondido">O que mudou no site</span>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6L3.5 8.5"/><path d="M3.5 3.5v5h5"/><path d="M12 7.5V12l3 2"/></svg>
+  </a>
+  <button type="button" class="tema">
+    <span class="escondido para-escuro">Mudar para tema escuro</span>
+    <span class="escondido para-claro">Mudar para tema claro</span>
+    <svg aria-hidden="true" viewBox="0 0 24 24">
+      <mask class="lua" id="mascara-lua">
+        <rect x="0" y="0" width="100%" height="100%" fill="white"/>
+        <circle cx="24" cy="10" r="6" fill="black"/>
+      </mask>
+      <circle class="sol" cx="12" cy="12" r="6" mask="url(#mascara-lua)"/>
+      <g class="raios">
+        <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+        <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+      </g>
+    </svg>
+  </button>
+</div></header>
+<main>
+  <div class="abertura">
+    <h1 id="titulo" tabindex="-1">Mapa da pesquisa 2016–2026</h1>
+    <p class="linha-fina">O que a década de estudos consolidou, o que segue em debate e o que mudou.</p>
+  </div>
+  <p id="conta" class="mut" role="status">Carregando…</p>
+  <div class="artigo">
+    <nav class="indice" aria-labelledby="indice-titulo">
+      <h2 id="indice-titulo">Nesta página</h2>
+      <ol role="list" id="indice"></ol>
+    </nav>
+    <div class="texto" id="mapa"></div>
+  </div>
+</main>
+<footer class="rodape"><div>Conteúdo informativo. Não substitui avaliação nem acompanhamento profissional.</div></footer>
+<script type="module">
+import { el } from './selos.js';
+const $ = id => document.getElementById(id);
+const PARTES = [['consenso', 'Consenso'], ['debate', 'Em debate']];
+try {
+  const [m, f] = await Promise.all(['catalogo/mapa.json', 'catalogo/fontes.json']
+    .map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
+  const fontes = new Map(f.fontes.map(x => [x.id, x]));
+  $('conta').textContent = `${m.periodo} · atualizado em ${m.atualizado_em.split('-').reverse().join('/')}.`;
+  for (const t of m.temas) {
+    const sec = el('section');
+    sec.id = t.id;
+    sec.tabIndex = -1;
+    sec.append(el('h2', t.titulo), el('p', t.resumo));
+    if (t.serie) {
+      const ul = el('ul', '', 'serie');
+      for (const s of t.serie) {
+        const li = el('li');
+        const v = el('span', s.valor + ' ');
+        v.append(refs([s.fonte], fontes));
+        li.append(el('strong', String(s.ano)), v);
+        ul.append(li);
+      }
+      sec.append(ul);
+    }
+    for (const [chave, nome] of PARTES) {
+      if (!t[chave]?.length) continue;
+      const ul = el('ul');
+      for (const i of t[chave]) {
+        const li = el('li', i.texto + ' ');
+        li.append(refs(i.fontes, fontes));
+        ul.append(li);
+      }
+      sec.append(el('h3', nome), ul);
+    }
+    const ev = el('p', t.evolucao.texto + ' ');
+    ev.append(refs(t.evolucao.fontes, fontes));
+    sec.append(el('h3', 'O que mudou'), ev);
+    $('mapa').append(sec);
+    indice(t.id, t.titulo);
+  }
+  const sec = el('section');
+  sec.id = 'linha-do-tempo';
+  sec.tabIndex = -1;
+  const ol = el('ol', '', 'linha-tempo');
+  for (const x of m.linha_do_tempo) {
+    const li = el('li');
+    li.append(el('strong', String(x.ano)), el('span', x.marco + ' '));
+    li.lastChild.append(refs(x.fontes, fontes));
+    ol.append(li);
+  }
+  sec.append(el('h2', 'Linha do tempo'), ol);
+  $('mapa').append(sec);
+  indice('linha-do-tempo', 'Linha do tempo');
+  if (location.hash) location.replace(location.hash);
+  destacar();
+} catch {
+  $('conta').textContent = 'Não foi possível carregar o mapa.';
+}
+function refs(ids, fontes) {
+  const s = el('span', '', 'refs-linha');
+  s.append('(');
+  ids.forEach((id, n) => {
+    const a = el('a', String(fontes.get(id)?.ano ?? 's/d'));
+    a.href = 'catalogo#' + id;
+    a.title = fontes.get(id)?.titulo ?? id;
+    s.append(...(n ? [', ', a] : [a]));
+  });
+  s.append(')');
+  return s;
+}
+function indice(id, titulo) {
+  const li = el('li');
+  const a = el('a', titulo);
+  a.href = '#' + id;
+  li.append(a);
+  $('indice').append(li);
+}
+function destacar() {
+  const links = [...document.querySelectorAll('.indice a')];
+  const marcar = atual => links.forEach(a => a.setAttribute('aria-current', String(a === atual)));
+  if (CSS.supports('scroll-target-group: auto')) {
+    const sincronizar = () => marcar(document.querySelector('.indice a:target-current'));
+    const agendar = () => requestAnimationFrame(() => requestAnimationFrame(sincronizar));
+    agendar();
+    document.addEventListener('scrollend', agendar);
+  } else {
+    const observador = new IntersectionObserver(entradas => {
+      for (const e of entradas) if (e.isIntersecting) {
+        const atual = links.find(a => a.hash === '#' + e.target.id);
+        links.forEach(a => a.classList.toggle('target-current', a === atual));
+        marcar(atual);
+      }
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    document.querySelectorAll('.texto section').forEach(s => observador.observe(s));
+  }
+}
+</script>
+</body>
+</html>
