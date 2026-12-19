@@ -105,5 +105,24 @@ class Aplicar(unittest.TestCase):
         self.assertEqual(len(sem_texto), 1)
 
 
+class FonteAcervo(unittest.TestCase):
+    def test_buscas_viram_candidatos_do_acervo(self):
+        import tempfile
+        sys.path.insert(0, str(ROBO / 'acervo'))
+        import acervo
+        import temas
+        with tempfile.TemporaryDirectory() as pasta:
+            db = acervo.abrir(Path(pasta) / 'a.db')
+            db.execute("INSERT INTO artigos (pmid, titulo, resumo, ano, autores, termos, tipo, nivel, retratado, atualizado, publicacoes, alertas) "
+                       "VALUES (5, 'JASPER for preschool children with autism', '', 2019, 'Kasari C', '[]', 'ensaio_clinico', 'B', 0, 'x', '[]', '[]')")
+            temas.marcar(db)
+            buscas = [{'id': 'naturalistas', 'afirmacoes': ['naturalistas-comunicacao'], 'temas': []},
+                      {'id': 'pais', 'afirmacoes': ['pais-interacao'], 'temas': []}]
+            achados, lista = rodada.achar_no_acervo(db, buscas, set(), 2016)
+            self.assertEqual([a['pmid'] for a in lista], ['5'])
+            self.assertEqual(achados['5']['id'], 'naturalistas')
+            db.close()
+
+
 if __name__ == '__main__':
     unittest.main()
