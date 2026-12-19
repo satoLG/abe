@@ -2,6 +2,9 @@
 """Rodadas do pesquisador do ABE. Nada vai direto para o site: o resultado é sempre uma proposta (pull request).
 
 Uso: rodada.py semanal [--ensaio] [--dias 120]   busca erratas e estudos novos, lê até 2 e propõe
+     rodada.py semanal --fonte acervo [--desde 2016]
+                                                 escolhe os estudos no acervo local (robo/acervo), de 2016 em diante,
+                                                 em vez de só nos últimos dias do PubMed
      rodada.py rejeicoes [--ensaio]               refaz propostas rejeitadas, levando o comentário em conta
      rodada.py temas [--ensaio] [--pergunta P]    atende o tema pedido há mais tempo na tela de admin
 
@@ -185,7 +188,35 @@ def propor(titulo, corpo, afirmacoes, fontes, pasta, ensaio, correcoes=None):
             rodar('git', 'checkout', '-qf', 'main', cwd=REPO)
 
 
-def semanal(ensaio, dias):
+def acervo_local():
+    """Banco do acervo local (robo/acervo), ou None se ele não existir nesta máquina."""
+    sys.path.insert(0, str(ROBO / 'acervo'))
+    import acervo
+    return acervo if acervo.BANCO.exists() else None
+
+
+def achar_no_pubmed(buscas, conhecidos, dias):
+    achados = {}
+    for b in buscas:
+        for pmid in pubmed.buscar(b['consulta'], dias):
+            if pmid not in conhecidos:
+                achados.setdefault(pmid, b)
+    return achados, [a for a in pubmed.artigos(list(achados)) if a['tipo'] and a['ano']]
+
+
+def achar_no_acervo(db, buscas, conhecidos, desde):
+    """Mesmas buscas, mas nos temas marcados do acervo. Estudos com texto já guardado vêm primeiro."""
+    from temas import candidatos as do_tema
+    achados, lista = {}, []
+    for b in buscas:
+        for art in do_tema(db, b['id'], conhecidos, desde):
+            if art['pmid'] not in achados:
+                achados[art['pmid']] = b
+                lista.append(art)
+    return achados, lista
+
+
+def semanal(ensaio, dias, fonte='pubmed', desde=2016):
     if propostas('open'):
         print('Já há proposta esperando decisão; nada novo é aberto.')
         return
@@ -204,13 +235,17 @@ def semanal(ensaio, dias):
                 alertas.append(f"{lidas[art['pmid']]}: {al['tipo']} ({al['referencia']}){link}")
 
     conhecidos = {f.get('pmid') for f in fontes['fontes']} | set(memoria['pmids_vistos'])
-    achados = {}
-    for b in ler(ROBO / 'buscas.json')['buscas']:
-        for pmid in pubmed.buscar(b['consulta'], dias):
-            if pmid not in conhecidos:
-                achados.setdefault(pmid, b)
-    candidatos = [a for a in pubmed.artigos(list(achados)) if a['tipo'] and a['ano']]
-    candidatos.sort(key=lambda a: (a['nivel'], -int(a['pmid'])))
+    buscas = ler(ROBO / 'buscas.json')['buscas']
+    acervo, db = None, None
+    if fonte == 'acervo':
+        acervo = acervo_local()
+        if not acervo:
+            raise SystemExit('--fonte acervo: o banco do acervo não existe nesta máquina.')
+        db = acervo.abrir()
+        achados, candidatos = achar_no_acervo(db, buscas, conhecidos, desde)
+    else:
+        achados, candidatos = achar_no_pubmed(buscas, conhecidos, dias)
+        candidatos.sort(key=lambda a: (a['nivel'], -int(a['pmid'])))
 
     novas, ids, sem_texto, vistos = {}, [], [], []
     for art in candidatos:
@@ -220,7 +255,7 @@ def semanal(ensaio, dias):
         juntas = ids + [i for i in busca['afirmacoes'] if i not in ids]
         if len(juntas) > MAX_PERGUNTAS:
             continue
-        conteudo = pubmed.texto_completo(art['pmc'])
+        conteudo = (acervo.texto_de(db, art['pmid']) if acervo else None) or pubmed.texto_completo(art['pmc'])
         vistos.append(art['pmid'])
         if not conteudo:
             sem_texto.append(f"{art['titulo']} ({art['ano']}): sem texto completo automático. https://pubmed.ncbi.nlm.nih.gov/{art['pmid']}/")
@@ -488,6 +523,9 @@ if __name__ == '__main__':
     args.add_argument('modo', choices=['semanal', 'rejeicoes', 'temas'])
     args.add_argument('--ensaio', action='store_true')
     args.add_argument('--dias', type=int, default=120)
+    args.add_argument('--fonte', choices=['pubmed', 'acervo'], default='pubmed',
+                      help='modo semanal: onde procurar estudos novos (padrão: pubmed, como antes)')
+    args.add_argument('--desde', type=int, default=2016, help='modo semanal com --fonte acervo: primeiro ano')
     args.add_argument('--pergunta', help='modo temas: atende este texto em vez da fila')
     a = args.parse_args()
     LOGS.mkdir(parents=True, exist_ok=True)
@@ -503,7 +541,7 @@ if __name__ == '__main__':
             if a.modo == 'temas':
                 temas(a.ensaio, a.pergunta)
             elif a.modo == 'semanal':
-                semanal(a.ensaio, a.dias)
+                semanal(a.ensaio, a.dias, a.fonte, a.desde)
             else:
                 rejeicoes(a.ensaio)
         except subprocess.CalledProcessError as e:

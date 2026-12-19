@@ -6,6 +6,7 @@ Pasta fora do site (`.vercelignore`).
 - `rodada.py` — rodada semanal (erratas, retratações, estudos novos) e revisão de propostas rejeitadas. Só abre propostas (pull requests `proposta/…`).
 - `buscas.json` — consultas no PubMed e as perguntas que cada uma pode afetar.
 - `pubmed.py`, `aplicar.py` — leitura da API do NCBI e aplicação da avaliação ao catálogo.
+- `acervo/` — banco local com tudo sobre autismo no PubMed desde 2016 (`acervo.py`) e a marcação de tema de cada estudo por regras fixas (`temas.py`). `rodada.py semanal --fonte acervo` escolhe os estudos nesse banco, de 2016 em diante, em vez de só nos últimos 120 dias do PubMed. O padrão continua `--fonte pubmed`.
 - `publicacoes.py` — monta o histórico público (`catalogo/publicacoes.json`, página `historico.html`). Cada proposta leva a própria entrada; só vai ao ar se aprovada. Mudança feita à mão no catálogo também precisa acrescentar a entrada.
 - `skills/avaliar-evidencia/` — método de avaliação (RoB 2, ROBINS-I, AMSTAR 2, GRADE).
 - `selo.py` — calcula o selo por regra fixa e confere os trechos citados.
